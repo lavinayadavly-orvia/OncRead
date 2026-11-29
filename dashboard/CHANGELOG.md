@@ -1,5 +1,12 @@
 # Dashboard Changelog
 
+## 2026-11-29 - No Material Verified Update
+
+- Neither the UK Ziihera indication variation nor the FIL-FOLL12 MRD follow-up, both dated 27 November, was verified as first public in the review window. They are documented in the source ledger for follow-up, not promoted to substantive records.
+- Reviewed weekend regulatory, safety, access, journal, registry and public-health results. Reposts of older FDA, REMS and Pepaxti actions and downloads of older ASCO abstracts did not qualify as new evidence.
+- Advanced the dated morning briefing and archive. Substantive records, information architecture, ratings, navigation and the Word report were unchanged.
+- Editions explicitly titled "No Material Verified Update" now show a no-change summary rather than reusing the prior approval as the edition summary.
+
 ## 2026-11-28 - UK Myeloma Approval, Brazil Biosimilar Supply and Slovenia Screening
 
 - Added the UK MHRA authorization for linvoseltamab after three or more prior therapies, with single-arm response evidence and unresolved reimbursement and India access.

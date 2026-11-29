@@ -356,7 +356,9 @@ export async function buildDashboardEditions(rootDir) {
     : {
         id: currentEditionId,
         mode: "current",
-        summary: readerFacingSummary(currentSeeds, carryForwardHeadlines),
+        summary: /^No Material Verified Update$/i.test(changelogEntry.title)
+          ? "This review found no verified material changes. The evidence and access records below are carried forward."
+          : readerFacingSummary(currentSeeds, carryForwardHeadlines),
         provenance: "Generated from the current working tree.",
         headlines: carryForwardHeadlines
       };

@@ -1,8 +1,19 @@
 # Dashboard Source Ledger
 
-Updated: 2026-11-28
+Updated: 2026-11-29
 
 ## Method
+
+## 2026-11-29 Verified Updates and Review Checks
+
+- MHRA Ziihera variation (dated 27 November; not in the preceding edition): https://www.gov.uk/government/news/mhra-approves-zanidatamab-ziihera-for-the-treatment-of-gastroesophageal-cancer
+  HERIZON-GEA-01 evidence and US label context: https://www.fda.gov/drugs/cancer-approvals/fda-approves-zanidatamab-hrii-and-tislelizumab-jsgr-her2-positive-gastric-gastroesophageal-junction
+- FIL-FOLL12 secondary MRD analysis dated 27 November and randomized parent study: https://www.nature.com/articles/s41375-026-03189-6
+  https://pubmed.ncbi.nlm.nih.gov/34709880/
+- Window: 28 November 06:15 to 29 November 06:15 IST. Neither 27 November disclosure listed above was verified as first public in this window; neither was promoted. Weekend FDA recaps and older IMiD REMS and Pepaxti notices were not recorded as new actions. ASCO PDFs bearing current download stamps were checked against actual abstract dates. Targeted searches of regulator, journal, registry and public-health sources found no verified material change in this window.
+  https://www.fda.gov/drugs/drug-alerts-and-statements/fda-requires-rems-modifications-3-immunomodulatory-drugs-imids-reduce-burden-patients-prescribers
+  https://www.ema.europa.eu/mt/node/286942
+  https://ascopubs.org/doi/10.1200/JCO.2026.44.16_suppl.4193
 
 ## 2026-11-28 Verified Updates and Review Checks
 
