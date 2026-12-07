@@ -1,5 +1,24 @@
 # Dashboard Changelog
 
+## 2026-12-07 - Cervical and Urothelial ADC Toplines, and Immunotherapy Follow-up
+
+- Added Mabwell's interim Phase III monotherapy toplines for urothelial and cervical cancer as a watchlist milestone pending numerical benefits and harms. Separately recorded first-line cervical combination data from ESMO Asia, without inferring comparative benefit.
+- Added the ESMO Asia selected-cohort update for botensilimab plus balstilimab, distinguishing previously reported colorectal data, estimated survival and severe immune toxicity from evidence of comparative benefit.
+- Checked regulatory, safety, screening, care delivery and India access sources. Excluded recaps of SYNSTAR01 and SPLENDOUR, and did not treat anticipated trial filings or unverified access as new regulatory actions. Existing watchlist fields accommodate the findings; no information-architecture, evidence-rating or Word report changes.
+- Released the previously prepared 3 December records and the 6 December lung cancer update in their respective dated archives; these are not 7 December developments.
+
+## 2026-12-06 - KRAS G12D Lung Cancer Watchlist
+
+- Added the 5 December TARGET-D 101 lung cohort readout to the 6 December archive, separately from the prior Chinese GFH375 study. Uncontrolled efficacy, adverse events and the different Phase II dose are labeled.
+- Did not count recaps of FLAURA2, SYNSTAR01 or FRUSICA-2 as new. No change to evidence ratings, information architecture or Word report.
+
+## 2026-12-03 - Transplant Trial Closure and Survivorship Evidence
+
+- Added PHOEBUS planned closure after a portfolio decision, without categorizing the evidence as an efficacy failure or new safety signal. Registry confirmation of closure and trial results remain outstanding.
+- Added breast cancer polygenic risk and post-prostatectomy functional recovery cohorts, with the null or imprecise findings and limits on decisions made from observational evidence.
+- Considered older FDA and sponsor decisions recirculated in the period, early development designations and reports published after the review window. Reviewed PIVOT-006 against its existing topline record and the conference schedule.
+- No changes to information architecture, evidence ratings or navigation; the detailed Word report was unchanged.
+
 ## 2026-11-29 - No Material Verified Update
 
 - Neither the UK Ziihera indication variation nor the FIL-FOLL12 MRD follow-up, both dated 27 November, was verified as first public in the review window. They are documented in the source ledger for follow-up, not promoted to substantive records.

@@ -1,8 +1,48 @@
 # Dashboard Source Ledger
 
-Updated: 2026-11-29
+Updated: 2026-12-07
 
 ## Method
+
+## 2026-12-07 Verified Updates and Review Checks
+
+- Window: 6 December 06:15 to 7 December 06:15 IST.
+- Mabwell interim Phase III toplines: https://mabwell.com/en/news_info/id-250.html
+  HKEX filing: https://www.hkexnews.hk/listedco/listconews/sehk/2026/1206/2026120600038_c.pdf
+  Timestamped public copy: https://www.cfi.net.cn/p20261206000258.html
+  Registries: https://clinicaltrials.gov/study/NCT06196736 and https://clinicaltrials.gov/study/NCT06692166
+- Mabwell first-line cervical follow-up, ESMO Asia 476RO: https://mabwell.com/en/news_info/id-249.html
+  Presentation schedule: https://mabwell.com/en/news_info/id-245.html
+- Agenus five-cohort analysis: https://investor.agenusbio.com/news/news-details/2026/Agenus-Reports-Long-Term-Survival-and-Broad-Clinical-Activity-with-BOTBAL-Across-Five-Historically-Immunotherapy-Resistant-Cancers-at-ESMO-Asia-2026/default.aspx
+  Timed distribution: https://www.sttinfo.fi/tiedote/72566513/agenus-reports-long-term-survival-and-broad-clinical-activity-with-botbal-across-five-historically-immunotherapy-resistant-cancers-at-esmo-asia-2026?lang=en&publisherId=58763726
+  Registry: https://clinicaltrials.gov/study/NCT03860272
+- Checked conference release rules and regulator, public health, registry and India access sources; no additional in-window access, policy or safety change verified. Recap dates did not supersede original publication dates: SYNSTAR01 https://doi.org/10.1016/S0140-6736(26)02337-8 and SPLENDOUR biomarker recap https://lungsummit.org/articles/a-205-gene-mrna-score-was-associated-with-longer-survival-on-platinum-in-the-splendour-trial/
+  ESMO embargo policy: https://www.esmo.org/meeting-calendar/esmo-asia-congress-2026/press-media/
+  FDA: https://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications
+  EMA: https://www.ema.europa.eu/en/news
+  CDSCO: https://cdsco.gov.in/
+  WHO: https://www.who.int/news
+
+## 2026-12-06 Verified Updates and Review Checks
+
+- Window: 5 December 06:15 to 6 December 06:15 IST. TARGET-D 101 results: https://finance.yahoo.com/healthcare/articles/vs-7375-potential-best-class-214500418.html
+  Sponsor schedule: https://investor.verastem.com/news-releases/news-release-details/verastem-oncology-announces-late-breaking-oral-presentation-vs/
+  Registry: https://clinicaltrials.gov/study/NCT07020221
+- Earlier first reporting excluded: SYNSTAR01 https://doi.org/10.1016/S0140-6736(26)02337-8 and FRUSICA-2 https://www.sciencedirect.com/science/article/pii/S1470204526003773. The FLAURA2 five-year presentation was on 4 December in Singapore.
+
+## 2026-12-03 Verified Updates and Review Checks
+
+- PHOEBUS planned closure: https://www.maatpharma.com/december-2-2026-maat-pharma-announces-strategic-portfolio-prioritization-and-intention-to-discontinue-the-phase-2b-phoebus-trial/
+  https://clinicaltrials.gov/study/NCT05762211 (independent registry status check blocked by browser challenge).
+- Breast cancer survivorship polygenic risk cohort: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857229
+- Retzius-sparing versus conventional prostatectomy cohort: https://doi.org/10.1111/bju.70567
+- Window: 2 December 06:15 to 3 December 06:15 IST. The PIVOT-006 scheduled late-breaking presentation was at 4:16 PM Pacific on 2 December (05:46 IST on 3 December); timing of the slide release is not independently verified. Reviewed separately from the already recorded November topline. PREVENT-2 and the December 3 US tirabrutinib action were outside the scheduled window. Illumina's December 2 release covered an August FDA diagnostic decision; the sonesitatug priority review was first announced in November. ARR-217 Fast Track did not establish efficacy, availability or approval.
+  https://cgoncology.com/news-media/cg-oncology-to-present-new-data-on-cretostimogene-grenadenorepvec-at-the-society-of-urologic-oncology-27th-annual-meeting
+  https://jamanetwork.com/journals/jamaoncology/article-abstract/2857478
+  https://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications
+  https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?ID=P230011S006
+  https://www.astrazeneca.com/media-centre/press-releases/2026/sonesitatug-vedotin-granted-priority-review-us-for-2nd-later-line-treatment-patients-with-cldn182-positive-advanced-gastric-gej-cancers.html
+  https://ir.arrivent.com/node/7956/pdf
 
 ## 2026-11-29 Verified Updates and Review Checks
 
