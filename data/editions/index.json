@@ -1,8 +1,25 @@
 {
-  "generatedAt": "2026-12-07T04:52:54.927Z",
-  "currentEditionId": "2026-12-07",
-  "currentEditionLabel": "7 December 2026",
+  "generatedAt": "2026-12-08T03:05:17.508Z",
+  "currentEditionId": "2026-12-08",
+  "currentEditionLabel": "8 December 2026",
   "editions": [
+    {
+      "id": "2026-12-08",
+      "editionLabel": "8 December 2026",
+      "preparedLabel": "December 8 Morning Edition",
+      "monthKey": "2026-12",
+      "monthLabel": "December 2026",
+      "summary": "Oncology teams depend on credentialed radiotherapy, imaging and laboratory staff. A verified register can support credential checks and workforce planning.",
+      "file": "/data/editions/2026-12-08.json",
+      "metrics": {
+        "insights": 4,
+        "treatments": 38,
+        "followupApprovals": 8,
+        "indiaMarketed": 4,
+        "watchlistSignals": 123,
+        "verifiedRecords": 172
+      }
+    },
     {
       "id": "2026-12-07",
       "editionLabel": "7 December 2026",
@@ -1929,8 +1946,36 @@
     {
       "monthKey": "2026-12",
       "monthLabel": "December 2026",
-      "leadEditionId": "2026-12-07",
+      "leadEditionId": "2026-12-08",
       "highlights": [
+        {
+          "editionId": "2026-12-08",
+          "editionLabel": "8 December 2026",
+          "tag": "Official government launch; phased implementation",
+          "title": "India launches allied-health workforce registration platform",
+          "summary": "Oncology teams depend on credentialed radiotherapy, imaging and laboratory staff. A verified register can support credential checks and workforce planning."
+        },
+        {
+          "editionId": "2026-12-08",
+          "editionLabel": "8 December 2026",
+          "tag": "Latest verified approval",
+          "title": "Bezuclastinib + Sunitinib After Imatinib-Treated Advanced GIST",
+          "summary": "FDA approval and US launch 24 November 2026"
+        },
+        {
+          "editionId": "2026-12-08",
+          "editionLabel": "8 December 2026",
+          "tag": "Highest-impact treatment pool",
+          "title": "Dostarlimab for dMMR/MSI-H Locally Advanced Rectal Cancer",
+          "summary": "FDA granted accelerated approval to dostarlimab for adults with previously untreated Stage II/III dMMR or MSI-H locally advanced rectal cancer. Patients with a clinical complete response can enter intensive non-operative surveillance, creating an approved immunotherapy-first organ-preservation pathway while confirmatory clinical benefit remains required."
+        },
+        {
+          "editionId": "2026-12-08",
+          "editionLabel": "8 December 2026",
+          "tag": "PFS-positive Phase III topline; modest benefit, immature OS, and severe ILD concern",
+          "title": "DYNASTY-Breast02 trastuzumab pamirtecan in HR-positive, HER2-low metastatic breast cancer",
+          "summary": "A statistically positive pivotal trial does not automatically establish a clinically useful option. The sponsor's limited-benefit assessment and severe ILD signal may alter filing, development, and benefit-risk decisions for this ADC."
+        },
         {
           "editionId": "2026-12-07",
           "editionLabel": "7 December 2026",
@@ -1941,34 +1986,6 @@
         {
           "editionId": "2026-12-07",
           "editionLabel": "7 December 2026",
-          "tag": "Latest verified approval",
-          "title": "Bezuclastinib + Sunitinib After Imatinib-Treated Advanced GIST",
-          "summary": "FDA approval and US launch 24 November 2026"
-        },
-        {
-          "editionId": "2026-12-07",
-          "editionLabel": "7 December 2026",
-          "tag": "Highest-impact treatment pool",
-          "title": "Dostarlimab for dMMR/MSI-H Locally Advanced Rectal Cancer",
-          "summary": "FDA granted accelerated approval to dostarlimab for adults with previously untreated Stage II/III dMMR or MSI-H locally advanced rectal cancer. Patients with a clinical complete response can enter intensive non-operative surveillance, creating an approved immunotherapy-first organ-preservation pathway while confirmatory clinical benefit remains required."
-        },
-        {
-          "editionId": "2026-12-07",
-          "editionLabel": "7 December 2026",
-          "tag": "PFS-positive Phase III topline; modest benefit, immature OS, and severe ILD concern",
-          "title": "DYNASTY-Breast02 trastuzumab pamirtecan in HR-positive, HER2-low metastatic breast cancer",
-          "summary": "A statistically positive pivotal trial does not automatically establish a clinically useful option. The sponsor's limited-benefit assessment and severe ILD signal may alter filing, development, and benefit-risk decisions for this ADC."
-        },
-        {
-          "editionId": "2026-12-06",
-          "editionLabel": "6 December 2026",
-          "tag": "Phase I/II conference update; investigational",
-          "title": "VS-7375 response update in previously treated KRAS G12D lung cancer",
-          "summary": "Provides an updated mutation-specific activity and tolerability signal in a previously treated lung cancer population."
-        },
-        {
-          "editionId": "2026-12-06",
-          "editionLabel": "6 December 2026",
           "tag": "Latest verified approval",
           "title": "Bezuclastinib + Sunitinib After Imatinib-Treated Advanced GIST",
           "summary": "FDA approval and US launch 24 November 2026"

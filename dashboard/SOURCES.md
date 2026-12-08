@@ -1,8 +1,39 @@
 # Dashboard Source Ledger
 
-Updated: 2026-12-07
+Updated: 2026-12-08
 
 ## Method
+
+## 2026-12-08 Verified Updates and Review Checks
+
+- Window: 7 December 06:15 IST to 8 December 06:15 IST.
+- Swasthya Sangam Ministry launch: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346613&lang=1&reg=48
+  Statutory radiotherapy technologist coverage: https://www.indiacode.nic.in/bitstream/123456789/16824/5/A2021-14.pdf#page=32
+- Bezuclastinib sponsor disclosure: https://www.globenewswire.com/news-release/2026/12/07/3416860/0/en/cogent-biosciences-announces-fda-update-on-ongoing-review-of-bezuclastinib-nda-for-nonadvanced-systemic-mastocytosis-patients.html
+  Prior peer-reviewed SUMMIT: https://ashpublications.org/blood/article/doi/10.1182/blood.2026035031/572405/
+  Registry: https://clinicaltrials.gov/study/NCT05186753
+  Separate GIST authorization: https://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications
+- Cervical screening full study: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857484
+  Earlier qualitative university preview: https://medschool.umich.edu/department-news/study-identifies-cervical-cancer-screening-disparities-among-women-cerebral-palsy-and-spina-bifida
+- Cevira licence effectiveness: https://asieris.com/announcement-by-jiangsu-yahong-meditech-co-ltd-voluntary-disclosure-on-the-effectiveness-of-the-exclusive-licence-agreement-with-theramex/
+  Licensor confirmation: https://photocure.com/news/asieris-and-theramex-sign-agreement-for-cevira-distribution-in-europe-128
+  Timestamped disclosure coverage: https://finance.sina.com.cn/stock/med/2026-12-06/doc-inkcerym7640112.shtml
+  Prior Phase III trial: https://pubmed.ncbi.nlm.nih.gov/41072410/
+- Zoci designation: https://ir.zailaboratory.com/news-releases/news-release-details/zai-lab-receives-us-fda-breakthrough-therapy-designation
+  Registry: https://clinicaltrials.gov/study/NCT06885281
+  Distinct earlier November efficacy population: https://ir.zailaboratory.com/news-releases/news-release-details/zai-lab-presents-updated-clinical-data-demonstrating
+- GENFIT interim Phase Ib and first Phase IIa dosing: https://www.globenewswire.com/news-release/2026/12/07/3416752/0/en/genfit-positive-data-from-phase-1b-study-of-gns561-in-cholangiocarcinoma-support-launch-of-phase-2a.html
+  Study: https://clinicaltrials.gov/study/NCT05874414 and https://www.cancer.gov/research/participate/clinical-trials-search/v?id=NCI-2024-00446
+- Checked radiotherapy, screening, public health, drug safety, national regulatory and reimbursement developments. Excluded recaps of earlier eNRGy (5 December conference poster), RHAPSODY (4 December paper), chlorophyllin (25 November paper), China lymphoma and prostate authorizations (earlier decisions and announcements), and the November EU senaparib action. The EMA CHMP agenda is not a decision; the reported Karnataka request is not an NPPA ruling or verified price change.
+  https://www.prnewswire.com/news-releases/partner-therapeutics-presents-new-data-highlighting-immune-cold-molecular-phenotype-of-nrg1-fusion-positive-metastatic-non-small-cell-lung-cancer-302958151.html
+  https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857333
+  https://doi.org/10.1001/jamaoncol.2026.4843
+  https://news.bjd.com.cn/2026/12/06/12056492.shtml
+  https://www.medprober.com/posts/nmpa-approves-fuzuloparib-abiraterone-hrr-mutated-mcrpc/
+  https://www.ema.europa.eu/en/documents/agenda/agenda-chmp-meeting-7-10-december-2026_en.pdf
+  https://pharmanovia.com/news/sepalna-senaparib-receives-european-commission-approval-for-first-line-maintenance-treatment-in-advanced-ovarian-cancer/
+  https://cdsco.gov.in/ and https://www.nppa.gov.in/
+  https://www.pharmabiz.com/ArticleDetails.aspx?aid=192389&sid=1
 
 ## 2026-12-07 Verified Updates and Review Checks
 

@@ -1,5 +1,12 @@
 # Dashboard Changelog
 
+## 2026-12-08 - India Workforce Registration, Cervical Prevention and Regulatory Safety
+
+- Added phased Swasthya Sangam rollout, including radiotherapy technologist coverage, and the US cervical screening study stratified by congenital disability. Neither establishes improved cancer outcomes.
+- Logged the effective Cevira commercialization licence separately from earlier trial evidence and authorization in China. An effective licence is not marketing authorization, access or a patient price.
+- Added Cogent's reported bezuclastinib risk-management requirement under FDA review, Zai Lab's reported Breakthrough Therapy designation and GENFIT's uncontrolled early results and Phase IIa start. No change to approvals or therapeutic recommendations.
+- Excluded older conference and journal recaps, earlier Chinese and EU regulatory decisions, and a pricing-review request with no verified ruling. The existing watchlist and systems view accommodate all records without changes to the schema, navigation, ratings or detailed Word report.
+
 ## 2026-12-07 - Cervical and Urothelial ADC Toplines, and Immunotherapy Follow-up
 
 - Added Mabwell's interim Phase III monotherapy toplines for urothelial and cervical cancer as a watchlist milestone pending numerical benefits and harms. Separately recorded first-line cervical combination data from ESMO Asia, without inferring comparative benefit.
