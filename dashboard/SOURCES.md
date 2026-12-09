@@ -1,8 +1,39 @@
 # Dashboard Source Ledger
 
-Updated: 2026-12-08
+Updated: 2026-12-09
 
 ## Method
+
+## 2026-12-09 Verified Updates and Review Checks
+
+- Window: 8 December 06:15 to 9 December 06:15 IST. SABCS Tuesday Rapid Fire 1 and 2 were scheduled at 16:30-17:30 and 17:30-18:30 CST respectively, within the window. Program: https://sabcs.org/program-print/?sabcs_year=2026
+- ASCENT-07 exploratory survival: https://www.cancernetwork.com/view/sacituzumab-govitecan-shows-numerical-os-gain-in-hr-her2-breast-cancer
+  https://clinicaltrials.gov/study/NCT05840211
+- ALX2004 early safety: https://ir.alxoncology.com/news-releases/news-release-details/alx-oncology-announces-promising-data-phase-1-dose-escalation
+  https://clinicaltrials.gov/study/NCT07085091
+- Ribociclib quality of life: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857573
+  https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857576
+- ARIADNE first analysis: https://www.hmpgloballearningnetwork.com/site/onc/news/ariadne-evaluates-subtype-guided-neoadjuvant-therapy-her2-positive-breast-cancer
+  https://clinicaltrials.gov/study/NCT05900206
+- Trastuzumab duration: https://www.hmpgloballearningnetwork.com/site/onc/videos/recurrence-outcomes-6-vs-12-months-adjuvant-trastuzumab-early-stage-her2-positive
+  https://sabcs.org/program-print/?sabcs_year=2026
+- OP-3136 early cohorts: https://ir.olema.com/news-releases/news-release-details/olema-oncology-announces-data-highlighting-advancement/
+  https://clinicaltrials.gov/study/NCT06784193
+- EBCTCG numerical conference coverage: https://www.hmpgloballearningnetwork.com/site/onc/news/ebctcg-meta-analysis-compares-6-vs-12-months-trastuzumab-early-her2-positive-breast
+- ARIADNE protocol: https://bmjopen.bmj.com/content/15/8/e102626
+- Ribociclib publication time: https://media.jamanetwork.com/media-releases/10.1001/jamanetworkopen.2026.44862
+  India prescribing information: https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPrescribingInfo/3Ribociclib%20India%20PI.pdf
+- Olema's parallel palazestrant combinations were also reviewed; the small uncontrolled cohorts and mixed prior exposure did not establish a change in care. Registry: https://clinicaltrials.gov/study/NCT05508906
+- KEYNOTE-B49 final analysis was already public in November: https://pubmed.ncbi.nlm.nih.gov/42926111/
+- Candel's announcement describes a small randomized Phase IIa pancreatic study with results disclosed before this window; initial online publication date was not independently verified and was not counted as a new clinical milestone: https://www.globenewswire.com/news-release/2026/12/08/3417182/0/en/candel-therapeutics-announces-peer-reviewed-publication-of-randomized-phase-2a-clinical-trial-of-aglatimagene-besadenovec-in-borderline-resectable-pancreatic-cancer.html
+  Historical report: https://www.sec.gov/Archives/edgar/data/1841387/000119312526458380/cadl-20260930.htm
+- Broader screening, workforce, radiation, procurement, regulatory and public-health checks did not verify a new in-window policy or India price change. India trade-margin reports refer to the October action; SABCS radiation and screening sessions scheduled later were not treated as presented.
+  https://www.pib.gov.in/PressReleasePage.aspx?PRID=2324743&lang=1&reg=3
+  https://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications
+  https://www.ema.europa.eu/en/news
+  https://cdsco.gov.in/opencms/opencms/en/Approval_new/Approved-New-Drugs
+  https://www.who.int/news
+- AACR's policy monitor summarizes earlier actions; FDA research-priority agenda is not an oncology approval, practice recommendation or funding award: https://www.aacr.org/professionals/policy-and-advocacy/aacr-cancer-policy-monitor/cancer-policy-monitor-december-8-2026/ and https://www.fda.gov/media/197119/download?attachment=
 
 ## 2026-12-08 Verified Updates and Review Checks
 

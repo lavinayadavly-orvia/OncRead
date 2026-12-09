@@ -1,5 +1,12 @@
 # Dashboard Changelog
 
+## 2026-12-09 - Breast Cancer Follow-up, Quality of Life and Early Safety
+
+- Added ASCENT-07 exploratory survival after its missed primary endpoint, ARIADNE pre-amendment neoadjuvant response and toxicity, and EBCTCG trastuzumab-duration evidence without implying six-month equivalence.
+- Added published MONALEESA pooled patient-reported outcomes, including neutral functioning estimates, and sponsor-reported early ALX2004 and OP-3136 evidence. Highlighted both ALX2004 treatment-related deaths and distinguished confirmed from unconfirmed responses.
+- Logged omitted older recaps, preliminary combinations, later conference sessions and unverified price or access changes in the source ledger.
+- Existing watchlist categories and detail panels cover all developments without changes to navigation, ratings, data schema or the Word report.
+
 ## 2026-12-08 - India Workforce Registration, Cervical Prevention and Regulatory Safety
 
 - Added phased Swasthya Sangam rollout, including radiotherapy technologist coverage, and the US cervical screening study stratified by congenital disability. Neither establishes improved cancer outcomes.
