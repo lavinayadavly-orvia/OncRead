@@ -1,5 +1,12 @@
 # Dashboard Changelog
 
+## 2026-12-10 - Breast Cancer Trials, Diagnostic Evidence and Vinblastine Supply
+
+- Added the peer-reviewed OptiTROP-Breast03 PFS result with immature OS, the negative adjuvant-only SWOG S1418 analysis, and conference evidence from NeoTRACT and BCTOP-T-N01.
+- Added HARMONY and Ataraxis CTX with the limits of decision surveys and retrospective subgroup estimates. Added peer-reviewed colorectal presentation and thyroid survivorship findings, including the neutral colorectal sensitivity analysis and imprecise thyroid cancer-specific mortality estimate.
+- Captured the ASHP update to the existing U.S. vinblastine shortage, labeling the supplier's resupply forecast as an estimate. No India supply inference.
+- Logged earlier or later reports and unverified price/access changes in the ledger. Existing systems and evidence panels cover all entries; no changes to information architecture, evidence ratings or the Word report.
+
 ## 2026-12-09 - Breast Cancer Follow-up, Quality of Life and Early Safety
 
 - Added ASCENT-07 exploratory survival after its missed primary endpoint, ARIADNE pre-amendment neoadjuvant response and toxicity, and EBCTCG trastuzumab-duration evidence without implying six-month equivalence.

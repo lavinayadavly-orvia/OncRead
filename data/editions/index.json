@@ -1,8 +1,25 @@
 {
-  "generatedAt": "2026-12-09T01:48:05.702Z",
-  "currentEditionId": "2026-12-09",
-  "currentEditionLabel": "9 December 2026",
+  "generatedAt": "2026-12-10T10:35:50.022Z",
+  "currentEditionId": "2026-12-10",
+  "currentEditionLabel": "10 December 2026",
   "editions": [
+    {
+      "id": "2026-12-10",
+      "editionLabel": "10 December 2026",
+      "preparedLabel": "December 10 Morning Edition",
+      "monthKey": "2026-12",
+      "monthLabel": "December 2026",
+      "summary": "A randomized PFS benefit is relevant where first-line immunotherapy is not appropriate, but cannot rank competing ADCs.",
+      "file": "/data/editions/2026-12-10.json",
+      "metrics": {
+        "insights": 4,
+        "treatments": 38,
+        "followupApprovals": 8,
+        "indiaMarketed": 4,
+        "watchlistSignals": 138,
+        "verifiedRecords": 187
+      }
+    },
     {
       "id": "2026-12-09",
       "editionLabel": "9 December 2026",
@@ -1963,28 +1980,35 @@
     {
       "monthKey": "2026-12",
       "monthLabel": "December 2026",
-      "leadEditionId": "2026-12-09",
+      "leadEditionId": "2026-12-10",
       "highlights": [
         {
-          "editionId": "2026-12-09",
-          "editionLabel": "9 December 2026",
-          "tag": "Phase III primary PFS endpoint missed; updated survival is exploratory",
-          "title": "ASCENT-07 follow-up does not establish a survival benefit",
-          "summary": "Preserves the failed endpoint and uncertainty when weighing whether to move this ADC earlier in treatment."
+          "editionId": "2026-12-10",
+          "editionLabel": "10 December 2026",
+          "tag": "Peer-reviewed interim Phase III; no proven overall survival benefit",
+          "title": "OptiTROP-Breast03 improves first-line PFS; survival remains immature",
+          "summary": "A randomized PFS benefit is relevant where first-line immunotherapy is not appropriate, but cannot rank competing ADCs."
         },
         {
-          "editionId": "2026-12-09",
-          "editionLabel": "9 December 2026",
+          "editionId": "2026-12-10",
+          "editionLabel": "10 December 2026",
           "tag": "Latest verified approval",
           "title": "Bezuclastinib + Sunitinib After Imatinib-Treated Advanced GIST",
           "summary": "FDA approval and US launch 24 November 2026"
         },
         {
-          "editionId": "2026-12-09",
-          "editionLabel": "9 December 2026",
+          "editionId": "2026-12-10",
+          "editionLabel": "10 December 2026",
           "tag": "Highest-impact treatment pool",
           "title": "Dostarlimab for dMMR/MSI-H Locally Advanced Rectal Cancer",
           "summary": "FDA granted accelerated approval to dostarlimab for adults with previously untreated Stage II/III dMMR or MSI-H locally advanced rectal cancer. Patients with a clinical complete response can enter intensive non-operative surveillance, creating an approved immunotherapy-first organ-preservation pathway while confirmatory clinical benefit remains required."
+        },
+        {
+          "editionId": "2026-12-10",
+          "editionLabel": "10 December 2026",
+          "tag": "Conference-only Phase III; both primary analyses missed thresholds",
+          "title": "Adjuvant-only pembrolizumab misses invasive disease-free survival endpoints",
+          "summary": "Distinguishes starting immunotherapy after surgery from the approved perioperative strategy."
         },
         {
           "editionId": "2026-12-09",
@@ -1994,15 +2018,8 @@
           "summary": "Preserves the failed endpoint and uncertainty when weighing whether to move this ADC earlier in treatment."
         },
         {
-          "editionId": "2026-12-08",
-          "editionLabel": "8 December 2026",
-          "tag": "Official government launch; phased implementation",
-          "title": "India launches allied-health workforce registration platform",
-          "summary": "Oncology teams depend on credentialed radiotherapy, imaging and laboratory staff. A verified register can support credential checks and workforce planning."
-        },
-        {
-          "editionId": "2026-12-08",
-          "editionLabel": "8 December 2026",
+          "editionId": "2026-12-09",
+          "editionLabel": "9 December 2026",
           "tag": "Latest verified approval",
           "title": "Bezuclastinib + Sunitinib After Imatinib-Treated Advanced GIST",
           "summary": "FDA approval and US launch 24 November 2026"

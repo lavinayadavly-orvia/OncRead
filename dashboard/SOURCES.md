@@ -1,8 +1,44 @@
 # Dashboard Source Ledger
 
-Updated: 2026-12-09
+Updated: 2026-12-10
 
 ## Method
+
+## 2026-12-10 Verified Updates and Review Checks
+
+- Window: 9 December 06:15 to 10 December 06:15 IST (00:45 UTC to 00:45 UTC). The U.S. 8 December dated supply bulletin falls within the window.
+- SABCS 9 December sessions and official AACR press program: https://sabcs.org/events/?_session-date=2026-12-09 and https://www.aacr.org/about-the-aacr/newsroom/scientific-meetings/official-press-programs-from-aacr-scientific-meetings-and-conferences/san-antonio-breast-cancer-symposium-2026-press-program/
+- OptiTROP-Breast03: https://doi.org/10.1056/NEJMoa2611997
+  https://www.aacr.org/about-the-aacr/newsroom/news-releases/first-line-sacituzumab-tirumotecan-outperformed-chemotherapy-for-triple-negative-breast-cancer-in-optitrop-breast03-clinical-trial/
+- SWOG S1418 / BR006: https://www.onclive.com/view/adjuvant-pembrolizumab-does-not-significantly-improve-idfs-in-tnbc-with-residual-disease
+  https://www.swog.org/clinical-trials/s1418br006
+- Vinblastine supply update: https://www.ashp.org/drug-shortages/current-shortages/drug-shortage-detail.aspx?id=1261
+  https://www.fresenius-kabi.com/content/dam/fresenius-kabi/us/documents/resource-center/par/Product-Availability.pdf#page=19
+- Early-onset colorectal presentation: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857723
+  https://jamanetwork.com/journals/jamanetworkopen/currentissue
+- Thyroid cancer and pregnancy: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857728
+  https://jamanetwork.com/journals/jamanetworkopen/currentissue
+- NeoTRACT de-escalation: https://www.aacr.org/about-the-aacr/newsroom/news-releases/skipping-anthracycline-based-chemoimmunotherapy-may-be-an-option-for-some-patients-with-triple-negative-breast-cancer/
+  https://www.cancer.gov/research/participate/clinical-trials-search/v?id=NCI-2023-00467
+- Famitinib neoadjuvant trial: https://www.onclive.com/view/neoadjuvant-famitinib-plus-camrelizumab-chemo-improves-pcr-rate-in-stage-ii-iii-tnbc
+  https://clinicaltrials.gov/study/NCT05999149
+- Ataraxis CTX / TAILORx: https://www.aacr.org/about-the-aacr/newsroom/news-releases/an-ai-model-may-improve-treatment-selection-for-intermediate-risk-hr-positive-her2-negative-breast-cancer/
+  https://clinicaltrials.gov/study/NCT00310180
+- HARMONY molecular subtyping: https://sabcs.org/events/2026/rapid-fire-3-2/
+  https://www.tbcrc.org/node/321
+- OptiTROP registry and sponsor disclosure: https://clinicaltrials.gov/study/NCT06279364 and https://uk.advfn.com/stock-market/share-news/Results-from-the-Phase-III-OptiTROP-Breast03-Study/99873984
+- SWOG presenter cross-check: https://ascopost.com/multimedia/newsreels/2026/triple-negative-breast-cancer-adjuvant-pembrolizumab-for-residual-disease-after-neoadjuvant-chemotherapy/
+- ASHP chronology confirms an existing vinblastine shortage: https://www.ashp.org/drug-shortages/current-shortages/drug-shortages-list?page=CurrentShortages
+- Excluded earlier CRYSTAL-SIX results (RSNA first reported 1 December); reserved later SABCS surgery/radiotherapy and oral endocrine sessions for their release dates. HARMONY is a conference presentation, not an approved new testing indication.
+  https://www.rsna.org/media/press/2026/2689
+  https://sabcs.org/program-print/?sabcs_year=2026
+- FDA IHC device reclassification was a November proposal, not a 9 December final order. Other shortage screeners mixed existing status, supplier-specific changes and dates; did not announce new national carboplatin/azacitidine shortages without a verified material change. No new India price, authorization or public-health policy verified.
+  https://www.federalregister.gov/d/2026-23005
+  https://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications
+  https://www.ema.europa.eu/en/news
+  https://cdsco.gov.in/
+  https://www.nppa.gov.in/
+  https://www.who.int/news
 
 ## 2026-12-09 Verified Updates and Review Checks
 
