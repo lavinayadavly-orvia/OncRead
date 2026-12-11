@@ -1,5 +1,12 @@
 # Dashboard Changelog
 
+## 2026-12-11 - Myeloma Label Changes, Local Therapy and Time in Care
+
+- Added two FDA myeloma records covering the expanded teclistamab monotherapy indication and both talquetamab actions. Kept U.S. indications separate from Indian access evidence.
+- Added POSNOC's missed noninferiority endpoint and bounded conference readouts from AMATERAS-BC, PROSPECT and NEONOD2. Added quantitative evidence gaps to the OTHAR and DYAMOND watchlist records.
+- Added peer-reviewed surveillance data after prostate focal ablation and Ontario lung cancer health care contact days. These fit the existing watchlist categories and detail panel; no schema, navigation, rating or Word report changes.
+- Recorded reviewed sources and exclusions, including out-of-window news, indirect comparisons, pilot feasibility and unverified India cost/access claims.
+
 ## 2026-12-10 - Breast Cancer Trials, Diagnostic Evidence and Vinblastine Supply
 
 - Added the peer-reviewed OptiTROP-Breast03 PFS result with immature OS, the negative adjuvant-only SWOG S1418 analysis, and conference evidence from NeoTRACT and BCTOP-T-N01.

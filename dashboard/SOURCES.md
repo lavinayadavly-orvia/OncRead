@@ -1,8 +1,35 @@
 # Dashboard Source Ledger
 
-Updated: 2026-12-10
+Updated: 2026-12-11
 
 ## Method
+
+## 2026-12-11 Verified Updates and Review Checks
+
+- Window: 10 December 06:15 to 11 December 06:15 IST (00:45 to 00:45 UTC). The 10 December CST late-afternoon breast sessions ended before the India cutoff.
+- Sources for the records above, including official SABCS program, regulators, studies and corroboration:
+  - FDA, 10 December; MajesTEC-9, NCT05572515.
+  - https://www.fda.gov/drugs/cancer-approvals/fda-approves-teclistamab-relapsed-or-refractory-multiple-myeloma
+  - FDA, 10 December; MonumenTAL-3, NCT05455320.
+  - https://www.fda.gov/drugs/cancer-approvals/fda-approves-two-additional-multiple-myeloma-indications-talquetamab-tgvs
+  - SABCS GS2-5, 10 December; NCT02401685.
+  - https://www.hmpgloballearningnetwork.com/site/onc/news/posnoc-misses-noninferiority-endpoint-omission-axillary-treatment
+  - SABCS GS2-1, 10 December; JCOG1806.
+  - https://medicalxpress.com/news/2026-12-women-early-stage-her2-positive.html
+  - SABCS GS2-3, 10 December.
+  - https://www.aacr.org/about-the-aacr/newsroom/news-releases/mri-may-help-identify-which-patients-with-early-stage-breast-cancer-can-skip-radiotherapy-after-surgery/
+  - SABCS GS2-4, 10 December.
+  - https://www.aacr.org/about-the-aacr/newsroom/news-releases/axillary-dissection-may-be-safely-omitted-in-breast-cancer-patients-with-micrometastases-after-neoadjuvant-chemotherapy/
+  - JAMA Network Open, 10 December; DOI 10.1001/jamanetworkopen.2026.48259.
+  - https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857780
+  - JAMA Network Open, 10 December; DOI 10.1001/jamanetworkopen.2026.48241.
+  - https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857776
+  - SABCS RF6-6, 10 December CST (11 December IST before cutoff).
+  - https://sabcs.org/program-print/?sabcs_year=2026
+  - SABCS RF5-1, 10 December CST (11 December IST); ISRCTN74193022.
+- India: CDSCO's distinct March CT-18 entry is not evidence of authorization for the new U.S. talquetamab combinations. Source: https://www.cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadBiologicalrDNA/CT-18%20Approvals%20Jan%2C%202020%20-%20march%202026.pdf#page=41
+- Broad scan: FDA oncology notices; EMA and other national regulator notices indexed for the period; WHO/IARC; CDSCO and India public/procurement notices; JAMA and SABCS, trial registries and official issuer disclosures. No verified new India price, procurement change or launch for the listed interventions.
+- Omissions: FDA accelerated-approval patient labeling and adjuvant giredestrant actions were dated 23 November despite recurring on an index. SERENA-4 detailed presentation was after cutoff. Celcuity's matched indirect comparison was not treated as evidence of comparative superiority. The thyroid decision-aid pilot supports feasibility, not changes in treatment choice (https://media.jamanetwork.com/media-releases/10.1001/jamaoto.2026.3952). REDUSE earlier overall readout was not republished as new; breast-stratum data and separate Tata Memorial surgical abstract lacked verified quantitative details for this edition.
 
 ## 2026-12-10 Verified Updates and Review Checks
 
