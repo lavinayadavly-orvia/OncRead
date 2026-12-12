@@ -8,6 +8,9 @@ Updated: 2026-12-12
 
 - Window: 11 December 06:15 to 12 December 06:15 IST (11 December 00:45 to 12 December 00:45 UTC). The EU meeting ended on 10 December, with the outcomes publicly posted 11 December. The 10 December UK taletrectinib authorization is noted alongside the new EU opinion.
 - Evidence and corroboration:
+  - https://www.ema.europa.eu/en/medicines/human/variation/keytruda-3
+  - https://ascopubs.org/doi/10.1200/JCO-24-01887
+  - https://www.ema.europa.eu/en/medicines/human/EPAR/pimjetmi
   - UK notice 10 December; CHMP adopted 10 December and published 11 December; TRUST-I/II DOI 10.1200/JCO-25-00275.
   - https://www.ema.europa.eu/en/medicines/human/EPAR/talemqi
   - CHMP opinion adopted 10 December and publicly posted 11 December; NCT05471843.

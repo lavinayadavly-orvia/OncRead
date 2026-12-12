@@ -2,7 +2,7 @@
 
 ## 2026-12-12 - UK and EU Regulatory Decisions, SABCS Readouts and Oncofertility
 
-- Added UK authorization and the distinct EU positive opinion for taletrectinib; EU recommendations for sonrotoclax and the CuraTeQ bevacizumab biosimilar; and the EU negative opinion on pimicotinib. Logged pending product-specific Herzuma and Keytruda terms separately.
+- Added UK authorization and the distinct EU positive opinion for taletrectinib; EU recommendations for sonrotoclax, the CuraTeQ bevacizumab biosimilar, and adjuvant pembrolizumab in high-risk dMMR endometrial cancer; and the EU negative opinion on pimicotinib. Logged pending product-specific Herzuma terms separately.
 - Added detailed SERENA-4 and EMBER-3 results without presenting a missed statistical boundary as success. Added HORIZON-Breast07, ADAPT-HER2-IV and STOP-HER2 with explicit interim, subgroup and nonrandomized limitations.
 - Added peer-reviewed Canadian live-birth follow-up after immunotherapy; the unadjusted findings do not establish equivalent fertility or pregnancy safety.
 - Recorded omission rationale and official source links. Existing detail panels and watchlist cover these records. No data schema, layout, evidence-rating or Word report changes.
