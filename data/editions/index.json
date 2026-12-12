@@ -1,8 +1,25 @@
 {
-  "generatedAt": "2026-12-11T03:14:40.855Z",
-  "currentEditionId": "2026-12-11",
-  "currentEditionLabel": "11 December 2026",
+  "generatedAt": "2026-12-12T00:48:07.624Z",
+  "currentEditionId": "2026-12-12",
+  "currentEditionLabel": "12 December 2026",
   "editions": [
+    {
+      "id": "2026-12-12",
+      "editionLabel": "12 December 2026",
+      "preparedLabel": "December 12 Morning Edition",
+      "monthKey": "2026-12",
+      "monthLabel": "December 2026",
+      "summary": "Potential additional option for a population with few treatments after a BTK inhibitor.",
+      "file": "/data/editions/2026-12-12.json",
+      "metrics": {
+        "insights": 4,
+        "treatments": 38,
+        "followupApprovals": 8,
+        "indiaMarketed": 4,
+        "watchlistSignals": 159,
+        "verifiedRecords": 208
+      }
+    },
     {
       "id": "2026-12-11",
       "editionLabel": "11 December 2026",
@@ -1997,8 +2014,36 @@
     {
       "monthKey": "2026-12",
       "monthLabel": "December 2026",
-      "leadEditionId": "2026-12-11",
+      "leadEditionId": "2026-12-12",
       "highlights": [
+        {
+          "editionId": "2026-12-12",
+          "editionLabel": "12 December 2026",
+          "tag": "Positive CHMP opinion; Commission decision pending at cutoff",
+          "title": "EU committee recommends conditional sonrotoclax authorization in mantle cell lymphoma",
+          "summary": "Potential additional option for a population with few treatments after a BTK inhibitor."
+        },
+        {
+          "editionId": "2026-12-12",
+          "editionLabel": "12 December 2026",
+          "tag": "Latest verified approval",
+          "title": "Bezuclastinib + Sunitinib After Imatinib-Treated Advanced GIST",
+          "summary": "FDA approval and US launch 24 November 2026"
+        },
+        {
+          "editionId": "2026-12-12",
+          "editionLabel": "12 December 2026",
+          "tag": "Highest-impact treatment pool",
+          "title": "Dostarlimab for dMMR/MSI-H Locally Advanced Rectal Cancer",
+          "summary": "FDA granted accelerated approval to dostarlimab for adults with previously untreated Stage II/III dMMR or MSI-H locally advanced rectal cancer. Patients with a clinical complete response can enter intensive non-operative surveillance, creating an approved immunotherapy-first organ-preservation pathway while confirmatory clinical benefit remains required."
+        },
+        {
+          "editionId": "2026-12-12",
+          "editionLabel": "12 December 2026",
+          "tag": "CHMP negative opinion; not an efficacy failure or U.S. withdrawal",
+          "title": "EU committee recommends refusal of pimicotinib for TGCT",
+          "summary": "Demonstrates why positive placebo-controlled results and approval in another jurisdiction do not guarantee EU entry."
+        },
         {
           "editionId": "2026-12-11",
           "editionLabel": "11 December 2026",
@@ -2009,34 +2054,6 @@
         {
           "editionId": "2026-12-11",
           "editionLabel": "11 December 2026",
-          "tag": "Latest verified approval",
-          "title": "Bezuclastinib + Sunitinib After Imatinib-Treated Advanced GIST",
-          "summary": "FDA approval and US launch 24 November 2026"
-        },
-        {
-          "editionId": "2026-12-11",
-          "editionLabel": "11 December 2026",
-          "tag": "Highest-impact treatment pool",
-          "title": "Dostarlimab for dMMR/MSI-H Locally Advanced Rectal Cancer",
-          "summary": "FDA granted accelerated approval to dostarlimab for adults with previously untreated Stage II/III dMMR or MSI-H locally advanced rectal cancer. Patients with a clinical complete response can enter intensive non-operative surveillance, creating an approved immunotherapy-first organ-preservation pathway while confirmatory clinical benefit remains required."
-        },
-        {
-          "editionId": "2026-12-11",
-          "editionLabel": "11 December 2026",
-          "tag": "Conference-only; prespecified noninferiority margin missed",
-          "title": "POSNOC misses noninferiority for omitting further axillary treatment",
-          "summary": "Quantifies a trade-off between better regional control and arm morbidity."
-        },
-        {
-          "editionId": "2026-12-10",
-          "editionLabel": "10 December 2026",
-          "tag": "Peer-reviewed interim Phase III; no proven overall survival benefit",
-          "title": "OptiTROP-Breast03 improves first-line PFS; survival remains immature",
-          "summary": "A randomized PFS benefit is relevant where first-line immunotherapy is not appropriate, but cannot rank competing ADCs."
-        },
-        {
-          "editionId": "2026-12-10",
-          "editionLabel": "10 December 2026",
           "tag": "Latest verified approval",
           "title": "Bezuclastinib + Sunitinib After Imatinib-Treated Advanced GIST",
           "summary": "FDA approval and US launch 24 November 2026"

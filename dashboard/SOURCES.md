@@ -1,8 +1,43 @@
 # Dashboard Source Ledger
 
-Updated: 2026-12-11
+Updated: 2026-12-12
 
 ## Method
+
+## 2026-12-12 Verified Updates and Review Checks
+
+- Window: 11 December 06:15 to 12 December 06:15 IST (11 December 00:45 to 12 December 00:45 UTC). The EU meeting ended on 10 December, with the outcomes publicly posted 11 December. The 10 December UK taletrectinib authorization is noted alongside the new EU opinion.
+- Evidence and corroboration:
+  - UK notice 10 December; CHMP adopted 10 December and published 11 December; TRUST-I/II DOI 10.1200/JCO-25-00275.
+  - https://www.ema.europa.eu/en/medicines/human/EPAR/talemqi
+  - CHMP opinion adopted 10 December and publicly posted 11 December; NCT05471843.
+  - https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi
+  - CHMP adopted 10 December; opinion made public 11 December.
+  - https://www.ema.europa.eu/en/medicines/human/EPAR/bevqolva
+  - CHMP outcome public 11 December; MANEUVER NCT05804045.
+  - https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026
+  - 11 December SABCS GS3-2; NCT04711252.
+  - https://www.onclive.com/view/first-line-camizestrant-plus-palbociclib-misses-pfs-end-point-in-er-her2-advanced-breast-cancer
+  - 11 December SABCS GS3-1; NCT04975308.
+  - https://www.onclive.com/view/final-ember-3-analysis-shows-numerical-os-gain-with-imlunestrant-in-esr1-mutated-breast-cancer
+  - 11 December SABCS GS3; NCT06057610.
+  - https://www.targetedonc.com/view/sabcs-2026-friday-presentation-recap-serds-her2
+  - 11 December SABCS GS3-8.
+  - https://www.aacr.org/about-the-aacr/newsroom/news-releases/neoadjuvant-trastuzumab-deruxtecan-may-be-a-chemotherapy-free-option-for-certain-women-with-stage-2-her2-positive-breast-cancer/
+  - 11 December SABCS GS3-10, TBCRC 062.
+  - https://www.aacr.org/about-the-aacr/newsroom/news-releases/patients-with-metastatic-her2-positive-breast-cancer-who-experienced-durable-responses-to-her2-targeted-therapy-may-stop-treatment-after-three-years/
+  - 11 December 11:00 EST journal release; DOI 10.1001/jamanetworkopen.2026.48547.
+  - https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857918
+  - CHMP 7-10 December meeting, public highlights 11 December.
+  - https://ascopubs.org/doi/10.1200/JCO-25-00275
+  - https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-sonrotoclax-relapsed-or-refractory-mantle-cell-lymphoma
+  - https://www.fda.gov/drugs/cancer-approvals/fda-approves-pimicotinib-symptomatic-tenosynovial-giant-cell-tumor
+  - https://clinicaltrials.gov/study/NCT04711252
+  - https://clinicaltrials.gov/study/NCT04975308
+  - https://www.nejm.org/doi/abs/10.1056/NEJMoa2410858
+  - https://nsearchives.nseindia.com/corporate/AUROPHARMA_16052026094956_LtrToSEsCurateqBevacizumab16052026.pdf
+- Search coverage: FDA oncology and shortage notices; EMA and MHRA; other national regulator, CDSCO, India procurement and PIB notices; WHO/IARC; peer-reviewed oncology and care delivery journals, SABCS abstracts and trial registries. No verified new India authorization, reimbursement, procurement price or launch was inferred from the documented overseas actions.
+- Omissions considered: UK linvoseltamab reflects an earlier decision; 11 December JAMA news on surveillance mammography recaps existing research (https://jamanetwork.com/journals/jama/fullarticle/2858219). The December 11 colorectal blood-test news release covered an earlier case-control report and does not establish screening utility (https://pubmed.ncbi.nlm.nih.gov/43098956/). The adverse-event reporting editorial went online on December 2 (https://doi.org/10.1093/jnci/djag426). MINDACT digital pathology issuer results (https://agendia.com/agendia-unveils-clinical-validation-of-ai-driven-digital-pathology-assay-in-mindact-trial/) are retrospective prognostic validation, not evidence of treatment selection or equivalence to a genomic assay. No new evidence verified to move OTHAR or DYAMOND out of the prior watchlist.
 
 ## 2026-12-11 Verified Updates and Review Checks
 
