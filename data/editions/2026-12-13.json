@@ -1,0 +1,94 @@
+{
+  "id": "2026-12-13",
+  "editionLabel": "13 December 2026",
+  "preparedLabel": "December 13 Morning Edition",
+  "monthKey": "2026-12",
+  "monthLabel": "December 2026",
+  "summary": "Captures barriers not measured by drug price or clinical endpoints.",
+  "provenance": "Generated from the current working tree.",
+  "metrics": {
+    "insights": 4,
+    "treatments": 38,
+    "followupApprovals": 8,
+    "indiaMarketed": 4,
+    "watchlistSignals": 174,
+    "verifiedRecords": 223
+  },
+  "headlines": [
+    {
+      "tag": "Prospective observational conference study",
+      "title": "Financial hardship often persists after starting CAR-T or bispecific therapy",
+      "summary": "Captures barriers not measured by drug price or clinical endpoints."
+    },
+    {
+      "tag": "Latest verified approval",
+      "title": "Bezuclastinib + Sunitinib After Imatinib-Treated Advanced GIST",
+      "summary": "FDA approval and US launch 24 November 2026"
+    },
+    {
+      "tag": "Highest-impact treatment pool",
+      "title": "Dostarlimab for dMMR/MSI-H Locally Advanced Rectal Cancer",
+      "summary": "FDA granted accelerated approval to dostarlimab for adults with previously untreated Stage II/III dMMR or MSI-H locally advanced rectal cancer. Patients with a clinical complete response can enter intensive non-operative surveillance, creating an approved immunotherapy-first organ-preservation pathway while confirmatory clinical benefit remains required."
+    },
+    {
+      "tag": "Exploratory sponsor-reported follow-up; OS confidence interval crosses 1",
+      "title": "Seven-year POLARIX update does not establish an overall survival advantage",
+      "summary": "Long follow-up informs survivorship and need for later treatment without proving an OS advantage."
+    }
+  ],
+  "spotlight": [
+    {
+      "route": {
+        "view": "treatments",
+        "kind": "detail",
+        "targetId": "bezuclastinib-sunitinib-gist"
+      },
+      "title": "Bezuclastinib + Sunitinib After Imatinib-Treated Advanced GIST",
+      "subtitle": "FDA approval and US launch 24 November 2026",
+      "date": 1795478400000
+    },
+    {
+      "route": {
+        "view": "treatments",
+        "kind": "detail",
+        "targetId": "dostarlimab-azur1-rectal-cancer"
+      },
+      "title": "Dostarlimab for dMMR/MSI-H Locally Advanced Rectal Cancer",
+      "subtitle": "Single-arm Phase II; FDA accelerated approval · US accelerated approval; India indication unverified",
+      "date": 0
+    },
+    {
+      "route": {
+        "view": "followup",
+        "kind": "followup",
+        "targetId": "matterhorn"
+      },
+      "title": "Durvalumab + FLOT",
+      "subtitle": "FDA approval · 25 Nov 2025",
+      "date": 0
+    },
+    {
+      "route": {
+        "view": "watchlist",
+        "kind": "watchlist",
+        "targetId": "vinblastine-us-supply-dec-2026"
+      },
+      "title": "U.S. vinblastine shortage persists; supplier estimates January release",
+      "subtitle": "Dated ASHP supply update; not a new shortage",
+      "date": 0
+    }
+  ],
+  "sourceCount": 223,
+  "routeSummary": {
+    "approval": {
+      "route": {
+        "view": "treatments",
+        "kind": "detail",
+        "targetId": "bezuclastinib-sunitinib-gist"
+      },
+      "title": "Bezuclastinib + Sunitinib After Imatinib-Treated Advanced GIST",
+      "subtitle": "FDA approval and US launch 24 November 2026",
+      "date": 1795478400000
+    }
+  }
+}

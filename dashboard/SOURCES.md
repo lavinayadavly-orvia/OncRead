@@ -1,8 +1,47 @@
 # Dashboard Source Ledger
 
-Updated: 2026-12-12
+Updated: 2026-12-13
 
 ## Method
+
+## 2026-12-13 Verified Updates and Review Checks
+
+- Window: 12 December 06:15 through 13 December 06:15 IST (00:45 UTC to 00:45 UTC). Included official ASH embargo lifts at 07:00 and 07:30 CST on 12 December, even when podium presentations followed later. ADVANCE journal release at 18:30 EST was before cutoff.
+- Primary and corroborating sources:
+  - 12 December ASH abstract 309; institution release in the review window.
+  - https://www.cityofhope.org/about-city-of-hope/newsroom/nearly-40-of-patients-initiating-car-t-cell-therapy
+  - 12 December ASH abstract 291.
+  - 12 December ASH abstract 111; NCT03710603.
+  - https://onlineprogram.hematology.org/paper-details.aspx?pid=688050
+  - 12 December 07:00 CST embargo release; abstract 6; NCT04002297.
+  - https://onlineprogram.hematology.org/paper-details.aspx?pid=695083
+  - 12 December 07:00 CST embargo release; abstract 919; NCT06508658.
+  - https://onlineprogram.hematology.org/paper-details.aspx?pid=684776
+  - 12 December 07:00 CST embargo release; abstract 920; NCT04384484.
+  - https://onlineprogram.hematology.org/paper-details.aspx?pid=684777
+  - 12 December 07:00 CST embargo release; abstract 540.
+  - https://onlineprogram.hematology.org/paper-details.aspx?pid=683767
+  - 12 December 07:30 CST press embargo release; abstract 114; NCT04975997.
+  - https://www.hematology.org/News-and-Media/Press-Releases/2026/Iberdomide-Containing-Regimen-Doubles-Survival-in-Patients-with-MM
+  - 12 December 07:30 CST embargo release; abstract 426; NCT06208150.
+  - https://onlineprogram.hematology.org/paper-details.aspx?pid=692431
+  - 12 December 07:30 CST embargo release; abstract 424; NCT05020236.
+  - https://onlineprogram.hematology.org/paper-details.aspx?pid=695073
+  - 12 December 07:30 CST embargo release; abstract 110.
+  - https://onlineprogram.hematology.org/paper-details.aspx?pid=688049
+  - 12 December Roche public release; POLARIX NCT03274492.
+  - https://www.roche.com/media/releases/med-cor-2026-12-12
+  - 12 December at 09:00 EST, ASH issuer release; SUMMIT and APEX.
+  - https://investors.cogentbio.com/news-releases/news-release-details/cogent-biosciences-announces-updated-clinical-results
+  - 12 December 18:30 EST journal release before IST cutoff; abstract 2241, NCT04268498.
+  - https://jamanetwork.com/journals/jamaoncology/fullarticle/2857884
+  - https://media.jamanetwork.com/media-releases/10.1001/jamaoncol.2026.5351
+  - https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-iberdomide-daratumumab-and-hyaluronidase-fihj-and-dexamethasone
+  - https://pubmed.ncbi.nlm.nih.gov/42790445/
+  - https://sohoinsider.com/meetings-conferences/ash-2026/swetha-thiruvengadam-md-on-financial-and-time-toxicity-of-car-t-and-bispecific-antibodies/
+  - https://www.hematology.org/News-and-Media/Press-Releases/2026/2026-ASH-Annual-Press-Program
+- Scope checked: FDA, EMA, MHRA, CDSCO, Indian procurement/NPPA and PIB, WHO/IARC, trial registries, peer-reviewed sources and ASH. No verified new India price, launch, procurement or approval for the recorded use was inferred from an international trial.
+- Omissions considered: older iberdomide FDA accelerated approval is context, not a new regulatory decision. ASCO myeloma guideline version 2026.1.3 was first published 30 September (https://pubmed.ncbi.nlm.nih.gov/42814948/). A December 12 digest linked December 11 CERVINO, lung follow-up and CAR-T airway reports without confirming a first-public timestamp in this window (https://oncorift.com/news/oncology-research-briefing-2026-12-12/). A separate CAR-T second-malignancy abstract (https://onlineprogram.hematology.org/paper-details.aspx?pid=683440) was scheduled for 13 December and had no verified new in-window release. No care policy or conversion was inferred from survey-based burden.
 
 ## 2026-12-12 Verified Updates and Review Checks
 

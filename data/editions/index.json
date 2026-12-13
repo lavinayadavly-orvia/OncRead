@@ -1,8 +1,25 @@
 {
-  "generatedAt": "2026-12-12T00:50:16.039Z",
-  "currentEditionId": "2026-12-12",
-  "currentEditionLabel": "12 December 2026",
+  "generatedAt": "2026-12-13T00:53:50.691Z",
+  "currentEditionId": "2026-12-13",
+  "currentEditionLabel": "13 December 2026",
   "editions": [
+    {
+      "id": "2026-12-13",
+      "editionLabel": "13 December 2026",
+      "preparedLabel": "December 13 Morning Edition",
+      "monthKey": "2026-12",
+      "monthLabel": "December 2026",
+      "summary": "Captures barriers not measured by drug price or clinical endpoints.",
+      "file": "/data/editions/2026-12-13.json",
+      "metrics": {
+        "insights": 4,
+        "treatments": 38,
+        "followupApprovals": 8,
+        "indiaMarketed": 4,
+        "watchlistSignals": 174,
+        "verifiedRecords": 223
+      }
+    },
     {
       "id": "2026-12-12",
       "editionLabel": "12 December 2026",
@@ -2014,8 +2031,36 @@
     {
       "monthKey": "2026-12",
       "monthLabel": "December 2026",
-      "leadEditionId": "2026-12-12",
+      "leadEditionId": "2026-12-13",
       "highlights": [
+        {
+          "editionId": "2026-12-13",
+          "editionLabel": "13 December 2026",
+          "tag": "Prospective observational conference study",
+          "title": "Financial hardship often persists after starting CAR-T or bispecific therapy",
+          "summary": "Captures barriers not measured by drug price or clinical endpoints."
+        },
+        {
+          "editionId": "2026-12-13",
+          "editionLabel": "13 December 2026",
+          "tag": "Latest verified approval",
+          "title": "Bezuclastinib + Sunitinib After Imatinib-Treated Advanced GIST",
+          "summary": "FDA approval and US launch 24 November 2026"
+        },
+        {
+          "editionId": "2026-12-13",
+          "editionLabel": "13 December 2026",
+          "tag": "Highest-impact treatment pool",
+          "title": "Dostarlimab for dMMR/MSI-H Locally Advanced Rectal Cancer",
+          "summary": "FDA granted accelerated approval to dostarlimab for adults with previously untreated Stage II/III dMMR or MSI-H locally advanced rectal cancer. Patients with a clinical complete response can enter intensive non-operative surveillance, creating an approved immunotherapy-first organ-preservation pathway while confirmatory clinical benefit remains required."
+        },
+        {
+          "editionId": "2026-12-13",
+          "editionLabel": "13 December 2026",
+          "tag": "Exploratory sponsor-reported follow-up; OS confidence interval crosses 1",
+          "title": "Seven-year POLARIX update does not establish an overall survival advantage",
+          "summary": "Long follow-up informs survivorship and need for later treatment without proving an OS advantage."
+        },
         {
           "editionId": "2026-12-12",
           "editionLabel": "12 December 2026",
@@ -2026,34 +2071,6 @@
         {
           "editionId": "2026-12-12",
           "editionLabel": "12 December 2026",
-          "tag": "Latest verified approval",
-          "title": "Bezuclastinib + Sunitinib After Imatinib-Treated Advanced GIST",
-          "summary": "FDA approval and US launch 24 November 2026"
-        },
-        {
-          "editionId": "2026-12-12",
-          "editionLabel": "12 December 2026",
-          "tag": "Highest-impact treatment pool",
-          "title": "Dostarlimab for dMMR/MSI-H Locally Advanced Rectal Cancer",
-          "summary": "FDA granted accelerated approval to dostarlimab for adults with previously untreated Stage II/III dMMR or MSI-H locally advanced rectal cancer. Patients with a clinical complete response can enter intensive non-operative surveillance, creating an approved immunotherapy-first organ-preservation pathway while confirmatory clinical benefit remains required."
-        },
-        {
-          "editionId": "2026-12-12",
-          "editionLabel": "12 December 2026",
-          "tag": "CHMP negative opinion; not an efficacy failure or U.S. withdrawal",
-          "title": "EU committee recommends refusal of pimicotinib for TGCT",
-          "summary": "Demonstrates why positive placebo-controlled results and approval in another jurisdiction do not guarantee EU entry."
-        },
-        {
-          "editionId": "2026-12-11",
-          "editionLabel": "11 December 2026",
-          "tag": "U.S. FDA label expansion",
-          "title": "FDA expands teclistamab monotherapy in relapsed or refractory myeloma",
-          "summary": "Makes single-agent treatment available earlier to eligible U.S. patients."
-        },
-        {
-          "editionId": "2026-12-11",
-          "editionLabel": "11 December 2026",
           "tag": "Latest verified approval",
           "title": "Bezuclastinib + Sunitinib After Imatinib-Treated Advanced GIST",
           "summary": "FDA approval and US launch 24 November 2026"
