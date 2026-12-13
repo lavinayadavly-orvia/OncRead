@@ -8,6 +8,8 @@ Updated: 2026-12-13
 
 - Window: 12 December 06:15 through 13 December 06:15 IST (00:45 UTC to 00:45 UTC). Included official ASH embargo lifts at 07:00 and 07:30 CST on 12 December, even when podium presentations followed later. ADVANCE journal release at 18:30 EST was before cutoff.
 - Primary and corroborating sources:
+  - https://onlineprogram.hematology.org/paper-details.aspx?pid=693937
+  - https://www.onclive.com/view/daratumumab-improves-os-in-high-risk-smoldering-myeloma-in-final-aquila-analysis
   - 12 December ASH abstract 309; institution release in the review window.
   - https://www.cityofhope.org/about-city-of-hope/newsroom/nearly-40-of-patients-initiating-car-t-cell-therapy
   - 12 December ASH abstract 291.

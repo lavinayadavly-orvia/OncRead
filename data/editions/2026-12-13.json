@@ -4,21 +4,21 @@
   "preparedLabel": "December 13 Morning Edition",
   "monthKey": "2026-12",
   "monthLabel": "December 2026",
-  "summary": "Captures barriers not measured by drug price or clinical endpoints.",
+  "summary": "Adds long-term survival information to the decision of when to treat a high-risk precursor condition.",
   "provenance": "Generated from the current working tree.",
   "metrics": {
     "insights": 4,
     "treatments": 38,
     "followupApprovals": 8,
     "indiaMarketed": 4,
-    "watchlistSignals": 174,
-    "verifiedRecords": 223
+    "watchlistSignals": 175,
+    "verifiedRecords": 224
   },
   "headlines": [
     {
-      "tag": "Prospective observational conference study",
-      "title": "Financial hardship often persists after starting CAR-T or bispecific therapy",
-      "summary": "Captures barriers not measured by drug price or clinical endpoints."
+      "tag": "Final randomized Phase III follow-up; conference-only update",
+      "title": "Final AQUILA follow-up reports a seven-year survival benefit in high-risk smoldering myeloma",
+      "summary": "Adds long-term survival information to the decision of when to treat a high-risk precursor condition."
     },
     {
       "tag": "Latest verified approval",
@@ -78,7 +78,7 @@
       "date": 0
     }
   ],
-  "sourceCount": 223,
+  "sourceCount": 224,
   "routeSummary": {
     "approval": {
       "route": {

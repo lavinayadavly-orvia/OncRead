@@ -3,7 +3,7 @@
 ## 2026-12-13 - ASH Trial Results, Transplant Radiation and Financial Burden
 
 - Added ASH embargo releases covering MANGROVE, EPCORE DLBCL-4, LOTIS-5, MAJIC, EXCALIBER-RRMM, MonumenTAL-6, MagnetisMM-5 and the small MajesTEC-5 cohort. Distinguished PFS from OS, interim response evidence from primary results, and LOTIS-5 adverse-event reporting windows.
-- Added POLARIX exploratory long-term OS, ADVANCE randomized myeloma data, PERSEUS protocol-guided stopping follow-up, and sponsor-reported SUMMIT/APEX symptom and safety findings with distinct populations and designs.
+- Added POLARIX exploratory long-term OS, AQUILA final survival in high-risk smoldering myeloma, ADVANCE randomized myeloma data, PERSEUS protocol-guided stopping follow-up, and sponsor-reported SUMMIT/APEX symptom and safety findings with distinct populations and designs.
 - Added City of Hope prospective financial/time burden findings and the single-arm targeted radiation conditioning trial in AML. Neither yields a new cost, authorization or care-policy claim.
 - Logged source windows and exclusions. Existing watchlist and details support these developments; no schema, layout, evidence-rating or Word report changes.
 
