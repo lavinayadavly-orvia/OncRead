@@ -1,5 +1,12 @@
 # Dashboard Changelog
 
+## 2026-12-14 - AML, Transplant Supportive Care and Older-Adult Colon Cancer Toxicity
+
+- Added HOVON150 interim event-free survival, VICEROY and cAMeLot-1 activity and harms, and dual CAR-T salvage in pediatric and young adult B-ALL. Regulatory and access implications are not inferred from the trials.
+- Added the randomized ADAGE toxicity analysis, the phase II acute GVHD prevention signal with its prespecified screening alpha, and a noncausal cohort assessment of second cancers after CAR-T.
+- Added the IsKia repeat-sample MRD analysis without interpreting it as a survival result.
+- Logged in-window sources, timing uncertainty and omissions. Existing watchlist and detail panels represent all eight updates; no schema, layout, rating logic or Word report change.
+
 ## 2026-12-13 - ASH Trial Results, Transplant Radiation and Financial Burden
 
 - Added ASH embargo releases covering MANGROVE, EPCORE DLBCL-4, LOTIS-5, MAJIC, EXCALIBER-RRMM, MonumenTAL-6, MagnetisMM-5 and the small MajesTEC-5 cohort. Distinguished PFS from OS, interim response evidence from primary results, and LOTIS-5 adverse-event reporting windows.

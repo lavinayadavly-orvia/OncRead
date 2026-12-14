@@ -1,8 +1,35 @@
 # Dashboard Source Ledger
 
-Updated: 2026-12-13
+Updated: 2026-12-14
 
 ## Method
+
+## 2026-12-14 Verified Updates and Review Checks
+
+- Review window: 13 December 06:15 through 14 December 06:15 IST (00:45 UTC to 00:45 UTC). Used ASH official December 13 embargo lifts and presentation times. The December 12 ADAGE journal article is included on its publication date; exact hour not reported in the available bibliographic record, and it was first identified in this review.
+- Primary and corroborating sources:
+  - 13 December 07:00 CST embargo release; ASH abstract 1; EU CT 2022-502832-37-00.
+  - https://onlineprogram.hematology.org/paper-details.aspx?pid=695078
+  - 12 December online in Digestive and Liver Disease; PMID 43180367; NCT02355379.
+  - https://pubmed.ncbi.nlm.nih.gov/43180367/
+  - 13 December 07:00 CST embargo; ASH abstract 569.
+  - https://onlineprogram.hematology.org/paper-details.aspx?pid=688434
+  - 13 December 07:00 CST embargo release; ASH abstract 559.
+  - https://onlineprogram.hematology.org/paper-details.aspx?pid=692112
+  - 13 December 07:00 CST embargo release; ASH abstract 901; NCT05520567.
+  - https://onlineprogram.hematology.org/paper-details.aspx?pid=690904
+  - 13 December ASH abstract 661; NCT04811560.
+  - https://onlineprogram.hematology.org/paper-details.aspx?pid=682717
+  - 13 December ASH abstract 627; NCT04483739.
+  - https://www.cancernetwork.com/view/isatuximab-krd-deepens-sustained-mrd-negativity-in-newly-diagnosed-myeloma
+  - 13 December ASH poster 4478, session opened at 18:00 CST before cutoff.
+  - https://onlineprogram.hematology.org/paper-details.aspx?pid=683440
+  - https://www.hematology.org/News-and-Media/Press-Releases/2026/2026-ASH-Annual-Press-Program
+  - https://euclinicaltrials.eu/ctis-public/view/2022-502832-37-00?lang=en
+  - https://clinicaltrials.gov/study/NCT02355379
+  - https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/fda-requires-boxed-warning-t-cell-malignancies-following-treatment-bcma-directed-or-cd19-directed
+- Scan covered FDA, EMA, MHRA, national regulatory and shortage sources, WHO/IARC, CDSCO, PIB and NPPA, as well as trial registries, solid-tumor journals and ASH. No new Indian approval, launch, price, procurement or coverage was verified for the recorded uses.
+- Omissions considered: earlier IGI/Glenmark TRIgnite-1 release (https://rss.globenewswire.com/news-release/2026/12/12/3420332/0/en/ichnos-glenmark-innovation-igi-announces-updated-clinical-data-of-isb-2001-abbv-2001-trispecific-t-cell-engager-in-heavily-pretreated-patients-with-relapsed-refractory-multiple-mye.html) was public on 12 December at 17:38 EST, before this review window, and its exchange copy was not counted as a new readout. MEASURE was presented in the preceding window (https://onlineprogram.hematology.org/paper-details.aspx?pid=688905). Previously posted ASH results were not republished merely because of a later review or presentation. Future embargo results were not anticipated.
 
 ## 2026-12-13 Verified Updates and Review Checks
 
