@@ -1,8 +1,25 @@
 {
-  "generatedAt": "2026-12-14T00:51:39.523Z",
-  "currentEditionId": "2026-12-14",
-  "currentEditionLabel": "14 December 2026",
+  "generatedAt": "2026-12-15T00:48:18.558Z",
+  "currentEditionId": "2026-12-15",
+  "currentEditionLabel": "15 December 2026",
   "editions": [
+    {
+      "id": "2026-12-15",
+      "editionLabel": "15 December 2026",
+      "preparedLabel": "December 15 Morning Edition",
+      "monthKey": "2026-12",
+      "monthLabel": "December 2026",
+      "summary": "Separates outpatient initiation from avoidance of admission and puts caregiver and bed capacity into the decision.",
+      "file": "/data/editions/2026-12-15.json",
+      "metrics": {
+        "insights": 4,
+        "treatments": 38,
+        "followupApprovals": 8,
+        "indiaMarketed": 4,
+        "watchlistSignals": 191,
+        "verifiedRecords": 240
+      }
+    },
     {
       "id": "2026-12-14",
       "editionLabel": "14 December 2026",
@@ -2048,8 +2065,36 @@
     {
       "monthKey": "2026-12",
       "monthLabel": "December 2026",
-      "leadEditionId": "2026-12-14",
+      "leadEditionId": "2026-12-15",
       "highlights": [
+        {
+          "editionId": "2026-12-15",
+          "editionLabel": "15 December 2026",
+          "tag": "Conference-only retrospective cohort; center-specific cost analysis",
+          "title": "Outpatient cilta-cel reduced early resource use at one center, but most patients were admitted",
+          "summary": "Separates outpatient initiation from avoidance of admission and puts caregiver and bed capacity into the decision."
+        },
+        {
+          "editionId": "2026-12-15",
+          "editionLabel": "15 December 2026",
+          "tag": "Latest verified approval",
+          "title": "Bezuclastinib + Sunitinib After Imatinib-Treated Advanced GIST",
+          "summary": "FDA approval and US launch 24 November 2026"
+        },
+        {
+          "editionId": "2026-12-15",
+          "editionLabel": "15 December 2026",
+          "tag": "Highest-impact treatment pool",
+          "title": "Dostarlimab for dMMR/MSI-H Locally Advanced Rectal Cancer",
+          "summary": "FDA granted accelerated approval to dostarlimab for adults with previously untreated Stage II/III dMMR or MSI-H locally advanced rectal cancer. Patients with a clinical complete response can enter intensive non-operative surveillance, creating an approved immunotherapy-first organ-preservation pathway while confirmatory clinical benefit remains required."
+        },
+        {
+          "editionId": "2026-12-15",
+          "editionLabel": "15 December 2026",
+          "tag": "Exploratory sponsor-reported follow-up; OS confidence interval crosses 1",
+          "title": "Seven-year POLARIX update does not establish an overall survival advantage",
+          "summary": "Long follow-up informs survivorship and need for later treatment without proving an OS advantage."
+        },
         {
           "editionId": "2026-12-14",
           "editionLabel": "14 December 2026",
@@ -2060,34 +2105,6 @@
         {
           "editionId": "2026-12-14",
           "editionLabel": "14 December 2026",
-          "tag": "Latest verified approval",
-          "title": "Bezuclastinib + Sunitinib After Imatinib-Treated Advanced GIST",
-          "summary": "FDA approval and US launch 24 November 2026"
-        },
-        {
-          "editionId": "2026-12-14",
-          "editionLabel": "14 December 2026",
-          "tag": "Highest-impact treatment pool",
-          "title": "Dostarlimab for dMMR/MSI-H Locally Advanced Rectal Cancer",
-          "summary": "FDA granted accelerated approval to dostarlimab for adults with previously untreated Stage II/III dMMR or MSI-H locally advanced rectal cancer. Patients with a clinical complete response can enter intensive non-operative surveillance, creating an approved immunotherapy-first organ-preservation pathway while confirmatory clinical benefit remains required."
-        },
-        {
-          "editionId": "2026-12-14",
-          "editionLabel": "14 December 2026",
-          "tag": "Exploratory sponsor-reported follow-up; OS confidence interval crosses 1",
-          "title": "Seven-year POLARIX update does not establish an overall survival advantage",
-          "summary": "Long follow-up informs survivorship and need for later treatment without proving an OS advantage."
-        },
-        {
-          "editionId": "2026-12-13",
-          "editionLabel": "13 December 2026",
-          "tag": "Final randomized Phase III follow-up; conference-only update",
-          "title": "Final AQUILA follow-up reports a seven-year survival benefit in high-risk smoldering myeloma",
-          "summary": "Adds long-term survival information to the decision of when to treat a high-risk precursor condition."
-        },
-        {
-          "editionId": "2026-12-13",
-          "editionLabel": "13 December 2026",
           "tag": "Latest verified approval",
           "title": "Bezuclastinib + Sunitinib After Imatinib-Treated Advanced GIST",
           "summary": "FDA approval and US launch 24 November 2026"

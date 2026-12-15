@@ -1,5 +1,12 @@
 # Dashboard Changelog
 
+## 2026-12-15 - Outpatient CAR-T, Melanoma Trial Initiation and Early Clinical Readouts
+
+- Added City of Hope outpatient cilta-cel admissions, safety and institutional direct costs, explicitly excluding the drug from the cost comparison. The existing watchlist detail fields accommodate caregiver and travel eligibility without extrapolating to India.
+- Added the peer-reviewed MRG004A dose-cohort findings; separated SCOPE Plus trial initiation from the single-arm NeoLIPA readout and sponsor-reported INX-315 and SLS009 findings. The AML subgroup is shown alongside the overall cohort result.
+- Added the ASH NEXICART-2 update for a plasma-cell disorder, not classified as cancer, and the SEC-filed PERIO Phase I readouts without claiming a survival benefit or drug authorization.
+- Updated sources, timing and omissions. No change to evidence ratings, schema, layout, portfolio records, verified India access or cost, or the detailed Word report.
+
 ## 2026-12-14 - AML, Transplant Supportive Care and Older-Adult Colon Cancer Toxicity
 
 - Added HOVON150 interim event-free survival, VICEROY and cAMeLot-1 activity and harms, and dual CAR-T salvage in pediatric and young adult B-ALL. Regulatory and access implications are not inferred from the trials.

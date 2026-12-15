@@ -1,8 +1,23 @@
 # Dashboard Source Ledger
 
-Updated: 2026-12-14
+Updated: 2026-12-15
 
 ## Method
+
+## 2026-12-15 Verified Updates and Review Checks
+
+- Review window: 14 December 06:15 through 15 December 06:15 IST (00:45 UTC to 00:45 UTC). Used official release and public presentation times where available. Nature Cancer lists 14 December; exact public posting hour not reported.
+- 14 December ASH abstract 968 and City of Hope release. [Primary source](https://onlineprogram.hematology.org/paper-details.aspx?pid=683906); [supporting reference](https://www.cityofhope.org/about-city-of-hope/newsroom/more-than-1-in-5-patients-with-multiple-myeloma).
+- 14 December Nature Cancer publication; NCT04843709. [Primary source](https://www.nature.com/articles/s43018-026-01281-5); [supporting reference](https://clinicaltrials.gov/study/NCT04843709).
+- First dose announced 14 December; NCT07815574. [Primary source](https://rss.globenewswire.com/news-release/2026/12/14/3420425/0/en/scancell-announces-first-patient-dosed-for-global-phase-3-trial-of-lead-cancer-vaccine-inzitagene-plasmivec-in-advanced-melanoma.html); [supporting reference](https://clinicaltrials.gov/study/NCT07815574).
+- 14 December exchange announcement before the later congress presentation; EU CT 2023-508649-42-00. [Primary source](https://newsweb.oslobors.no/message/688865); [supporting reference](https://euclinicaltrials.eu/ctis-public/view/2023-508649-42-00?lang=en).
+- 14 December 08:00 EST sponsor release; NCT05735080. [Primary source](https://www.globenewswire.com/news-release/2026/12/14/3420624/0/en/incyclix-bio-announces-positive-inx-315-phase-1-2-clinical-data-for-combination-therapy-to-treat-advanced-breast-cancer.html); [supporting reference](https://clinicaltrials.gov/study/NCT05735080).
+- 14 December sponsor release; Group 4, distinct from ASH abstract 5155. [Primary source](https://www.globenewswire.com/news-release/2026/12/14/3420712/0/en/sellas-life-sciences-announces-positive-preliminary-phase-2-data-showing-sls009-in-combination-with-azacitidine-venetoclax-more-than-doubled-response-rate-in-newly-diagnosed-tp53-m.html); [supporting reference](https://www.nasdaq.com/articles/sellas-reports-positive-phase-2-data-sls009-tp53-mutated-aml).
+- 14 December ASH oral abstract 826 and sponsor presentation update. [Primary source](https://onlineprogram.hematology.org/paper-details.aspx?pid=688676); [supporting reference](https://immixbio.com/at-ash-2026-oral-presentation-immix-biopharma-reports-positive-interim-phase-2-nxc-201-results-in-relapsed-refractory-al-amyloidosis/).
+- 14 December public sponsor webcast at 15:00 EST and same-day SEC Form 8-K. [Primary source](https://www.sec.gov/Archives/edgar/data/1826667/000162828026078900/perio_webinarxpresentati.htm); [supporting reference](https://investors.trisaluslifesci.com/news-events/events-presentations).
+- Additional verification: [NeoLIPA full exchange-disclosure mirror](https://www.mfn.se/ob/a/lytix-biopharma/lytix-biopharma-59-1-pathological-complete-response-rate-achieved-with-ruxotemitide-plus-pembrolizumab-in-patients-with-resectable-melanoma-5d89ec3f.iframe), [NEXICART-2 registry](https://clinicaltrials.gov/study/NCT06097832), [MRG004A randomized follow-up](https://clinicaltrials.gov/study/NCT07138846), and [TriSalus EDGAR timestamp](https://www.sec.gov/Archives/edgar/data/1826667/000162828026078900/0001628280-26-078900-index.htm). Registry corroboration confirms design, not sponsor-reported effects.
+- Reviewed the [FDA weekly update](https://content.govdelivery.com/accounts/USFDA/bulletins/435718e), FDA oncology notices, EMA, MHRA, China regulatory notices, WHO/IARC, CDSCO, PIB, NPPA, trial registries and journal listings. No new material approval, shortage, India launch, official price or procurement decision was verified in the sources reviewed.
+- Omissions: late-breaking ASH results under embargo until 15 December CST were outside the window ([ASH press program](https://www.hematology.org/News-and-Media/Press-Releases/2026/2026-ASH-Annual-Press-Program)). Monday podium repeats of EPCORE DLBCL-4 and LOTIS-5 are already recorded; no second record was opened. The earlier FDA multicancer-screening advisory activity and Indian trade margin policy were not new decisions. The separate evening NEXICART-2 sponsor event was outside the cutoff. A small exploratory mastocytosis switch cohort did not establish comparative benefit or change access.
 
 ## 2026-12-14 Verified Updates and Review Checks
 
