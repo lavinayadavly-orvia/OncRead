@@ -11,8 +11,8 @@
     "treatments": 38,
     "followupApprovals": 8,
     "indiaMarketed": 4,
-    "watchlistSignals": 191,
-    "verifiedRecords": 240
+    "watchlistSignals": 189,
+    "verifiedRecords": 238
   },
   "headlines": [
     {
@@ -78,7 +78,7 @@
       "date": 0
     }
   ],
-  "sourceCount": 240,
+  "sourceCount": 238,
   "routeSummary": {
     "approval": {
       "route": {
