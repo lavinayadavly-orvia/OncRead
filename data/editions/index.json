@@ -1,8 +1,25 @@
 {
-  "generatedAt": "2026-12-15T00:50:54.133Z",
-  "currentEditionId": "2026-12-15",
-  "currentEditionLabel": "15 December 2026",
+  "generatedAt": "2026-12-16T01:48:46.422Z",
+  "currentEditionId": "2026-12-16",
+  "currentEditionLabel": "16 December 2026",
   "editions": [
+    {
+      "id": "2026-12-16",
+      "editionLabel": "16 December 2026",
+      "preparedLabel": "December 16 Morning Edition",
+      "monthKey": "2026-12",
+      "monthLabel": "December 2026",
+      "summary": "The first US multi-cancer detection approval creates a prescription screening option, but detection accuracy and a favorable regulatory decision are not proof that screening saves lives.",
+      "file": "/data/editions/2026-12-16.json",
+      "metrics": {
+        "insights": 4,
+        "treatments": 38,
+        "followupApprovals": 8,
+        "indiaMarketed": 4,
+        "watchlistSignals": 195,
+        "verifiedRecords": 244
+      }
+    },
     {
       "id": "2026-12-15",
       "editionLabel": "15 December 2026",
@@ -2065,8 +2082,36 @@
     {
       "monthKey": "2026-12",
       "monthLabel": "December 2026",
-      "leadEditionId": "2026-12-15",
+      "leadEditionId": "2026-12-16",
       "highlights": [
+        {
+          "editionId": "2026-12-16",
+          "editionLabel": "16 December 2026",
+          "tag": "FDA-approved adjunct; UK randomized primary endpoint negative",
+          "title": "FDA approves Galleri as an add-on screening test; mortality benefit remains unproven",
+          "summary": "The first US multi-cancer detection approval creates a prescription screening option, but detection accuracy and a favorable regulatory decision are not proof that screening saves lives."
+        },
+        {
+          "editionId": "2026-12-16",
+          "editionLabel": "16 December 2026",
+          "tag": "Latest verified approval",
+          "title": "Bezuclastinib + Sunitinib After Imatinib-Treated Advanced GIST",
+          "summary": "FDA approval and US launch 24 November 2026"
+        },
+        {
+          "editionId": "2026-12-16",
+          "editionLabel": "16 December 2026",
+          "tag": "Highest-impact treatment pool",
+          "title": "Dostarlimab for dMMR/MSI-H Locally Advanced Rectal Cancer",
+          "summary": "FDA granted accelerated approval to dostarlimab for adults with previously untreated Stage II/III dMMR or MSI-H locally advanced rectal cancer. Patients with a clinical complete response can enter intensive non-operative surveillance, creating an approved immunotherapy-first organ-preservation pathway while confirmatory clinical benefit remains required."
+        },
+        {
+          "editionId": "2026-12-16",
+          "editionLabel": "16 December 2026",
+          "tag": "FDA-approved adjunct; UK randomized primary endpoint negative",
+          "title": "FDA approves Galleri as an add-on screening test; mortality benefit remains unproven",
+          "summary": "The first US multi-cancer detection approval creates a prescription screening option, but detection accuracy and a favorable regulatory decision are not proof that screening saves lives."
+        },
         {
           "editionId": "2026-12-15",
           "editionLabel": "15 December 2026",
@@ -2077,34 +2122,6 @@
         {
           "editionId": "2026-12-15",
           "editionLabel": "15 December 2026",
-          "tag": "Latest verified approval",
-          "title": "Bezuclastinib + Sunitinib After Imatinib-Treated Advanced GIST",
-          "summary": "FDA approval and US launch 24 November 2026"
-        },
-        {
-          "editionId": "2026-12-15",
-          "editionLabel": "15 December 2026",
-          "tag": "Highest-impact treatment pool",
-          "title": "Dostarlimab for dMMR/MSI-H Locally Advanced Rectal Cancer",
-          "summary": "FDA granted accelerated approval to dostarlimab for adults with previously untreated Stage II/III dMMR or MSI-H locally advanced rectal cancer. Patients with a clinical complete response can enter intensive non-operative surveillance, creating an approved immunotherapy-first organ-preservation pathway while confirmatory clinical benefit remains required."
-        },
-        {
-          "editionId": "2026-12-15",
-          "editionLabel": "15 December 2026",
-          "tag": "Exploratory sponsor-reported follow-up; OS confidence interval crosses 1",
-          "title": "Seven-year POLARIX update does not establish an overall survival advantage",
-          "summary": "Long follow-up informs survivorship and need for later treatment without proving an OS advantage."
-        },
-        {
-          "editionId": "2026-12-14",
-          "editionLabel": "14 December 2026",
-          "tag": "ASH interim Phase III; overall survival not established",
-          "title": "HOVON150 meets event-free survival endpoint in intensively treated IDH1-mutated disease",
-          "summary": "Tests targeted therapy in fit adults, a different setting from less intensive treatment."
-        },
-        {
-          "editionId": "2026-12-14",
-          "editionLabel": "14 December 2026",
           "tag": "Latest verified approval",
           "title": "Bezuclastinib + Sunitinib After Imatinib-Treated Advanced GIST",
           "summary": "FDA approval and US launch 24 November 2026"

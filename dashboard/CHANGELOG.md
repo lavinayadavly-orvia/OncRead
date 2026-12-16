@@ -1,5 +1,13 @@
 # Dashboard Changelog
 
+## 2026-12-16 - Galleri FDA Approval, Hematology Readouts and Care Delivery
+
+- Updated the existing Galleri record from advisory review to FDA-approved adjunct screening. Kept the negative UK primary endpoint, limited sensitivity, postmarket study and the distinction between US self-pay conversion and Indian pricing.
+- Added the peer-reviewed CELESTIMO trial and updated the MagnetisMM-32 record from topline to detailed ASH results, including severe infections and prophylaxis. Added Chugai's Japanese filing without implying an approval or new trial data.
+- Added S1602 journal evidence for BCG supply planning and the pancreatic supportive-care pilot, including their negative or inconclusive comparisons. Added newly visible NeoLIPA follow-up and safety details to its existing note; did not duplicate the pathology result.
+- Added inconclusive Dutch tongue-surgery findings and the ECPC-IDS imaging-benchmark retraction as a research-integrity watchlist item. No clinical recall or misconduct inference.
+- Updated source and omission logs. Watchlist dossiers now render the existing optional safety field, leaving older notes without one unchanged. No schema, scoring, therapeutic portfolio or Word report changes.
+
 ## 2026-12-15 - Outpatient CAR-T, Melanoma Trial Initiation and Early Clinical Readouts
 
 - Added City of Hope outpatient cilta-cel admissions, safety and institutional direct costs, explicitly excluding the drug from the cost comparison. The existing watchlist detail fields accommodate caregiver and travel eligibility without extrapolating to India.

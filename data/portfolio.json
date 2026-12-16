@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T00:50:54.021Z",
+  "generatedAt": "2026-12-16T01:48:46.346Z",
   "snapshotType": "static-site",
   "entries": [
     {
@@ -4970,10 +4970,778 @@
       ]
     },
     {
-      "id": "watchlist:cilta-outpatient-ash-2026",
+      "id": "watchlist:galleri",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
       "order": 49,
+      "title": "FDA approves Galleri as an add-on screening test; mortality benefit remains unproven",
+      "subtitle": "Screening / diagnostics · Multiple solid tumors and hematologic malignancies · United States approval; US and UK clinical evidence",
+      "organization": "US FDA and GRAIL, Inc.; NHS-Galleri and PATHFINDER 2 investigators",
+      "snapshot": "FDA-approved adjunct; UK randomized primary endpoint negative · 15 December 2026",
+      "summary": "The first US multi-cancer detection approval creates a prescription screening option, but detection accuracy and a favorable regulatory decision are not proof that screening saves lives.",
+      "headline": "FDA: sensitivity 35.0% (95% CI 29.8-40.5) in PATHFINDER 2 and 31.6% (28.5-34.8) in the analyzed first UK round; specificity 99.85% (99.75-99.91) and 99.74% (99.61-99.82), respectively. UK randomized primary endpoint was negative: 706 vs 688 stage III-IV diagnoses, IRR 1.03 (95% CI 0.92-1.14); stage IV secondary IRR 0.86 (0.74-1.00).",
+      "statusLabel": "FDA-approved adjunct; UK randomized primary endpoint negative",
+      "badges": [
+        "FDA-approved adjunct; UK randomized primary endpoint negative",
+        "Screening / diagnostics",
+        "United States approval; US and UK clinical evidence"
+      ],
+      "searchText": "fda approves galleri as an add-on screening test; mortality benefit remains unproven galleri fda approval screening / diagnostics multiple solid tumors and hematologic malignancies united states approval; us and uk clinical evidence us fda and grail, inc.; nhs-galleri and pathfinder 2 investigators fda premarket approval p260005 for grail's prescription multi-cancer detection blood test. it complements, and does not replace, guideline-recommended screening. a positive signal requires diagnostic confirmation. fda: sensitivity 35.0% (95% ci 29.8-40.5) in pathfinder 2 and 31.6% (28.5-34.8) in the analyzed first uk round; specificity 99.85% (99.75-99.91) and 99.74% (99.61-99.82), respectively. uk randomized primary endpoint was negative: 706 vs 688 stage iii-iv diagnoses, irr 1.03 (95% ci 0.92-1.14); stage iv secondary irr 0.86 (0.74-1.00). approved in the us only as an adjunct within the labeled population. no new coverage or population-screening recommendation is inferred. continue established screening; the test does not diagnose or exclude cancer. the first us multi-cancer detection approval creates a prescription screening option, but detection accuracy and a favorable regulatory decision are not proof that screening saves lives. nhs-galleri galleri mced nct05611632 pathfinder 2 nct05155605 pma fda advisory panel",
+      "route": {
+        "view": "watchlist",
+        "kind": "watchlist",
+        "id": "galleri",
+        "label": "Open watchlist dossier"
+      },
+      "sourceLinks": [
+        {
+          "label": "Source",
+          "url": "https://www.fda.gov/medical-devices/recently-approved-devices/galleri-p260005"
+        },
+        {
+          "label": "Secondary check",
+          "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/P260005b.pdf"
+        }
+      ],
+      "sections": [
+        [
+          "Issue",
+          "FDA premarket approval P260005 for GRAIL's prescription multi-cancer detection blood test. It complements, and does not replace, guideline-recommended screening. A positive signal requires diagnostic confirmation."
+        ],
+        [
+          "Population / sample",
+          "US label: adults 50 years and older not undergoing or referred for evaluation of suspected cancer. NHS-Galleri randomized 142,250 asymptomatic adults aged 50-78."
+        ],
+        [
+          "Comparator",
+          "US PATHFINDER 2 was prospective and single-arm. UK NHS-Galleri randomized usual screening with or without three annual blood tests. FDA diagnostic performance analyses are distinct from the UK randomized clinical outcome."
+        ],
+        [
+          "Observed effect",
+          "FDA: sensitivity 35.0% (95% CI 29.8-40.5) in PATHFINDER 2 and 31.6% (28.5-34.8) in the analyzed first UK round; specificity 99.85% (99.75-99.91) and 99.74% (99.61-99.82), respectively. UK randomized primary endpoint was negative: 706 vs 688 stage III-IV diagnoses, IRR 1.03 (95% CI 0.92-1.14); stage IV secondary IRR 0.86 (0.74-1.00).",
+          "wide"
+        ],
+        [
+          "Why it matters to care",
+          "The first US multi-cancer detection approval creates a prescription screening option, but detection accuracy and a favorable regulatory decision are not proof that screening saves lives.",
+          "wide"
+        ],
+        [
+          "Who and where it affects",
+          "US adults considering screening; primary care, diagnostic and screening programs; regulators and payers.",
+          "wide"
+        ],
+        [
+          "What decision could change",
+          "Approved in the US only as an adjunct within the labeled population. No new coverage or population-screening recommendation is inferred. Continue established screening; the test does not diagnose or exclude cancer.",
+          "wide"
+        ],
+        [
+          "Evidence strength",
+          "FDA approval order and performance summary; peer-reviewed randomized UK primary analysis separately informs clinical utility."
+        ],
+        [
+          "India relevance",
+          "CDSCO authorization, routine India availability, India price, public coverage and procurement not verified. No official India launch date announced.",
+          "wide"
+        ],
+        [
+          "Cost / procurement",
+          "US self-pay price USD 799, down from USD 949 as of 15 December; approximately INR 73,678 at INR 92.2130/USD (15 December FBIL benchmark). Currency conversion only, not an India price or cost of follow-up."
+        ],
+        [
+          "Current limitation",
+          "Sensitivity varied by cancer and stage. UK primary endpoint failed; mortality, overdiagnosis, broader diagnostic burden and cost-effectiveness are unresolved. UK first-round performance is not the three-round aggregate.",
+          "wide"
+        ],
+        [
+          "Next verification milestone",
+          "FDA-required post-approval study of approximately 35,000 participants with three years of follow-up; longer clinical utility and mortality data."
+        ],
+        [
+          "Verification note",
+          "FDA approved 15 December; GRAIL SEC exhibit verifies price. The September panel vote was advisory; it did not constitute approval.",
+          "full"
+        ]
+      ]
+    },
+    {
+      "id": "watchlist:celestimo-phase3-dec26",
+      "lane": "watchlist",
+      "laneLabel": "Watchlist & systems",
+      "order": 50,
+      "title": "CELESTIMO extends progression-free survival in relapsed follicular lymphoma, with more severe infections",
+      "subtitle": "Randomized Phase III and safety · Relapsed or refractory follicular lymphoma · Global multicenter trial; ASH presentation in the US",
+      "organization": "Roche / Genentech and CELESTIMO investigators",
+      "snapshot": "Peer-reviewed Phase III; overall survival benefit not shown · 15 December 2026",
+      "summary": "Provides peer-reviewed benefit-harm evidence for a fixed-duration doublet against a relevant active control, with distinct infection and resource implications.",
+      "headline": "Median follow-up 42.9 months; PFS not reached vs 41.1 months, HR 0.70 (95% CI 0.51-0.96; p=0.027); 3-year PFS 64.0% vs 54.7%. Complete response 88.2% vs 64.0%. OS HR 0.94 (95% CI 0.60-1.50, rounded as reported); no survival benefit established.",
+      "statusLabel": "Peer-reviewed Phase III; overall survival benefit not shown",
+      "badges": [
+        "Peer-reviewed Phase III; overall survival benefit not shown",
+        "Randomized Phase III and safety",
+        "Global multicenter trial; ASH presentation in the US"
+      ],
+      "searchText": "celestimo extends progression-free survival in relapsed follicular lymphoma, with more severe infections celestimo phase iii randomized phase iii and safety relapsed or refractory follicular lymphoma global multicenter trial; ash presentation in the us roche / genentech and celestimo investigators fixed-duration mosunetuzumab plus lenalidomide; not a new approval of the combination. median follow-up 42.9 months; pfs not reached vs 41.1 months, hr 0.70 (95% ci 0.51-0.96; p=0.027); 3-year pfs 64.0% vs 54.7%. complete response 88.2% vs 64.0%. os hr 0.94 (95% ci 0.60-1.50, rounded as reported); no survival benefit established. informs submission and follow-up, not a new label. existing later-line monotherapy permissions do not authorize this earlier-line combination. provides peer-reviewed benefit-harm evidence for a fixed-duration doublet against a relevant active control, with distinct infection and resource implications.",
+      "route": {
+        "view": "watchlist",
+        "kind": "watchlist",
+        "id": "celestimo-phase3-dec26",
+        "label": "Open watchlist dossier"
+      },
+      "sourceLinks": [
+        {
+          "label": "Source",
+          "url": "https://doi.org/10.1016/S0140-6736(26)02364-0"
+        },
+        {
+          "label": "Secondary check",
+          "url": "https://www.hematology.org/News-and-Media/Press-Releases/2026/Mosunetuzumab-Lenalidomide-Doublet-Reduces-Disease-Progression"
+        }
+      ],
+      "sections": [
+        [
+          "Issue",
+          "Fixed-duration mosunetuzumab plus lenalidomide; not a new approval of the combination."
+        ],
+        [
+          "Population / sample",
+          "404 adults randomized after at least one prior systemic line; separate US extension not included in this comparison."
+        ],
+        [
+          "Comparator",
+          "Open-label randomized Phase III (NCT04712097): mosunetuzumab plus lenalidomide versus rituximab plus lenalidomide."
+        ],
+        [
+          "Observed effect",
+          "Median follow-up 42.9 months; PFS not reached vs 41.1 months, HR 0.70 (95% CI 0.51-0.96; p=0.027); 3-year PFS 64.0% vs 54.7%. Complete response 88.2% vs 64.0%. OS HR 0.94 (95% CI 0.60-1.50, rounded as reported); no survival benefit established.",
+          "wide"
+        ],
+        [
+          "Why it matters to care",
+          "Provides peer-reviewed benefit-harm evidence for a fixed-duration doublet against a relevant active control, with distinct infection and resource implications.",
+          "wide"
+        ],
+        [
+          "Who and where it affects",
+          "Previously treated patients, lymphoma services, regulators and payers.",
+          "wide"
+        ],
+        [
+          "What decision could change",
+          "Informs submission and follow-up, not a new label. Existing later-line monotherapy permissions do not authorize this earlier-line combination.",
+          "wide"
+        ],
+        [
+          "Evidence strength",
+          "The Lancet full trial report, corroborated by ASH and Roche; earlier abstract/topline did not constitute a new December 15 result."
+        ],
+        [
+          "India relevance",
+          "No India authorization, availability, reimbursement or procurement verified for this specific indication.",
+          "wide"
+        ],
+        [
+          "Cost / procurement",
+          "Regimen-specific original-currency and INR cost not verified; no official India launch date announced for this use."
+        ],
+        [
+          "Current limitation",
+          "Open label, pandemic-era infections, no proven OS benefit and no head-to-head result against other bispecific combinations.",
+          "wide"
+        ],
+        [
+          "Next verification milestone",
+          "Regulatory decisions and mature overall survival; monitor infection and real-world delivery."
+        ],
+        [
+          "Verification note",
+          "The Lancet first published 15 December 2026; ASH LBA-1 and NCT04712097.",
+          "full"
+        ]
+      ]
+    },
+    {
+      "id": "watchlist:magnetismm32-elranatamab-rrmm-2026",
+      "lane": "watchlist",
+      "laneLabel": "Watchlist & systems",
+      "order": 51,
+      "title": "MagnetisMM-32 quantifies interim myeloma PFS benefit and infection burden",
+      "subtitle": "Randomized Phase III and safety · Relapsed or refractory multiple myeloma after anti-CD38 treatment and lenalidomide · Global multicenter trial; ASH presentation in the US",
+      "organization": "Pfizer and MagnetisMM-32 investigators",
+      "snapshot": "ASH detailed Phase III analysis; overall survival immature · 15 December 2026",
+      "summary": "The detailed comparative analysis adds the missing effect size and quantifies the infection-prevention resources accompanying the result.",
+      "headline": "At 9.6 months median follow-up: PFS HR 0.41 (95% CI 0.30-0.57; p<0.0001); median not reached vs 11.4 months (95% CI 8.3-13.9). Twelve-month PFS 74.1% (67.3-79.7) vs 48.3% (40.6-55.6). ORR 79.5% vs 57.3%; OS immature.",
+      "statusLabel": "ASH detailed Phase III analysis; overall survival immature",
+      "badges": [
+        "ASH detailed Phase III analysis; overall survival immature",
+        "Randomized Phase III and safety",
+        "Global multicenter trial; ASH presentation in the US"
+      ],
+      "searchText": "magnetismm-32 quantifies interim myeloma pfs benefit and infection burden magnetismm-32 phase iii randomized phase iii and safety relapsed or refractory multiple myeloma after anti-cd38 treatment and lenalidomide global multicenter trial; ash presentation in the us pfizer and magnetismm-32 investigators trial of elranatamab as monotherapy in earlier relapse; not a new approval. at 9.6 months median follow-up: pfs hr 0.41 (95% ci 0.30-0.57; p<0.0001); median not reached vs 11.4 months (95% ci 8.3-13.9). twelve-month pfs 74.1% (67.3-79.7) vs 48.3% (40.6-55.6). orr 79.5% vs 57.3%; os immature. supports regulatory review, not automatic extension of later-line labels or efficacy comparisons with other bispecifics. the detailed comparative analysis adds the missing effect size and quantifies the infection-prevention resources accompanying the result.",
+      "route": {
+        "view": "watchlist",
+        "kind": "watchlist",
+        "id": "magnetismm32-elranatamab-rrmm-2026",
+        "label": "Open watchlist dossier"
+      },
+      "sourceLinks": [
+        {
+          "label": "Source",
+          "url": "https://onlineprogram.hematology.org/paper-details.aspx?pid=695635"
+        },
+        {
+          "label": "Secondary check",
+          "url": "https://clinicaltrials.gov/study/NCT06152575"
+        }
+      ],
+      "sections": [
+        [
+          "Issue",
+          "Trial of elranatamab as monotherapy in earlier relapse; not a new approval."
+        ],
+        [
+          "Population / sample",
+          "523 randomized (263 versus 260) after 1-4 prior lines including anti-CD38 therapy and lenalidomide."
+        ],
+        [
+          "Comparator",
+          "Open-label randomized Phase III (NCT06152575) against investigator choice of EloPd, PVd or Kd."
+        ],
+        [
+          "Observed effect",
+          "At 9.6 months median follow-up: PFS HR 0.41 (95% CI 0.30-0.57; p<0.0001); median not reached vs 11.4 months (95% CI 8.3-13.9). Twelve-month PFS 74.1% (67.3-79.7) vs 48.3% (40.6-55.6). ORR 79.5% vs 57.3%; OS immature.",
+          "wide"
+        ],
+        [
+          "Why it matters to care",
+          "The detailed comparative analysis adds the missing effect size and quantifies the infection-prevention resources accompanying the result.",
+          "wide"
+        ],
+        [
+          "Who and where it affects",
+          "Patients with earlier relapse after both prior therapies and centers delivering bispecific therapy.",
+          "wide"
+        ],
+        [
+          "What decision could change",
+          "Supports regulatory review, not automatic extension of later-line labels or efficacy comparisons with other bispecifics.",
+          "wide"
+        ],
+        [
+          "Evidence strength",
+          "Randomized active-control interim data from ASH LBA-5; October sponsor topline and registry establish continuity."
+        ],
+        [
+          "India relevance",
+          "No India authorization, availability, reimbursement or procurement verified for this specific indication. No extrapolation from separate later-line access.",
+          "wide"
+        ],
+        [
+          "Cost / procurement",
+          "Regimen-specific original-currency and INR cost not verified; no official India launch date announced for this use."
+        ],
+        [
+          "Current limitation",
+          "Conference evidence, open label, heterogeneous control regimens and short follow-up; little basis to extrapolate safety where prophylaxis and monitoring differ.",
+          "wide"
+        ],
+        [
+          "Next verification milestone",
+          "Peer-reviewed full report, mature OS and regulatory decisions for this use."
+        ],
+        [
+          "Verification note",
+          "Detailed ASH oral and LBA-5 materials on 15 December; October topline superseded for current summary.",
+          "full"
+        ]
+      ]
+    },
+    {
+      "id": "watchlist:japan-starglo-filing-dec26",
+      "lane": "watchlist",
+      "laneLabel": "Watchlist & systems",
+      "order": 52,
+      "title": "Chugai files glofitamab plus GemOx in Japan after prior therapy",
+      "subtitle": "Regulatory filings · Relapsed or refractory large B-cell lymphoma; pivotal DLBCL population · Japan decision pathway; global pivotal evidence",
+      "organization": "Chugai and Roche",
+      "snapshot": "Sponsor-confirmed Japan filing; not an approval · 15 December 2026",
+      "summary": "A concrete Japanese filing advances an access decision and includes local bridge evidence alongside the pivotal trial.",
+      "headline": "Previously reported STARGLO updated OS 25.5 vs 12.9 months, HR 0.62 (95% CI 0.43-0.88); PFS 13.8 vs 3.6 months, HR 0.40 (0.28-0.57). These results are not new on the filing date.",
+      "statusLabel": "Sponsor-confirmed Japan filing; not an approval",
+      "badges": [
+        "Sponsor-confirmed Japan filing; not an approval",
+        "Regulatory filings",
+        "Japan decision pathway; global pivotal evidence"
+      ],
+      "searchText": "chugai files glofitamab plus gemox in japan after prior therapy japan starglo filing regulatory filings relapsed or refractory large b-cell lymphoma; pivotal dlbcl population japan decision pathway; global pivotal evidence chugai and roche chugai filed for japanese authorization of glofitamab plus gemcitabine and oxaliplatin after at least one prior therapy. previously reported starglo updated os 25.5 vs 12.9 months, hr 0.62 (95% ci 0.43-0.88); pfs 13.8 vs 3.6 months, hr 0.40 (0.28-0.57). these results are not new on the filing date. filing is not approval, coverage or launch; do not assume it changes current india access. a concrete japanese filing advances an access decision and includes local bridge evidence alongside the pivotal trial.",
+      "route": {
+        "view": "watchlist",
+        "kind": "watchlist",
+        "id": "japan-starglo-filing-dec26",
+        "label": "Open watchlist dossier"
+      },
+      "sourceLinks": [
+        {
+          "label": "Source",
+          "url": "https://www.chugai-pharm.co.jp/english/news/detail/20261215153002_1313.html"
+        },
+        {
+          "label": "Secondary check",
+          "url": "https://clinicaltrials.gov/study/NCT04408638"
+        }
+      ],
+      "sections": [
+        [
+          "Issue",
+          "Chugai filed for Japanese authorization of glofitamab plus gemcitabine and oxaliplatin after at least one prior therapy."
+        ],
+        [
+          "Population / sample",
+          "STARGLO: 274 adults with relapsed or refractory DLBCL ineligible for autologous transplant. Japanese bridging cohort: 25 adults with DLBCL."
+        ],
+        [
+          "Comparator",
+          "Global randomized Phase III against rituximab plus GemOx; local GLOWING Phase II bridge was single-arm."
+        ],
+        [
+          "Observed effect",
+          "Previously reported STARGLO updated OS 25.5 vs 12.9 months, HR 0.62 (95% CI 0.43-0.88); PFS 13.8 vs 3.6 months, HR 0.40 (0.28-0.57). These results are not new on the filing date.",
+          "wide"
+        ],
+        [
+          "Why it matters to care",
+          "A concrete Japanese filing advances an access decision and includes local bridge evidence alongside the pivotal trial.",
+          "wide"
+        ],
+        [
+          "Who and where it affects",
+          "Previously treated Japanese patients and lymphoma centers; Japan's regulator will determine any authorized population.",
+          "wide"
+        ],
+        [
+          "What decision could change",
+          "Filing is not approval, coverage or launch; do not assume it changes current India access.",
+          "wide"
+        ],
+        [
+          "Evidence strength",
+          "Official Chugai disclosure for filing and trial registry for design."
+        ],
+        [
+          "India relevance",
+          "No India authorization, availability, reimbursement or procurement verified for this specific indication.",
+          "wide"
+        ],
+        [
+          "Cost / procurement",
+          "Regimen-specific original-currency and INR cost not verified; no official India launch date announced for this use."
+        ],
+        [
+          "Current limitation",
+          "The filing is sponsor-confirmed. The small uncontrolled bridge cannot establish comparative efficacy in Japan.",
+          "wide"
+        ],
+        [
+          "Next verification milestone",
+          "Japanese regulatory outcome and approved label if granted; no official decision or India launch date announced."
+        ],
+        [
+          "Verification note",
+          "15 December Chugai notice; STARGLO NCT04408638 and GLOWING jRCT2051250036.",
+          "full"
+        ]
+      ]
+    },
+    {
+      "id": "watchlist:swog-s1602-bcg-jama-dec26",
+      "lane": "watchlist",
+      "laneLabel": "Watchlist & systems",
+      "order": 53,
+      "title": "Tokyo-172 meets BCG noninferiority margin; priming adds no benefit",
+      "subtitle": "Treatment supply and randomized evidence · High-grade non-muscle-invasive bladder cancer · United States trial; Tokyo-172 supplied from Japan",
+      "organization": "SWOG / NCI; Japan BCG Laboratories supplied Tokyo-172 and Merck supplied TICE",
+      "snapshot": "Peer-reviewed Phase III; not an authorization or supply change · 14 December 2026",
+      "summary": "A second studied BCG strain could diversify bladder cancer supply if authorized and available; priming does not help.",
+      "headline": "At median follow-up 4.6 years, Tokyo vs TICE HR 0.82 (95.8% CI 0.63-1.08); 5-year high-grade recurrence-free survival 64% vs 59%. Primed vs unprimed Tokyo HR 1.00 (95.8% CI 0.76-1.33). Noninferiority is not superiority.",
+      "statusLabel": "Peer-reviewed Phase III; not an authorization or supply change",
+      "badges": [
+        "Peer-reviewed Phase III; not an authorization or supply change",
+        "Treatment supply and randomized evidence",
+        "United States trial; Tokyo-172 supplied from Japan"
+      ],
+      "searchText": "tokyo-172 meets bcg noninferiority margin; priming adds no benefit swog s1602 bcg strains treatment supply and randomized evidence high-grade non-muscle-invasive bladder cancer united states trial; tokyo-172 supplied from japan swog / nci; japan bcg laboratories supplied tokyo-172 and merck supplied tice alternative intravesical tokyo-172 bcg and the effect of prior intradermal priming. at median follow-up 4.6 years, tokyo vs tice hr 0.82 (95.8% ci 0.63-1.08); 5-year high-grade recurrence-free survival 64% vs 59%. primed vs unprimed tokyo hr 1.00 (95.8% ci 0.76-1.33). noninferiority is not superiority. the journal report informs alternative-strain assessment but establishes neither new us authorization nor supply relief. no india interchangeability inferred. a second studied bcg strain could diversify bladder cancer supply if authorized and available; priming does not help.",
+      "route": {
+        "view": "watchlist",
+        "kind": "watchlist",
+        "id": "swog-s1602-bcg-jama-dec26",
+        "label": "Open watchlist dossier"
+      },
+      "sourceLinks": [
+        {
+          "label": "Source",
+          "url": "https://doi.org/10.1001/jama.2026.23329"
+        },
+        {
+          "label": "Secondary check",
+          "url": "https://www.swog.org/news-events/news/2026/12/14/s1602-ids-second-bcg-strain-effective-bladder-cancer"
+        }
+      ],
+      "sections": [
+        [
+          "Issue",
+          "Alternative intravesical Tokyo-172 BCG and the effect of prior intradermal priming."
+        ],
+        [
+          "Population / sample",
+          "1,000 randomized, 984 eligible; previously BCG-naive with high-grade disease."
+        ],
+        [
+          "Comparator",
+          "Randomized three-arm Phase III NCT03091660: TICE BCG, Tokyo-172 BCG, and Tokyo-172 with priming."
+        ],
+        [
+          "Observed effect",
+          "At median follow-up 4.6 years, Tokyo vs TICE HR 0.82 (95.8% CI 0.63-1.08); 5-year high-grade recurrence-free survival 64% vs 59%. Primed vs unprimed Tokyo HR 1.00 (95.8% CI 0.76-1.33). Noninferiority is not superiority.",
+          "wide"
+        ],
+        [
+          "Why it matters to care",
+          "A second studied BCG strain could diversify bladder cancer supply if authorized and available; priming does not help.",
+          "wide"
+        ],
+        [
+          "Who and where it affects",
+          "Patients with high-grade bladder cancer, urologists, regulators and procurement teams.",
+          "wide"
+        ],
+        [
+          "What decision could change",
+          "The journal report informs alternative-strain assessment but establishes neither new US authorization nor supply relief. No India interchangeability inferred.",
+          "wide"
+        ],
+        [
+          "Evidence strength",
+          "Peer-reviewed JAMA trial and SWOG investigator report; key results were presented earlier at ASCO."
+        ],
+        [
+          "India relevance",
+          "India product-specific availability and procurement for this trial formulation not verified; no official India launch date announced.",
+          "wide"
+        ],
+        [
+          "Cost / procurement",
+          "Comparative acquisition/course price in original currency and INR not verified."
+        ],
+        [
+          "Current limitation",
+          "Open-label design and prespecified margin; trial does not establish bioequivalence, supply or local applicability to other strains.",
+          "wide"
+        ],
+        [
+          "Next verification milestone",
+          "Strain-specific regulator and procurement actions; no official launch date for a new use verified."
+        ],
+        [
+          "Verification note",
+          "First full JAMA report dated 14 December US local date, exact posting hour not reported; included for peer-reviewed evidence, not first numerical disclosure.",
+          "full"
+        ]
+      ]
+    },
+    {
+      "id": "watchlist:pal-chw-pdac-dec26",
+      "lane": "watchlist",
+      "laneLabel": "Watchlist & systems",
+      "order": 54,
+      "title": "Pancreatic supportive-care pilot leaves its primary symptom benefit uncertain",
+      "subtitle": "Supportive care and delivery · Newly diagnosed pancreatic ductal adenocarcinoma · United States, single center",
+      "organization": "Loma Linda University Health and PAL-CHW-PDAC investigators; NCT07591571",
+      "snapshot": "Peer-reviewed randomized pilot; primary outcome inconclusive · 15 December 2026",
+      "summary": "Tests whether community health workers can widen supportive-care delivery; the trial did not establish improvement in the primary outcome.",
+      "headline": "Adjusted symptom improvement difference 5.79 points (95% CI -0.65 to 12.21; p=0.08). Secondary distress difference -2.50 points (95% CI -3.62 to -1.37). No inference on tumor control or survival.",
+      "statusLabel": "Peer-reviewed randomized pilot; primary outcome inconclusive",
+      "badges": [
+        "Peer-reviewed randomized pilot; primary outcome inconclusive",
+        "Supportive care and delivery",
+        "United States, single center"
+      ],
+      "searchText": "pancreatic supportive-care pilot leaves its primary symptom benefit uncertain pal-chw-pdac supportive care and delivery newly diagnosed pancreatic ductal adenocarcinoma united states, single center loma linda university health and pal-chw-pdac investigators; nct07591571 community health worker-led navigation, education and digital symptom tracking integrated with stepped palliative care. adjusted symptom improvement difference 5.79 points (95% ci -0.65 to 12.21; p=0.08). secondary distress difference -2.50 points (95% ci -3.62 to -1.37). no inference on tumor control or survival. supports feasibility and a larger confirmatory study, not adoption on the basis of one secondary endpoint. no product approval applies. tests whether community health workers can widen supportive-care delivery; the trial did not establish improvement in the primary outcome.",
+      "route": {
+        "view": "watchlist",
+        "kind": "watchlist",
+        "id": "pal-chw-pdac-dec26",
+        "label": "Open watchlist dossier"
+      },
+      "sourceLinks": [
+        {
+          "label": "Source",
+          "url": "https://doi.org/10.1002/cncr.70717"
+        },
+        {
+          "label": "Secondary check",
+          "url": "https://clinicaltrials.gov/study/NCT07591571"
+        }
+      ],
+      "sections": [
+        [
+          "Issue",
+          "Community health worker-led navigation, education and digital symptom tracking integrated with stepped palliative care."
+        ],
+        [
+          "Population / sample",
+          "60 newly diagnosed patients and 59 family caregivers; 30 patients assigned per arm."
+        ],
+        [
+          "Comparator",
+          "Randomized pilot: six community-health-worker visits over 12 weeks versus attention-control education and scheduled check-ins."
+        ],
+        [
+          "Observed effect",
+          "Adjusted symptom improvement difference 5.79 points (95% CI -0.65 to 12.21; p=0.08). Secondary distress difference -2.50 points (95% CI -3.62 to -1.37). No inference on tumor control or survival.",
+          "wide"
+        ],
+        [
+          "Why it matters to care",
+          "Tests whether community health workers can widen supportive-care delivery; the trial did not establish improvement in the primary outcome.",
+          "wide"
+        ],
+        [
+          "Who and where it affects",
+          "Recently diagnosed patients, caregivers, palliative services and workforce planners.",
+          "wide"
+        ],
+        [
+          "What decision could change",
+          "Supports feasibility and a larger confirmatory study, not adoption on the basis of one secondary endpoint. No product approval applies.",
+          "wide"
+        ],
+        [
+          "Evidence strength",
+          "Peer-reviewed pilot in Cancer; the earlier preprint describes the same cohort, not replication."
+        ],
+        [
+          "India relevance",
+          "India implementation of this specific model not verified; commercial launch not applicable.",
+          "wide"
+        ],
+        [
+          "Cost / procurement",
+          "Implementation cost in original currency and INR not reported."
+        ],
+        [
+          "Current limitation",
+          "Small single-center trial, short follow-up, imprecision and multiple secondary outcomes.",
+          "wide"
+        ],
+        [
+          "Next verification milestone",
+          "Multicenter validation, implementation harms, equity and cost data; no readout announced."
+        ],
+        [
+          "Verification note",
+          "15 December Cancer report; NCT07591571. Date is of peer review publication, not first release of cohort data.",
+          "full"
+        ]
+      ]
+    },
+    {
+      "id": "watchlist:tongue-ultrasound-rct-dec26",
+      "lane": "watchlist",
+      "laneLabel": "Watchlist & systems",
+      "order": 55,
+      "title": "Dutch tongue-surgery trial does not establish a margin benefit from ultrasound guidance",
+      "subtitle": "Surgery and randomized evidence · Oral tongue squamous-cell carcinoma · Eight hospitals in the Netherlands",
+      "organization": "University Medical Center Utrecht and Dutch multicenter investigators",
+      "snapshot": "Peer-reviewed randomized trial; inconclusive · 14 December 2026",
+      "summary": "Better margins could reduce additional treatment, but this trial did not establish that benefit.",
+      "headline": "Adequate margins in 44/74 vs 39/74; difference +6.8 percentage points (95% CI -9.0 to 22.1). Local adjuvant treatment 17/74 vs 26/74, difference -12.2 points (95% CI -26.1 to 2.5). Both intervals include no difference.",
+      "statusLabel": "Peer-reviewed randomized trial; inconclusive",
+      "badges": [
+        "Peer-reviewed randomized trial; inconclusive",
+        "Surgery and randomized evidence",
+        "Eight hospitals in the Netherlands"
+      ],
+      "searchText": "dutch tongue-surgery trial does not establish a margin benefit from ultrasound guidance ultrasound-guided tongue resection surgery and randomized evidence oral tongue squamous-cell carcinoma eight hospitals in the netherlands university medical center utrecht and dutch multicenter investigators intraoperative ultrasound guidance for primary resection. adequate margins in 44/74 vs 39/74; difference +6.8 percentage points (95% ci -9.0 to 22.1). local adjuvant treatment 17/74 vs 26/74, difference -12.2 points (95% ci -26.1 to 2.5). both intervals include no difference. does not establish superiority or justify a new standard. no new regulatory decision applies. better margins could reduce additional treatment, but this trial did not establish that benefit.",
+      "route": {
+        "view": "watchlist",
+        "kind": "watchlist",
+        "id": "tongue-ultrasound-rct-dec26",
+        "label": "Open watchlist dossier"
+      },
+      "sourceLinks": [
+        {
+          "label": "Source",
+          "url": "https://doi.org/10.1016/j.oraloncology.2026.108235"
+        },
+        {
+          "label": "Secondary check",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43186576/"
+        }
+      ],
+      "sections": [
+        [
+          "Issue",
+          "Intraoperative ultrasound guidance for primary resection."
+        ],
+        [
+          "Population / sample",
+          "148 patients randomized, 74 per arm."
+        ],
+        [
+          "Comparator",
+          "Ultrasound-guided resection versus conventional surgery."
+        ],
+        [
+          "Observed effect",
+          "Adequate margins in 44/74 vs 39/74; difference +6.8 percentage points (95% CI -9.0 to 22.1). Local adjuvant treatment 17/74 vs 26/74, difference -12.2 points (95% CI -26.1 to 2.5). Both intervals include no difference.",
+          "wide"
+        ],
+        [
+          "Why it matters to care",
+          "Better margins could reduce additional treatment, but this trial did not establish that benefit.",
+          "wide"
+        ],
+        [
+          "Who and where it affects",
+          "Patients undergoing primary oral tongue surgery and head and neck teams.",
+          "wide"
+        ],
+        [
+          "What decision could change",
+          "Does not establish superiority or justify a new standard. No new regulatory decision applies.",
+          "wide"
+        ],
+        [
+          "Evidence strength",
+          "Peer-reviewed multicenter randomized trial, with substantial imprecision."
+        ],
+        [
+          "India relevance",
+          "India adoption of this protocol not verified; commercial launch not applicable to the surgical strategy.",
+          "wide"
+        ],
+        [
+          "Cost / procurement",
+          "Procedure or equipment costs in original currency and INR not reported."
+        ],
+        [
+          "Current limitation",
+          "Only 21 of 57 close ex-vivo ultrasound margins prompted re-resection; incomplete adherence limits interpretation. Long-term recurrence and survival not established.",
+          "wide"
+        ],
+        [
+          "Next verification milestone",
+          "Longer recurrence follow-up, harms and evaluation of protocol adherence."
+        ],
+        [
+          "Verification note",
+          "Oral Oncology report electronically dated 14 December; exact posting hour not reported.",
+          "full"
+        ]
+      ]
+    },
+    {
+      "id": "watchlist:ecpc-ids-retraction-dec26",
+      "lane": "watchlist",
+      "laneLabel": "Watchlist & systems",
+      "order": 56,
+      "title": "Endometrial PET/CT research benchmark paper receives a retraction notice",
+      "subtitle": "Research integrity and imaging data · Endometrial cancer imaging research · Original investigators in China and Europe; international journal",
+      "organization": "Computers in Biology and Medicine / Elsevier",
+      "snapshot": "Publisher retraction notice; reason not verified · 14 December 2026",
+      "summary": "Researchers should not treat the retracted paper as valid support for model performance, and should check downstream work relying on it.",
+      "headline": "Publisher notice and PubMed metadata identify the withdrawn paper; no comparative effect size applies.",
+      "statusLabel": "Publisher retraction notice; reason not verified",
+      "badges": [
+        "Publisher retraction notice; reason not verified",
+        "Research integrity and imaging data",
+        "Original investigators in China and Europe; international journal"
+      ],
+      "searchText": "endometrial pet/ct research benchmark paper receives a retraction notice ecpc-ids retraction notice research integrity and imaging data endometrial cancer imaging research original investigators in china and europe; international journal computers in biology and medicine / elsevier retraction notice for the 2024 ecpc-ids dataset paper, a pet/ct segmentation and detection benchmark. publisher notice and pubmed metadata identify the withdrawn paper; no comparative effect size applies. flag the source as retracted in evidence reviews; this is not a device recall, regulatory finding or evidence of misconduct. researchers should not treat the retracted paper as valid support for model performance, and should check downstream work relying on it.",
+      "route": {
+        "view": "watchlist",
+        "kind": "watchlist",
+        "id": "ecpc-ids-retraction-dec26",
+        "label": "Open watchlist dossier"
+      },
+      "sourceLinks": [
+        {
+          "label": "Source",
+          "url": "https://doi.org/10.1016/j.compbiomed.2026.112137"
+        },
+        {
+          "label": "Secondary check",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43187330/"
+        }
+      ],
+      "sections": [
+        [
+          "Issue",
+          "Retraction notice for the 2024 ECPC-IDS dataset paper, a PET/CT segmentation and detection benchmark."
+        ],
+        [
+          "Population / sample",
+          "Not applicable to the notice; concerns a previously published imaging dataset."
+        ],
+        [
+          "Comparator",
+          "Not applicable."
+        ],
+        [
+          "Observed effect",
+          "Publisher notice and PubMed metadata identify the withdrawn paper; no comparative effect size applies.",
+          "wide"
+        ],
+        [
+          "Why it matters to care",
+          "Researchers should not treat the retracted paper as valid support for model performance, and should check downstream work relying on it.",
+          "wide"
+        ],
+        [
+          "Who and where it affects",
+          "Imaging and AI researchers, systematic reviewers and teams assessing benchmark validity.",
+          "wide"
+        ],
+        [
+          "What decision could change",
+          "Flag the source as retracted in evidence reviews; this is not a device recall, regulatory finding or evidence of misconduct.",
+          "wide"
+        ],
+        [
+          "Evidence strength",
+          "Publisher DOI and PubMed confirm a retraction notice, not its rationale."
+        ],
+        [
+          "India relevance",
+          "Not applicable to commercial availability or launch; relevant wherever the dataset is used.",
+          "wide"
+        ],
+        [
+          "Cost / procurement",
+          "Not applicable."
+        ],
+        [
+          "Current limitation",
+          "Full rationale, underlying dataset disposition and effects on downstream work not verified.",
+          "wide"
+        ],
+        [
+          "Next verification milestone",
+          "Obtain the full notice and check repository status and published downstream corrections."
+        ],
+        [
+          "Verification note",
+          "Notice electronically dated 14 December; exact public posting hour not reported; bibliographic record available 15 December.",
+          "full"
+        ]
+      ]
+    },
+    {
+      "id": "watchlist:cilta-outpatient-ash-2026",
+      "lane": "watchlist",
+      "laneLabel": "Watchlist & systems",
+      "order": 57,
       "title": "Outpatient cilta-cel reduced early resource use at one center, but most patients were admitted",
       "subtitle": "Care delivery and patient burden · Relapsed or refractory multiple myeloma · City of Hope, California, United States",
       "organization": "Murali Janakiram and City of Hope investigators; cilta-cel from Janssen and Legend Biotech",
@@ -5069,7 +5837,7 @@
       "id": "watchlist:mrg004a-nature-cancer-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 50,
+      "order": 58,
       "title": "MRG004A shows limited single-arm activity in pancreatic cancer with substantial severe toxicity",
       "subtitle": "Early clinical evidence and safety · Advanced solid tumors; pancreatic ductal adenocarcinoma (PDAC) expansion · Multicenter; China and United States",
       "organization": "Shanghai Miracogen, a Lepu Biopharma subsidiary; trial investigators",
@@ -5165,7 +5933,7 @@
       "id": "watchlist:scope-plus-first-dose-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 51,
+      "order": 59,
       "title": "SCOPE Plus starts randomized Phase III testing of a therapeutic melanoma vaccine",
       "subtitle": "Trial access and development · Previously untreated unresectable advanced melanoma in HLA-eligible patients · First dose in Plymouth, United Kingdom; planned UK, Europe, US, Canada, Australia sites",
       "organization": "Scancell; first site University Hospitals Plymouth NHS Trust",
@@ -5261,20 +6029,20 @@
       "id": "watchlist:neolipa-melanoma-dec26",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 52,
+      "order": 60,
       "title": "NeoLIPA reports pathological responses in a small, uncontrolled melanoma cohort",
       "subtitle": "Neoadjuvant evidence · High-risk resectable melanoma · Norway issuer; Scandinavian investigators",
       "organization": "Lytix Biopharma and investigator-led NeoLIPA study team",
-      "snapshot": "Stock-exchange disclosure; single-arm Phase II · 14 December 2026",
+      "snapshot": "ESMO IO oral slides; single-arm Phase II · 15 December 2026",
       "summary": "Tests neoadjuvant activity, but incremental benefit and durable outcomes are not known.",
-      "headline": "Pathological complete response in 13/22 (59.1%; 95% CI 36.4-79.3). Major pathological response 15/22 (68.2%); median follow-up 10.3 months.",
-      "statusLabel": "Stock-exchange disclosure; single-arm Phase II",
+      "headline": "Unchanged pathological complete response 13/22 (59.1%; 95% CI 36.4-79.3) and major response 15/22 (68.2%; 45.1-86.1). Slides add estimated 12-month event-free survival 86.8% (95% CI 55.7-96.7) in the 24-patient efficacy population, at median follow-up 10.3 months.",
+      "statusLabel": "ESMO IO oral slides; single-arm Phase II",
       "badges": [
-        "Stock-exchange disclosure; single-arm Phase II",
+        "ESMO IO oral slides; single-arm Phase II",
         "Neoadjuvant evidence",
         "Norway issuer; Scandinavian investigators"
       ],
-      "searchText": "neolipa reports pathological responses in a small, uncontrolled melanoma cohort neolipa neoadjuvant evidence high-risk resectable melanoma norway issuer; scandinavian investigators lytix biopharma and investigator-led neolipa study team neoadjuvant ruxotemitide plus pembrolizumab. pathological complete response in 13/22 (59.1%; 95% ci 36.4-79.3). major pathological response 15/22 (68.2%); median follow-up 10.3 months. does not support replacing existing care or ranking against external studies; the combination remains investigational. tests neoadjuvant activity, but incremental benefit and durable outcomes are not known. keytruda",
+      "searchText": "neolipa reports pathological responses in a small, uncontrolled melanoma cohort neolipa neoadjuvant evidence high-risk resectable melanoma norway issuer; scandinavian investigators lytix biopharma and investigator-led neolipa study team neoadjuvant ruxotemitide plus pembrolizumab. unchanged pathological complete response 13/22 (59.1%; 95% ci 36.4-79.3) and major response 15/22 (68.2%; 45.1-86.1). slides add estimated 12-month event-free survival 86.8% (95% ci 55.7-96.7) in the 24-patient efficacy population, at median follow-up 10.3 months. does not support replacing existing care or ranking against external studies; the combination remains investigational. tests neoadjuvant activity, but incremental benefit and durable outcomes are not known. keytruda",
       "route": {
         "view": "watchlist",
         "kind": "watchlist",
@@ -5284,11 +6052,11 @@
       "sourceLinks": [
         {
           "label": "Source",
-          "url": "https://newsweb.oslobors.no/message/688865"
+          "url": "https://newsweb.oslobors.no/message/688995"
         },
         {
           "label": "Secondary check",
-          "url": "https://euclinicaltrials.eu/ctis-public/view/2023-508649-42-00?lang=en"
+          "url": "https://clinicaltrials.gov/study/NCT06651151"
         }
       ],
       "sections": [
@@ -5298,7 +6066,7 @@
         ],
         [
           "Population / sample",
-          "25 treated for safety; 22 evaluable for pathological response."
+          "27 screened, 25 treated for safety, 24 in the efficacy population, and 22 evaluable for pathology; two awaited surgery at cutoff."
         ],
         [
           "Comparator",
@@ -5306,7 +6074,7 @@
         ],
         [
           "Observed effect",
-          "Pathological complete response in 13/22 (59.1%; 95% CI 36.4-79.3). Major pathological response 15/22 (68.2%); median follow-up 10.3 months.",
+          "Unchanged pathological complete response 13/22 (59.1%; 95% CI 36.4-79.3) and major response 15/22 (68.2%; 45.1-86.1). Slides add estimated 12-month event-free survival 86.8% (95% CI 55.7-96.7) in the 24-patient efficacy population, at median follow-up 10.3 months.",
           "wide"
         ],
         [
@@ -5326,7 +6094,7 @@
         ],
         [
           "Evidence strength",
-          "Official Oslo market disclosure and CTIS registration."
+          "Investigator oral slides attached to Oslo market disclosure; registry confirms trial design."
         ],
         [
           "India relevance",
@@ -5344,11 +6112,11 @@
         ],
         [
           "Next verification milestone",
-          "Randomized study, complete grade-specific safety and mature event-free survival."
+          "Randomized comparison and mature event-free survival; no readout announced."
         ],
         [
           "Verification note",
-          "14 December exchange announcement before the later congress presentation; EU CT 2023-508649-42-00.",
+          "15 December ESMO IO LBA2 slides; pathology headline first disclosed 14 December, not a new response analysis. NCT06651151.",
           "full"
         ]
       ]
@@ -5357,7 +6125,7 @@
       "id": "watchlist:sls009-tp53-dec26",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 53,
+      "order": 61,
       "title": "SLS009 preliminary AML signal is concentrated in a very small TP53 subgroup",
       "subtitle": "Early clinical evidence · Newly diagnosed acute myeloid leukemia, including TP53-mutated AML · United States-led trial; sponsor disclosure",
       "organization": "SELLAS Life Sciences and Group 4 investigators",
@@ -5453,7 +6221,7 @@
       "id": "watchlist:perio-nelitolimod-dec26",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 54,
+      "order": 62,
       "title": "PERIO Phase I disclosures support further testing, not a survival claim",
       "subtitle": "Early clinical evidence and delivery · Pancreatic cancer; parallel studies in primary liver tumors and uveal melanoma liver metastases · United States-led program; public US SEC filing",
       "organization": "TriSalus Life Sciences and PERIO investigators",
@@ -5549,7 +6317,7 @@
       "id": "watchlist:hovon150-idh1-ash-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 55,
+      "order": 63,
       "title": "HOVON150 meets event-free survival endpoint in intensively treated IDH1-mutated disease",
       "subtitle": "Phase III randomized evidence · Newly diagnosed IDH1-mutated AML or MDS with excess blasts-2 · Europe and Australia; ASH, United States",
       "organization": "HOVON and AML Study Group; Servier supports the ivosidenib program",
@@ -5645,7 +6413,7 @@
       "id": "watchlist:adage-colon-toxicity-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 56,
+      "order": 64,
       "title": "ADAGE quantifies excess severe toxicity from adjuvant oxaliplatin in selected older adults",
       "subtitle": "Geriatric oncology and safety · Resected stage III colon adenocarcinoma · France and Belgium",
       "organization": "Thomas Aparicio and PRODIGE 34 / FFCD 1402 investigators",
@@ -5741,7 +6509,7 @@
       "id": "watchlist:fmt-gvhd-ash-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 57,
+      "order": 65,
       "title": "Donor microbiota study meets phase II screening threshold for severe acute GVHD",
       "subtitle": "Transplant supportive care · Allogeneic stem-cell transplant recipients with hematologic diseases · Fred Hutch Cancer Center, United States",
       "organization": "Fred Hutch Cancer Center and transplant investigators",
@@ -5837,7 +6605,7 @@
       "id": "watchlist:dual-car-b-all-ash-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 58,
+      "order": 66,
       "title": "Dual CAR-T co-infusion shows salvage activity after prior CD19 CAR-T in B-ALL",
       "subtitle": "Cell therapy and safety · Relapsed or refractory pediatric and young adult B-cell acute lymphoblastic leukemia · Philadelphia, United States; ASH, New Orleans",
       "organization": "Children's Hospital of Philadelphia and collaborating investigators",
@@ -5933,7 +6701,7 @@
       "id": "watchlist:viceroy-flt3-ash-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 59,
+      "order": 67,
       "title": "VICEROY reports responses but substantial myelosuppression in unfit FLT3-mutated AML",
       "subtitle": "Early clinical evidence · Newly diagnosed FLT3-mutated AML, ineligible for intensive induction · Multicenter trial; ASH, United States",
       "organization": "Astellas and VICEROY investigators",
@@ -6029,7 +6797,7 @@
       "id": "watchlist:bleximenib-camelot1-ash-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 60,
+      "order": 68,
       "title": "Bleximenib shows interim remissions in molecularly selected relapsed AML",
       "subtitle": "Early clinical evidence · Relapsed or refractory AML with KMT2A rearrangement or NPM1 mutation · Multicenter program; ASH, United States",
       "organization": "Johnson & Johnson and cAMeLot-1 investigators",
@@ -6125,7 +6893,7 @@
       "id": "watchlist:iskia-mrd-ash-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 61,
+      "order": 69,
       "title": "IsKia follow-up suggests deeper sustained MRD negativity; survival remains unproven",
       "subtitle": "Biomarkers and treatment follow-up · Transplant-eligible newly diagnosed multiple myeloma · European investigators; ASH, United States",
       "organization": "Francesca Gay, Mattia D'Agostino and IsKia investigators",
@@ -6221,7 +6989,7 @@
       "id": "watchlist:cart-second-primary-ash-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 62,
+      "order": 70,
       "title": "Multicenter CAR-T cohort characterizes second primary malignancies",
       "subtitle": "Survivorship and safety · Hematologic malignancies treated with CAR-T; subsequent solid and hematologic cancers · Switzerland and Germany; ASH, United States",
       "organization": "Inna Shaforostova and investigators at Bern, Muenster and Goettingen",
@@ -6317,7 +7085,7 @@
       "id": "watchlist:aquila-final-ash-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 63,
+      "order": 71,
       "title": "Final AQUILA follow-up reports a seven-year survival benefit in high-risk smoldering myeloma",
       "subtitle": "Phase III randomized evidence · High-risk smoldering multiple myeloma · International trial; ASH, United States",
       "organization": "Johnson & Johnson; AQUILA investigators",
@@ -6413,7 +7181,7 @@
       "id": "watchlist:immune-financial-burden-ash-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 64,
+      "order": 72,
       "title": "Financial hardship often persists after starting CAR-T or bispecific therapy",
       "subtitle": "Care delivery and patient burden · Lymphoma and multiple myeloma · City of Hope, United States",
       "organization": "Swetha Thiruvengadam and City of Hope",
@@ -6509,7 +7277,7 @@
       "id": "watchlist:tmli-aml-ash-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 65,
+      "order": 73,
       "title": "Targeted marrow and lymphoid irradiation meets a Phase II transplant benchmark in AML",
       "subtitle": "Radiotherapy and transplantation · Acute myeloid leukemia in first or second remission · City of Hope, United States",
       "organization": "Anthony Stein, Jeffrey Wong and City of Hope",
@@ -6605,7 +7373,7 @@
       "id": "watchlist:perseus-mrd-ash-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 66,
+      "order": 74,
       "title": "PERSEUS follow-up reports long PFS and protocol-guided daratumumab stopping",
       "subtitle": "Treatment duration and monitoring · Transplant-eligible newly diagnosed multiple myeloma · International trial; ASH, United States",
       "organization": "Johnson & Johnson; PERSEUS investigators",
@@ -6701,7 +7469,7 @@
       "id": "watchlist:mangrove-ash-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 67,
+      "order": 75,
       "title": "MANGROVE improves first-line progression-free survival in mantle cell lymphoma",
       "subtitle": "Phase III randomized evidence · Previously untreated mantle cell lymphoma · 22 countries; ASH, United States",
       "organization": "BeOne Medicines and MANGROVE investigators",
@@ -6797,7 +7565,7 @@
       "id": "watchlist:epcore-dlbcl4-ash-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 68,
+      "order": 76,
       "title": "EPCORE DLBCL-4 improves PFS with epcoritamab plus lenalidomide",
       "subtitle": "Phase III randomized evidence · Relapsed or refractory diffuse large B-cell lymphoma · 28 countries; ASH, United States",
       "organization": "Genmab and AbbVie; EPCORE investigators",
@@ -6893,7 +7661,7 @@
       "id": "watchlist:lotis5-ash-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 69,
+      "order": 77,
       "title": "LOTIS-5 improves PFS but shows no significant overall survival difference",
       "subtitle": "Phase III randomized evidence · Relapsed or refractory diffuse large B-cell lymphoma · Global trial; ASH, United States",
       "organization": "ADC Therapeutics; LOTIS-5 investigators",
@@ -6989,7 +7757,7 @@
       "id": "watchlist:majic-ash-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 70,
+      "order": 78,
       "title": "MAJIC shows different response timing and burden; primary PFS not yet reported",
       "subtitle": "Phase III randomized evidence · Previously untreated chronic lymphocytic leukemia/small lymphocytic lymphoma · Global trial; ASH, United States",
       "organization": "AstraZeneca; MAJIC investigators led by Matthew Davids",
@@ -7085,7 +7853,7 @@
       "id": "watchlist:excaliber-pfs-ash-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 71,
+      "order": 79,
       "title": "EXCALIBER reports longer PFS with iberdomide triplet and more severe toxicity",
       "subtitle": "Phase III randomized evidence · Relapsed or refractory multiple myeloma · Global trial; ASH, United States",
       "organization": "Bristol Myers Squibb; EXCALIBER investigators",
@@ -7181,7 +7949,7 @@
       "id": "watchlist:monumental6-ash-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 72,
+      "order": 80,
       "title": "MonumenTAL-6 reports interim PFS and OS gains against EPd/PVd",
       "subtitle": "Phase III randomized evidence · Relapsed or refractory multiple myeloma · International trial; ASH, United States",
       "organization": "Johnson & Johnson; MonumenTAL-6 investigators",
@@ -7277,7 +8045,7 @@
       "id": "watchlist:magnetismm5-ash-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 73,
+      "order": 81,
       "title": "MagnetisMM-5 extends PFS with earlier-line elranatamab; severe infections common",
       "subtitle": "Phase III randomized evidence · Relapsed or refractory multiple myeloma · International trial; ASH, United States",
       "organization": "Pfizer; MagnetisMM-5 investigators",
@@ -7373,7 +8141,7 @@
       "id": "watchlist:majestic5-ramantamig-ash-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 74,
+      "order": 82,
       "title": "Early MajesTEC-5 trispecific cohort shows deep responses in newly diagnosed myeloma",
       "subtitle": "Early clinical evidence · Transplant-eligible newly diagnosed multiple myeloma · Multicenter; ASH, United States",
       "organization": "Johnson & Johnson; MajesTEC-5 investigators",
@@ -7469,7 +8237,7 @@
       "id": "watchlist:polarix-seven-year-ash-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 75,
+      "order": 83,
       "title": "Seven-year POLARIX update does not establish an overall survival advantage",
       "subtitle": "Long-term follow-up · Previously untreated diffuse large B-cell lymphoma · International trial; Roche release, Switzerland",
       "organization": "Roche/Genentech; POLARIX investigators",
@@ -7565,7 +8333,7 @@
       "id": "watchlist:summit-apex-ash-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 76,
+      "order": 84,
       "title": "Bezuclastinib updates emphasize symptom burden in systemic mastocytosis",
       "subtitle": "Patient-reported outcomes and safety · Nonadvanced and advanced systemic mastocytosis (distinct populations) · United States sponsor; ASH, New Orleans",
       "organization": "Cogent Biosciences; SUMMIT and APEX investigators",
@@ -7661,7 +8429,7 @@
       "id": "watchlist:advance-mm-ash-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 77,
+      "order": 85,
       "title": "ADVANCE links deeper induction response with a secondary PFS signal",
       "subtitle": "Randomized Phase II evidence · Newly diagnosed multiple myeloma · Multicenter study; ASH, United States",
       "organization": "Ola Landgren, Sylvester Comprehensive Cancer Center and ADVANCE investigators",
@@ -7757,7 +8525,7 @@
       "id": "watchlist:taletrectinib-uk-eu-dec26",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 78,
+      "order": 86,
       "title": "Taletrectinib gains UK authorization and a positive EU committee opinion",
       "subtitle": "Regulatory and safety · Advanced ROS1-positive non-small cell lung cancer · United Kingdom and European Union",
       "organization": "Eisai Europe Limited and Eisai GmbH",
@@ -7853,7 +8621,7 @@
       "id": "watchlist:sonrotoclax-eu-chmp-dec26",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 79,
+      "order": 87,
       "title": "EU committee recommends conditional sonrotoclax authorization in mantle cell lymphoma",
       "subtitle": "Regulatory and safety · Relapsed or refractory mantle cell lymphoma · European Union; global trial",
       "organization": "BeOne Medicines Ireland Limited",
@@ -7949,7 +8717,7 @@
       "id": "watchlist:bevqolva-eu-chmp-dec26",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 80,
+      "order": 88,
       "title": "EU committee backs a bevacizumab biosimilar from Aurobindo subsidiary CuraTeQ",
       "subtitle": "Biosimilars and access · Colorectal, breast, lung, renal, ovarian/fallopian tube/peritoneal and cervical cancers, within specified indications · European Union; India-linked manufacturer",
       "organization": "CuraTeQ Biologics s.r.o., Aurobindo group",
@@ -8045,7 +8813,7 @@
       "id": "watchlist:pimicotinib-eu-negative-dec26",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 81,
+      "order": 89,
       "title": "EU committee recommends refusal of pimicotinib for TGCT",
       "subtitle": "Regulatory and safety · Tenosynovial giant cell tumor (TGCT), a nonmalignant but potentially disabling neoplasm · European Union; international trial",
       "organization": "Merck Europe B.V.; European Medicines Agency CHMP",
@@ -8141,7 +8909,7 @@
       "id": "watchlist:serena4-sabcs-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 82,
+      "order": 90,
       "title": "SERENA-4 misses first-line PFS endpoint for camizestrant plus palbociclib",
       "subtitle": "Negative Phase III treatment evidence · ER-positive, HER2-negative advanced breast cancer · International trial; SABCS, United States",
       "organization": "AstraZeneca; SERENA-4 investigators",
@@ -8237,7 +9005,7 @@
       "id": "watchlist:ember3-final-os-sabcs-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 83,
+      "order": 91,
       "title": "Final EMBER-3 survival estimate favors imlunestrant but misses its statistical boundary",
       "subtitle": "Phase III randomized evidence · ER-positive, HER2-negative advanced breast cancer with ESR1 mutation · International trial; SABCS, United States",
       "organization": "Eli Lilly; EMBER-3 investigators",
@@ -8333,7 +9101,7 @@
       "id": "watchlist:horizon-breast07-sabcs-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 84,
+      "order": 92,
       "title": "HORIZON-Breast07 improves interim first-line PFS; survival remains immature",
       "subtitle": "Phase III randomized evidence · HER2-positive recurrent or metastatic breast cancer · China; SABCS, United States",
       "organization": "Jiangsu Hengrui; HORIZON-Breast07 investigators",
@@ -8429,7 +9197,7 @@
       "id": "watchlist:adapt-her2-iv-sabcs-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 85,
+      "order": 93,
       "title": "ADAPT-HER2-IV misses overall pCR objective; longer-course cohort is exploratory",
       "subtitle": "Neoadjuvant evidence · Early HER2-positive breast cancer · Germany-led; SABCS, United States",
       "organization": "West German Study Group; Nadia Harbeck and investigators",
@@ -8525,7 +9293,7 @@
       "id": "watchlist:stop-her2-sabcs-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 86,
+      "order": 94,
       "title": "STOP-HER2 meets one-year benchmark after monitored treatment interruption",
       "subtitle": "Care delivery and treatment burden · Metastatic HER2-positive breast cancer · United States; multicenter SABCS presentation",
       "organization": "Translational Breast Cancer Research Consortium; Fred Hutch; Heather Parsons",
@@ -8621,7 +9389,7 @@
       "id": "watchlist:immunotherapy-live-birth-dec26",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 87,
+      "order": 95,
       "title": "Canadian study reports live births after immunotherapy; fertility effect remains uncertain",
       "subtitle": "Survivorship and reproductive health · Cancer across multiple sites · Canada; Ontario research team",
       "organization": "Anouk Benseler, Lena Nguyen, Lilian Gien and Sunnybrook-affiliated investigators",
@@ -8717,7 +9485,7 @@
       "id": "watchlist:keytruda-dmmr-endometrial-eu-dec26",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 88,
+      "order": 96,
       "title": "EU committee recommends adjuvant pembrolizumab for high-risk dMMR endometrial cancer",
       "subtitle": "Regulatory and safety · High-risk mismatch repair-deficient (dMMR) endometrial cancer · European Union; international trial",
       "organization": "Merck Sharp & Dohme B.V.; EMA CHMP",
@@ -8813,7 +9581,7 @@
       "id": "watchlist:ema-oncology-pending-details-dec26",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 89,
+      "order": 97,
       "title": "EU committee lists a positive Herzuma opinion; product-specific terms pending",
       "subtitle": "Regulatory and access · HER2-positive cancers; exact scope to confirm · European Union",
       "organization": "EMA CHMP and Celltrion Healthcare Hungary",
@@ -8909,7 +9677,7 @@
       "id": "watchlist:teclistamab-fda-dec-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 90,
+      "order": 98,
       "title": "FDA expands teclistamab monotherapy in relapsed or refractory myeloma",
       "subtitle": "Regulatory and safety · Relapsed or refractory multiple myeloma · United States; multicenter evidence",
       "organization": "Janssen Biotech (Johnson & Johnson)",
@@ -9005,7 +9773,7 @@
       "id": "watchlist:talquetamab-fda-dec-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 91,
+      "order": 99,
       "title": "FDA approves earlier talquetamab combinations and converts late-line monotherapy",
       "subtitle": "Regulatory and safety · Relapsed or refractory multiple myeloma · United States; multicenter evidence",
       "organization": "Janssen Biotech (Johnson & Johnson)",
@@ -9101,7 +9869,7 @@
       "id": "watchlist:posnoc-sabcs-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 92,
+      "order": 100,
       "title": "POSNOC misses noninferiority for omitting further axillary treatment",
       "subtitle": "Surgery and radiotherapy · Early invasive breast cancer with sentinel-node macrometastases · United Kingdom, Australia and New Zealand; SABCS, United States",
       "organization": "Amit Goyal and UK-ANZ POSNOC investigators",
@@ -9197,7 +9965,7 @@
       "id": "watchlist:amateras-bc-sabcs-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 93,
+      "order": 101,
       "title": "Japanese HER2-positive study meets surgery-omission benchmark in selected responders",
       "subtitle": "Surgery and radiotherapy · Early HER2-positive breast cancer · Japan; SABCS, United States",
       "organization": "Japan Clinical Oncology Group; Gunma Prefectural Cancer Center",
@@ -9293,7 +10061,7 @@
       "id": "watchlist:prospect-10y-sabcs-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 94,
+      "order": 102,
       "title": "PROSPECT reports 10-year recurrence after MRI-selected radiotherapy omission",
       "subtitle": "Surgery and radiotherapy · Stage I non-triple-negative breast cancer · Australia; SABCS, United States",
       "organization": "Breast Cancer Trials (Australia and New Zealand); Royal Melbourne Hospital investigators",
@@ -9389,7 +10157,7 @@
       "id": "watchlist:neonod2-sabcs-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 95,
+      "order": 103,
       "title": "NEONOD2 reports short-term recurrence after omitting dissection for micrometastases",
       "subtitle": "Surgery and radiotherapy · Initially node-positive breast cancer after neoadjuvant treatment · Italy; SABCS, United States",
       "organization": "Corrado Tinterri, Humanitas and 27 Italian breast units",
@@ -9485,7 +10253,7 @@
       "id": "watchlist:focal-prostate-biopsy-jama-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 96,
+      "order": 104,
       "title": "Biopsy and clinical measures show different results after prostate focal ablation",
       "subtitle": "Surveillance and outcomes · Localized grade group 2-4 prostate cancer · UCLA, United States",
       "organization": "UCLA Health Jonsson Comprehensive Cancer Center; Randy Tsai and investigators",
@@ -9581,7 +10349,7 @@
       "id": "watchlist:ontario-nsclc-contact-days-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 97,
+      "order": 105,
       "title": "Ontario lung cancer study quantifies patient time spent in care",
       "subtitle": "Care delivery and patient burden · Stage IV non-small cell lung cancer · Ontario, Canada",
       "organization": "Arjun Gupta, Paul Nguyen, Catherine Goldie and investigators",
@@ -9677,7 +10445,7 @@
       "id": "watchlist:othar-india-sabcs-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 98,
+      "order": 106,
       "title": "India-led OTHAR tests one-week versus three-week breast radiotherapy",
       "subtitle": "Surgery and radiotherapy · Breast cancer after surgery · AIIMS New Delhi, India; SABCS, United States",
       "organization": "Supriya Mallick, National Cancer Institute, AIIMS New Delhi",
@@ -9769,7 +10537,7 @@
       "id": "watchlist:dyamond-screening-sabcs-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 99,
+      "order": 107,
       "title": "DYAMOND evaluates FAST MRI at first breast screening in average-density breasts",
       "subtitle": "Screening and diagnostics · Breast cancer screening · United Kingdom; SABCS, United States",
       "organization": "Lyn Isobel Jones and the UK DYAMOND study team",
@@ -9865,7 +10633,7 @@
       "id": "watchlist:optitrop-breast03-ne-del-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 100,
+      "order": 108,
       "title": "OptiTROP-Breast03 improves first-line PFS; survival remains immature",
       "subtitle": "Phase III randomized evidence · Unresectable recurrent or metastatic triple-negative breast cancer (TNBC) · 71 centers in China; SABCS, United States",
       "organization": "Sichuan Kelun-Biotech; Fudan and multicenter investigators",
@@ -9961,7 +10729,7 @@
       "id": "watchlist:s1418-br006-negative-sabcs-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 101,
+      "order": 109,
       "title": "Adjuvant-only pembrolizumab misses invasive disease-free survival endpoints",
       "subtitle": "Negative Phase III treatment evidence · Residual triple-negative breast cancer after neoadjuvant chemotherapy · U.S.-led SWOG and NRG; SABCS, United States",
       "organization": "SWOG, NRG Oncology and trial investigators",
@@ -10057,7 +10825,7 @@
       "id": "watchlist:vinblastine-us-supply-dec-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 102,
+      "order": 110,
       "title": "U.S. vinblastine shortage persists; supplier estimates January release",
       "subtitle": "Oncology supply and care delivery · Cross-cutting; vinblastine-containing cancer regimens including Hodgkin lymphoma · United States",
       "organization": "Fresenius Kabi USA; ASHP and University of Utah Drug Information Service",
@@ -10153,7 +10921,7 @@
       "id": "watchlist:eocrc-presentation-jama-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 103,
+      "order": 111,
       "title": "Younger colorectal cancer cases show different presenting symptoms",
       "subtitle": "Diagnostic pathways and data methods · Colorectal cancer · MD Anderson Cancer Center, United States",
       "organization": "Correa Cautino and colleagues; MD Anderson–led study",
@@ -10249,7 +11017,7 @@
       "id": "watchlist:thyroid-pregnancy-survival-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 104,
+      "order": 112,
       "title": "Thyroid cancer cohort finds no clear increase in disease-specific mortality after pregnancy",
       "subtitle": "Survivorship and reproductive counseling · Differentiated or medullary thyroid cancer · Seven U.S. SEER states",
       "organization": "Toloza and colleagues; NIH and participating registry teams.",
@@ -10345,7 +11113,7 @@
       "id": "watchlist:neotract-sabcs-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 105,
+      "order": 113,
       "title": "NeoTRACT tests anthracycline omission in selected early TNBC",
       "subtitle": "Biomarker-guided de-escalation · Stage I-III triple-negative breast cancer · United States; SABCS, San Antonio",
       "organization": "University of Kansas Medical Center and study investigators.",
@@ -10441,7 +11209,7 @@
       "id": "watchlist:bctop-tn01-famitinib-sabcs-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 106,
+      "order": 114,
       "title": "BCTOP-T-N01 improves pathologic response but increases discontinuation",
       "subtitle": "Neoadjuvant randomized evidence · Stage II-III TNBC · China study; SABCS, United States",
       "organization": "BCTOP-T-N01 investigators; Jiangsu Hengrui drug developer.",
@@ -10537,7 +11305,7 @@
       "id": "watchlist:ataraxis-ctx-tailorx-sabcs-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 107,
+      "order": 115,
       "title": "AI classifier identifies a retrospective chemotherapy-benefit subgroup",
       "subtitle": "Diagnostic biomarker and treatment selection · Node-negative HR-positive, HER2-negative early breast cancer · TAILORx trial samples; reported at SABCS, United States",
       "organization": "Ataraxis AI and Chan and colleagues; parent TAILORx trial led by ECOG-ACRIN.",
@@ -10633,7 +11401,7 @@
       "id": "watchlist:harmony-pam50-sabcs-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 108,
+      "order": 116,
       "title": "PAM50 disclosure changed planned treatment in HARMONY",
       "subtitle": "Diagnostic implementation · Metastatic breast cancer · U.S. multicenter consortium; SABCS, San Antonio",
       "organization": "Translational Breast Cancer Research Consortium and Abdou and colleagues.",
@@ -10729,7 +11497,7 @@
       "id": "watchlist:ascent-07-sabcs-2026-os",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 109,
+      "order": 117,
       "title": "ASCENT-07 follow-up does not establish a survival benefit",
       "subtitle": "Randomized treatment evidence · HR-positive, HER2-negative unresectable locally advanced or metastatic breast cancer · Multinational study; presented in San Antonio, United States",
       "organization": "Gilead Sciences and ASCENT-07 investigators",
@@ -10825,7 +11593,7 @@
       "id": "watchlist:alx2004-phase1-safety-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 110,
+      "order": 118,
       "title": "ALX2004 dose escalation reports activity and two treatment-related deaths",
       "subtitle": "Early-phase safety and dose finding · Advanced EGFR-expressing lung, head and neck, esophageal and other solid tumors · United States multicenter trial",
       "organization": "ALX Oncology and study investigators",
@@ -10921,7 +11689,7 @@
       "id": "watchlist:monaleesa-pooled-qol-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 111,
+      "order": 119,
       "title": "Pooled MONALEESA analysis finds later quality-of-life deterioration",
       "subtitle": "Patient-reported outcomes · HR-positive, HER2-negative advanced breast cancer · Multinational Phase III MONALEESA program",
       "organization": "Fasching and colleagues; Novartis-sponsored parent trials.",
@@ -11017,7 +11785,7 @@
       "id": "watchlist:ariadne-sabcs-2026-initial",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 112,
+      "order": 120,
       "title": "ARIADNE: lower pathologic response with trastuzumab deruxtecan alone",
       "subtitle": "Neoadjuvant strategy and biomarkers · Early HER2-positive breast cancer · Sweden and Norway; presented in San Antonio, United States",
       "organization": "Academic ARIADNE investigators led by Theodoros Foukakis.",
@@ -11113,7 +11881,7 @@
       "id": "watchlist:ebctcg-trastuzumab-duration-sabcs-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 113,
+      "order": 121,
       "title": "Six versus twelve months of trastuzumab: recurrence trade-off remains uncertain",
       "subtitle": "Treatment duration and affordability · Early HER2-positive breast cancer · International randomized trial evidence; presented in San Antonio, United States",
       "organization": "Early Breast Cancer Trialists' Collaborative Group; Oxford-based presenter Robert Hills.",
@@ -11209,7 +11977,7 @@
       "id": "watchlist:op3136-olema-phase1-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 114,
+      "order": 122,
       "title": "Olema reports preliminary OP-3136 breast cancer cohort activity",
       "subtitle": "Early-phase endocrine combinations · ER-positive, HER2-negative advanced or metastatic breast cancer · Multicenter development program; sponsor release in the United States",
       "organization": "Olema Oncology",
@@ -11305,7 +12073,7 @@
       "id": "watchlist:swasthya-sangam-allied-registration-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 115,
+      "order": 123,
       "title": "India launches allied-health workforce registration platform",
       "subtitle": "Workforce and credentialing · Cross-cutting cancer services; no single cancer type · India: Gujarat, Karnataka and Himachal Pradesh initially",
       "organization": "Ministry of Health and Family Welfare, NCAHP and C-DAC",
@@ -11401,7 +12169,7 @@
       "id": "watchlist:summit-bezuclastinib-rems-review-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 116,
+      "order": 124,
       "title": "Cogent reports FDA safety-program requirement in mastocytosis review",
       "subtitle": "Regulatory safety and access · Nonadvanced systemic mastocytosis (mast-cell neoplasm); not GIST · United States regulatory review",
       "organization": "Cogent Biosciences; U.S. FDA",
@@ -11497,7 +12265,7 @@
       "id": "watchlist:cervical-screening-cp-sb-us-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 117,
+      "order": 125,
       "title": "Cervical screening gaps differ by disability in a U.S. study",
       "subtitle": "Screening and equity · Cervical cancer prevention · 34 U.S. states; Truveta health systems",
       "organization": "University of Michigan-led academic investigators",
@@ -11593,7 +12361,7 @@
       "id": "watchlist:cevira-theramex-licence-effective-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 118,
+      "order": 126,
       "title": "Cevira regional commercialization licence takes effect",
       "subtitle": "Prevention and commercialization · Cervical high-grade squamous intraepithelial lesions (precancer) · Europe, Australia, New Zealand and Turkey; China approval predates this event",
       "organization": "Asieris and Theramex HQ UK Limited; Photocure is the original licensor.",
@@ -11689,7 +12457,7 @@
       "id": "watchlist:zoci-epnec-fda-breakthrough-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 119,
+      "order": 127,
       "title": "Zai Lab discloses FDA Breakthrough Therapy designation for extrapulmonary NEC",
       "subtitle": "Regulatory development · Advanced or metastatic extrapulmonary neuroendocrine carcinoma · United States regulatory action; multicenter clinical program",
       "organization": "Zai Lab",
@@ -11785,7 +12553,7 @@
       "id": "watchlist:gns561-trametinib-cca-phase2a-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 120,
+      "order": 128,
       "title": "GENFIT reports two confirmed responses and starts Phase IIa in KRAS-mutated bile duct cancer",
       "subtitle": "Early-phase targeted therapy · Advanced KRAS-mutated cholangiocarcinoma · Multicenter study; sponsor based in France and the United States",
       "organization": "GENFIT",
@@ -11881,7 +12649,7 @@
       "id": "watchlist:mabwell-9mw2821-phase3-interims-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 121,
+      "order": 129,
       "title": "Mabwell reports Phase III endpoints met in urothelial and cervical cancer",
       "subtitle": "Sponsor-reported Phase III interims · Advanced urothelial carcinoma and recurrent or metastatic cervical cancer · China development program; Hong Kong exchange disclosure",
       "organization": "Mabwell (Shanghai) Bioscience",
@@ -11977,7 +12745,7 @@
       "id": "watchlist:mabwell-9mw2821-cervical-esmo-asia-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 122,
+      "order": 130,
       "title": "First-line 9MW2821 combination follow-up in advanced cervical cancer",
       "subtitle": "Early-phase cervical cancer evidence · Persistent, recurrent or metastatic cervical cancer · China study; presented at ESMO Asia, Singapore",
       "organization": "Mabwell and participating Chinese investigators",
@@ -12073,7 +12841,7 @@
       "id": "watchlist:bot-bal-c800-01-esmo-asia-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 123,
+      "order": 131,
       "title": "Botensilimab plus balstilimab: five-cohort survival and response update",
       "subtitle": "Early-phase immunotherapy · MSS metastatic colorectal cancer without active liver metastases, sarcoma, ovarian cancer, NSCLC and hepatocellular carcinoma · Multicenter trial; data presented at ESMO Asia, Singapore",
       "organization": "Agenus and C-800-01 investigators",
@@ -12169,7 +12937,7 @@
       "id": "watchlist:target-d-101-nsclc-naclc-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 124,
+      "order": 132,
       "title": "VS-7375 response update in previously treated KRAS G12D lung cancer",
       "subtitle": "Early-phase targeted therapy · KRAS G12D-mutated metastatic non-small cell lung cancer · Presented in Scottsdale, US; distinct from the GenFleet China cohort",
       "organization": "Verastem Oncology and TARGET-D 101 investigators",
@@ -12265,7 +13033,7 @@
       "id": "watchlist:phoebus-maat033-planned-closure",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 125,
+      "order": 133,
       "title": "MaaT Pharma intends to discontinue the PHOEBUS transplant trial",
       "subtitle": "Transplant supportive care / trial operations · Hematologic malignancies treated with allogeneic hematopoietic stem cell transplantation · France-based sponsor; allogeneic transplant trial",
       "organization": "MaaT Pharma; PHOEBUS investigators",
@@ -12361,7 +13129,7 @@
       "id": "watchlist:bc-survivorship-prs313-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 126,
+      "order": 134,
       "title": "Breast cancer cohort links polygenic risk with second breast events, not mortality",
       "subtitle": "Survivorship / risk biomarker / cohort evidence · Invasive breast cancer · Six registry sites in Australia, Canada and the United States",
       "organization": "Breast Cancer Family Registry investigators; no commercial test evaluated",
@@ -12453,7 +13221,7 @@
       "id": "watchlist:retzius-sparing-rapr-japan-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 127,
+      "order": 135,
       "title": "Retzius-sparing prostatectomy cohort reports better urinary recovery",
       "subtitle": "Surgery / quality of life / observational evidence · Localized prostate cancer (cT1-3N0M0) · Five institutions in Japan",
       "organization": "Kobayashi and participating institutional investigators; no device manufacturer evaluated",
@@ -12545,7 +13313,7 @@
       "id": "watchlist:linvoseltamab-mhra-mm-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 128,
+      "order": 136,
       "title": "MHRA approves linvoseltamab for previously treated multiple myeloma",
       "subtitle": "Regulatory approval / BCMA bispecific · Relapsed or refractory multiple myeloma · United Kingdom",
       "organization": "MHRA; Regeneron UK Limited",
@@ -12641,7 +13409,7 @@
       "id": "watchlist:hertuzo-brazil-supply-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 129,
+      "order": 137,
       "title": "Biocon confirms Hertuzo Brazil approval and local supply pathway",
       "subtitle": "Biosimilar / manufacturing and access · HER2-positive early, metastatic or unresectable locally recurrent breast cancer within the Brazilian label · Brazil; Biocon is based in India",
       "organization": "Biocon; Bionovis; Bahiafarma; ANVISA",
@@ -12737,7 +13505,7 @@
       "id": "watchlist:icsis-slovenia-screening-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 130,
+      "order": 138,
       "title": "Slovenia reports progress on three organized cancer screening initiatives",
       "subtitle": "Screening / public health implementation · Cervical, prostate and lung cancer · Slovenia; Ljubljana",
       "organization": "Institute of Oncology Ljubljana; IARC; Erasmus MC; European Commission Technical Support Instrument",
@@ -12833,7 +13601,7 @@
       "id": "watchlist:iba-chengdu-proton-nmpa-review",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 131,
+      "order": 139,
       "title": "IBA reports China review acceptance for Chengdu proton therapy filing",
       "subtitle": "Radiotherapy / medical device regulation · Oncology radiotherapy; tumor types not specified in the filing update. · Chengdu, China",
       "organization": "Ion Beam Applications (IBA); China National Medical Products Administration (NMPA)",
@@ -12925,7 +13693,7 @@
       "id": "watchlist:chlorophyllin-rectal-tnt-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 132,
+      "order": 140,
       "title": "Chlorophyllin and acute toxicity during rectal cancer treatment",
       "subtitle": "Supportive care / radiotherapy toxicity · Locally advanced nonmetastatic mid or low rectal adenocarcinoma · Two tertiary cancer centers in India",
       "organization": "Tata Memorial Centre investigators; commercial manufacturer not verified",
@@ -13021,7 +13789,7 @@
       "id": "watchlist:sthlm3-psa-polygenic-risk-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 133,
+      "order": 141,
       "title": "PSA and genetic risk in 10-year prostate cancer screening follow-up",
       "subtitle": "Screening / genetic risk / observational follow-up · Prostate cancer · Stockholm, Sweden",
       "organization": "STHLM3 investigators / Karolinska Institutet",
@@ -13117,7 +13885,7 @@
       "id": "watchlist:pannet-late-recurrence-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 134,
+      "order": 142,
       "title": "Late recurrence after pancreatic neuroendocrine tumor resection",
       "subtitle": "Postoperative surveillance / recurrence risk · Localized well-differentiated pancreatic neuroendocrine tumors · Five high-volume US academic centers",
       "organization": "Ventin and multicenter US surgical investigators",
@@ -13213,7 +13981,7 @@
       "id": "watchlist:head-neck-prehab-neutral-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 135,
+      "order": 143,
       "title": "Short exercise prehabilitation did not improve early mobility after head and neck cancer surgery",
       "subtitle": "Surgery / rehabilitation / negative randomized trial · Head and neck cancer requiring free flap reconstruction · Single tertiary center, Portland, Oregon, United States",
       "organization": "Bhatnagar and colleagues / Oregon Health & Science University",
@@ -13309,7 +14077,7 @@
       "id": "watchlist:beta-cofepris-oncology-certification-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 136,
+      "order": 144,
       "title": "Beta Drugs reports COFEPRIS certification for 48 oncology formulations",
       "subtitle": "Manufacturing / oncology supply / regulatory watch · Oncology portfolio; indications not disclosed · Mexico; Indian manufacturer",
       "organization": "Beta Drugs Limited / COFEPRIS",
@@ -13401,7 +14169,7 @@
       "id": "watchlist:prism-1-quemliclustat-pdac-discontinued-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 137,
+      "order": 145,
       "title": "PRISM-1 quemliclustat Phase III discontinued after negative interim analysis",
       "subtitle": "Negative Phase III / trial discontinuation / pancreatic cancer · Treatment-naive metastatic pancreatic ductal adenocarcinoma · Global randomized multicenter trial; country-level outcomes and India participation were not reported in the discontinuation release",
       "organization": "Arcus Biosciences; PRISM-1 investigators and independent data monitoring committee",
@@ -13497,7 +14265,7 @@
       "id": "watchlist:trofuse-015-sac-tmt-gastroesophageal-phase3-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 138,
+      "order": 146,
       "title": "TroFuse-015 sacituzumab tirumotecan in previously treated gastroesophageal cancer",
       "subtitle": "Positive Phase III topline / antibody-drug conjugate / gastrointestinal oncology · Locally advanced unresectable or metastatic gastric, gastroesophageal-junction, or esophageal adenocarcinoma after at least two prior systemic regimens · Global multicenter trial across the Americas, Europe, and Asia; no India site was listed in the verified registry record",
       "organization": "Merck & Co. / MSD; sacituzumab tirumotecan is licensed from Kelun-Biotech; TroFuse-015 investigators",
@@ -13593,7 +14361,7 @@
       "id": "watchlist:pediatric-medical-imaging-brain-tumor-risk-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 139,
+      "order": 147,
       "title": "Pediatric medical-imaging radiation and later brain-tumor risk",
       "subtitle": "Prevention / diagnostic safety / radiation protection · Incident brain and other central nervous system tumors after childhood medical imaging · United States and Ontario, Canada; six US health systems and provincial population data",
       "organization": "University of California, San Francisco; Kaiser Permanente and other participating US health systems; ICES and Ontario collaborators; study investigators",
@@ -13689,7 +14457,7 @@
       "id": "watchlist:stage-ia-nsclc-surgery-vs-sbrt-proximal-analysis-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 140,
+      "order": 148,
       "title": "Surgery versus SBRT for stage IA NSCLC after proximal confounding adjustment",
       "subtitle": "Surgery / radiotherapy / comparative observational evidence · Stage IA non-small cell lung cancer treated with sublobar resection or stereotactic body radiation therapy · United States; SEER-Medicare national database",
       "organization": "Massachusetts General Hospital, St Jude Children's Research Hospital, Dana-Farber/Partners Cancer Care, Mayo Clinic Arizona, University of Pennsylvania, and study investigators",
@@ -13785,7 +14553,7 @@
       "id": "watchlist:iarc-intervener-screening-tool-launch-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 141,
+      "order": 149,
       "title": "IARC INTERVENER tool links cancer-screening barriers to evidence-based actions",
       "subtitle": "Screening / implementation science / decision-support infrastructure · Breast, cervical, and colorectal cancer screening programmes · Global; English-language launch with pilot collaborators from 41 countries",
       "organization": "International Agency for Research on Cancer; CanScreen5 collaborators; partner experts and country screening-programme representatives",
@@ -13881,7 +14649,7 @@
       "id": "watchlist:iarc-covid-cancer-mortality-54-countries-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 142,
+      "order": 150,
       "title": "Cancer mortality during COVID-19 disruption across 54 countries",
       "subtitle": "Epidemiology / health-system resilience / mortality surveillance · All cancers combined, lung cancer, pancreatic cancer, breast cancer, and leukaemia · 54 countries in 14 regions using the WHO Mortality Database",
       "organization": "International Agency for Research on Cancer; World Health Organization; University of Sao Paulo; Universidad Peruana Cayetano Heredia; University of Otago; partner investigators",
@@ -13977,7 +14745,7 @@
       "id": "watchlist:pivot-006-cretostimogene-intermediate-risk-nmibc-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 143,
+      "order": 151,
       "title": "PIVOT-006 adjuvant cretostimogene after complete NMIBC resection",
       "subtitle": "Positive Phase III topline / intravesical oncolytic immunotherapy / recurrence prevention · Intermediate-risk and solitary high-grade Ta 3 cm or smaller non-muscle-invasive bladder cancer after complete tumor resection · United States and Canada; approximately 90 sites",
       "organization": "CG Oncology; PIVOT-006 investigators",
@@ -14073,7 +14841,7 @@
       "id": "watchlist:panku-esophagus01-izalontamab-brengitecan-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 144,
+      "order": 152,
       "title": "PANKU-Esophagus01 izalontamab brengitecan after first-line chemoimmunotherapy",
       "subtitle": "Positive Phase III evidence / antibody-drug conjugate / second-line therapy · Recurrent or metastatic esophageal squamous cell carcinoma after first-line PD-1 or PD-L1 inhibitor plus platinum chemotherapy · 80 hospitals in China; peer-reviewed JAMA publication",
       "organization": "Baili-Bio (Chengdu); SystImmune; Sichuan Biokin; PANKU-Esophagus01 investigators",
@@ -14169,7 +14937,7 @@
       "id": "watchlist:camoral-perioperative-camrelizumab-hnscc-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 145,
+      "order": 153,
       "title": "CAMORAL perioperative camrelizumab plus chemotherapy for resectable HNSCC",
       "subtitle": "Randomized Phase II evidence / perioperative immunotherapy / surgery · Previously untreated, resectable stage III-IVB head and neck squamous cell carcinoma, predominantly oral cavity and HPV-negative disease · Four academic hospitals in China; peer-reviewed JAMA Oncology publication",
       "organization": "Shanghai Ninth People's Hospital and Chinese academic collaborators; Jiangsu Hengrui Pharmaceuticals; CAMORAL investigators",
@@ -14265,7 +15033,7 @@
       "id": "watchlist:early-ons-nasopharyngeal-ccrt-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 146,
+      "order": 154,
       "title": "Early oral nutritional supplementation during nasopharyngeal chemoradiotherapy",
       "subtitle": "Supportive care / nutrition / randomized care-delivery evidence · Newly diagnosed stage II-IVA nasopharyngeal carcinoma receiving concurrent chemoradiotherapy · Six tertiary hospitals in China; peer-reviewed JAMA Oncology publication",
       "organization": "Fujian Medical University and collaborating Chinese hospitals; funded by the Chinese Institute of Food Science and Technology-Abbott Foundation of Food Nutrition and Safety",
@@ -14361,7 +15129,7 @@
       "id": "watchlist:portec4a-molecular-guided-adjuvant-hrqol-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 147,
+      "order": 155,
       "title": "PORTEC-4a molecular-guided adjuvant treatment toxicity and quality of life",
       "subtitle": "Care de-escalation / molecular-guided radiotherapy / patient-reported outcomes · High-intermediate-risk early-stage endometrial cancer after surgery · International randomized Phase III trial in Europe and Australia",
       "organization": "PORTEC study group; Leiden University Medical Center and international collaborators",
@@ -14457,7 +15225,7 @@
       "id": "watchlist:trop2-nmr-dato-dxd-nsclc-biomarker-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 148,
+      "order": 156,
       "title": "TROP2 normalized membrane ratio as a predictive biomarker for datopotamab deruxtecan",
       "subtitle": "Biomarker / computational pathology / exploratory treatment selection · Previously treated advanced or metastatic nonsquamous NSCLC without actionable genomic alterations · Global TROPION-Lung01 and TROPION-PanTumor01 trial samples; Nature Medicine publication",
       "organization": "AstraZeneca; Daiichi Sankyo; Roche Diagnostics; TROPION-Lung01 and TROPION-PanTumor01 investigators",
@@ -14553,7 +15321,7 @@
       "id": "watchlist:dynasty-breast02-trastuzumab-pamirtecan-her2-low-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 149,
+      "order": 157,
       "title": "DYNASTY-Breast02 trastuzumab pamirtecan in HR-positive, HER2-low metastatic breast cancer",
       "subtitle": "Mixed Phase III evidence / antibody-drug conjugate · Chemotherapy-naive HR-positive, HER2-low unresectable or metastatic breast cancer after endocrine progression · Global randomized Phase III trial; sponsor update from Germany",
       "organization": "BioNTech; Duality Biologics; DYNASTY-Breast02 investigators",
@@ -14649,7 +15417,7 @@
       "id": "watchlist:darovasertib-crizotinib-mum-nda-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 150,
+      "order": 158,
       "title": "Darovasertib plus crizotinib NDA submitted for metastatic uveal melanoma",
       "subtitle": "Regulatory filing / targeted combination · Metastatic uveal melanoma · United States filing; clinical evidence from multinational uveal-melanoma studies",
       "organization": "IDEAYA Biosciences; OptimUM investigators",
@@ -14745,7 +15513,7 @@
       "id": "watchlist:optimum-010-neoadjuvant-darovasertib-closure-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 151,
+      "order": 159,
       "title": "OptimUM-010 neoadjuvant darovasertib Phase III trial closed",
       "subtitle": "Trial operations / randomized evidence gap · Primary, nonmetastatic uveal melanoma eligible for definitive local therapy · Planned multinational Phase III trial; sponsor decision from the United States",
       "organization": "IDEAYA Biosciences; OptimUM-010 investigators",
@@ -14841,7 +15609,7 @@
       "id": "watchlist:neolipa-ruxotemitide-pembrolizumab-melanoma-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 152,
+      "order": 160,
       "title": "NeoLIPA ruxotemitide plus pembrolizumab before melanoma surgery",
       "subtitle": "Press-release-only early-phase signal / intratumoral immunotherapy · Resectable stage III or IV melanoma · Two-site investigator-initiated trial in Norway",
       "organization": "Oslo University Hospital; Lytix Biopharma; NeoLIPA investigators",
@@ -14937,7 +15705,7 @@
       "id": "watchlist:iov-lun-202-lifileucel-biomarker-nsclc-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 153,
+      "order": 161,
       "title": "IOV-LUN-202 lifileucel and retrospective biomarker enrichment in nonsquamous NSCLC",
       "subtitle": "Press-release-only Phase II signal / biomarker-guided cell therapy · Previously treated metastatic nonsquamous non-small cell lung cancer without EGFR, ALK, or ROS1 alterations · Multinational Phase II trial; sponsor disclosure from the United States",
       "organization": "Iovance Biotherapeutics; IOV-LUN-202 investigators",
@@ -15033,7 +15801,7 @@
       "id": "watchlist:liger-hn1-petosemtamab-pembrolizumab-hnscc-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 154,
+      "order": 162,
       "title": "LiGeR-HN1 petosemtamab plus pembrolizumab in first-line PD-L1-positive HNSCC",
       "subtitle": "Press-release-only pivotal signal / EGFR-LGR5 bispecific · First-line recurrent or metastatic PD-L1-positive head and neck squamous cell carcinoma, regardless of HPV status · Global randomized multicenter trial; sponsor disclosure from Denmark",
       "organization": "Genmab; LiGeR-HN1 investigators",
@@ -15129,7 +15897,7 @@
       "id": "watchlist:impactmf-imetelstat-myelofibrosis-discontinued-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 155,
+      "order": 163,
       "title": "IMpactMF imetelstat trial discontinued for overall-survival futility",
       "subtitle": "Negative pivotal trial / development discontinuation · Intermediate-2 or high-risk myelofibrosis relapsed or refractory to a JAK inhibitor · Global multicenter trial; sponsor disclosure from the United States",
       "organization": "Geron Corporation; IMpactMF independent data monitoring committee and investigators",
@@ -15225,7 +15993,7 @@
       "id": "watchlist:dsee-crc-functional-precision-medicine-protocol-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 156,
+      "order": 164,
       "title": "DSEE-CRC randomized functional precision medicine trial",
       "subtitle": "Emerging diagnostic and care-delivery model / functional precision medicine · Chemotherapy-refractory metastatic colorectal cancer with a biopsy-accessible lesion · Norway-led randomized trial with Norwegian and Swedish partners",
       "organization": "Akershus University Hospital; University of Oslo; Oncosyne; Clinical Trial Consultants AB; DSEE-CRC investigators",
@@ -15318,106 +16086,10 @@
       ]
     },
     {
-      "id": "watchlist:magnetismm32-elranatamab-rrmm-2026",
-      "lane": "watchlist",
-      "laneLabel": "Watchlist & systems",
-      "order": 157,
-      "title": "MagnetisMM-32 elranatamab after anti-CD38 therapy and lenalidomide",
-      "subtitle": "Press-release-only pivotal signal / BCMA bispecific · Relapsed or refractory multiple myeloma after anti-CD38 therapy and lenalidomide · Global multicenter trial across 26 countries; sponsor disclosure from the United States",
-      "organization": "Pfizer; MagnetisMM-32 investigators",
-      "snapshot": "Positive Phase III topline result; effect estimate and full dataset not reported · 27 October 2026",
-      "summary": "A fixed-dose, off-the-shelf BCMA bispecific that improves PFS against active standard regimens after commonly used anti-CD38 and lenalidomide therapy could move BCMA-directed treatment into earlier relapse and affect sequencing, infection prevention, and treatment-capacity planning.",
-      "headline": "The primary PFS endpoint was statistically significant and described by the sponsor as clinically meaningful. Median PFS with elranatamab was not reached; more than 75% had not progressed or died at analysis and estimated 18-month PFS was 68%. Hazard ratio, 95% CI, p value, control median, response, duration-of-response, and quality-of-life results were not reported. OS was immature.",
-      "statusLabel": "Positive Phase III topline result; effect estimate and full dataset not reported",
-      "badges": [
-        "Positive Phase III topline result; effect estimate and full dataset not reported",
-        "Press-release-only pivotal signal / BCMA bispecific",
-        "Global multicenter trial across 26 countries; sponsor disclosure from the United States"
-      ],
-      "searchText": "magnetismm-32 elranatamab after anti-cd38 therapy and lenalidomide magnetismm-32 topline phase iii press-release-only pivotal signal / bcma bispecific relapsed or refractory multiple myeloma after anti-cd38 therapy and lenalidomide global multicenter trial across 26 countries; sponsor disclosure from the united states pfizer; magnetismm-32 investigators pfizer reported that elranatamab monotherapy met the blinded-independent-review progression-free-survival endpoint versus investigator choice of elopd, pvd, or kd in magnetismm-32. the disclosure did not report the hazard ratio, confidence interval, median control-arm pfs, response results, or mature overall survival, so the finding remains an emerging regulatory signal rather than a quantified practice-changing comparison. the primary pfs endpoint was statistically significant and described by the sponsor as clinically meaningful. median pfs with elranatamab was not reached; more than 75% had not progressed or died at analysis and estimated 18-month pfs was 68%. hazard ratio, 95% ci, p value, control median, response, duration-of-response, and quality-of-life results were not reported. os was immature. supports regulatory submission and full-data review, not routine use in this earlier-line population before authorization. the unreported relative effect, active-control distribution, response depth, quality of life, subgroup consistency, and mature survival are necessary for treatment selection. a fixed-dose, off-the-shelf bcma bispecific that improves pfs against active standard regimens after commonly used anti-cd38 and lenalidomide therapy could move bcma-directed treatment into earlier relapse and affect sequencing, infection prevention, and treatment-capacity planning. cervino bcma abbv-383 nct06158841 ims 2026",
-      "route": {
-        "view": "watchlist",
-        "kind": "watchlist",
-        "id": "magnetismm32-elranatamab-rrmm-2026",
-        "label": "Open watchlist dossier"
-      },
-      "sourceLinks": [
-        {
-          "label": "Source",
-          "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizers-elrexfio-outperforms-standard-regimens-and-meets"
-        },
-        {
-          "label": "Secondary check",
-          "url": "https://clinicaltrials.gov/study/NCT06152575"
-        }
-      ],
-      "sections": [
-        [
-          "Issue",
-          "Pfizer reported that elranatamab monotherapy met the blinded-independent-review progression-free-survival endpoint versus investigator choice of EloPd, PVd, or Kd in MagnetisMM-32. The disclosure did not report the hazard ratio, confidence interval, median control-arm PFS, response results, or mature overall survival, so the finding remains an emerging regulatory signal rather than a quantified practice-changing comparison."
-        ],
-        [
-          "Population / sample",
-          "523 adults across 26 countries with relapsed or refractory multiple myeloma after at least one prior line containing anti-CD38 therapy and lenalidomide. Prior BCMA-directed or CD3-redirecting therapy was excluded in the registered design."
-        ],
-        [
-          "Comparator",
-          "Subcutaneous elranatamab monotherapy versus investigator choice of elotuzumab-pomalidomide-dexamethasone, pomalidomide-bortezomib-dexamethasone, or carfilzomib-dexamethasone."
-        ],
-        [
-          "Observed effect",
-          "The primary PFS endpoint was statistically significant and described by the sponsor as clinically meaningful. Median PFS with elranatamab was not reached; more than 75% had not progressed or died at analysis and estimated 18-month PFS was 68%. Hazard ratio, 95% CI, p value, control median, response, duration-of-response, and quality-of-life results were not reported. OS was immature.",
-          "wide"
-        ],
-        [
-          "Why it matters to care",
-          "A fixed-dose, off-the-shelf BCMA bispecific that improves PFS against active standard regimens after commonly used anti-CD38 and lenalidomide therapy could move BCMA-directed treatment into earlier relapse and affect sequencing, infection prevention, and treatment-capacity planning.",
-          "wide"
-        ],
-        [
-          "Who and where it affects",
-          "Adults with relapsed or refractory multiple myeloma after anti-CD38 therapy and lenalidomide; hematologists; infection-prevention and infusion teams; regulators; guideline panels; payers; and health systems planning bispecific-antibody delivery.",
-          "wide"
-        ],
-        [
-          "What decision could change",
-          "Supports regulatory submission and full-data review, not routine use in this earlier-line population before authorization. The unreported relative effect, active-control distribution, response depth, quality of life, subgroup consistency, and mature survival are necessary for treatment selection.",
-          "wide"
-        ],
-        [
-          "Evidence strength",
-          "Moderate pending disclosure: randomized Phase III, active controls, blinded independent PFS review, and a prespecified interim analysis, but only sponsor topline reporting is public and the principal comparative effect estimate is absent."
-        ],
-        [
-          "India relevance",
-          "No CDSCO authorization for this earlier-line monotherapy use, India subgroup result, official India launch date, price, reimbursement decision, procurement action, infection-prophylaxis implementation pathway, or local capacity assessment was reported or verified.",
-          "wide"
-        ],
-        [
-          "Cost / procurement",
-          "Commercial BCMA bispecific requiring step-up dosing, monitoring, infection prophylaxis, and possible hospitalization; no official indication-specific course cost, India price, reimbursement decision, procurement figure, or cost-effectiveness result was reported or verified."
-        ],
-        [
-          "Current limitation",
-          "Press-release-only topline evidence; open-label trial; no PFS hazard ratio, confidence interval, p value, control median, response, exposure, discontinuation, quality-of-life, subgroup, or mature OS result. Comparator choice was heterogeneous, and global authorization for this earlier-line use has not been granted.",
-          "wide"
-        ],
-        [
-          "Next verification milestone",
-          "Full numerical presentation and peer-reviewed publication; regulatory submissions and decisions; mature OS; response, quality-of-life, subgroup, infection, and treatment-exposure analyses; and any official India authorization or access action."
-        ],
-        [
-          "Verification note",
-          "Verified from Pfizer's 27 October 2026 official topline release and cross-checked against the registered Phase III design, NCT06152575. Grade 3 or higher infections were 27.5% versus 18.1%, and Grade 5 infections were 0.8% versus 1.6%; Pfizer reported no new safety signal.",
-          "full"
-        ]
-      ]
-    },
-    {
       "id": "watchlist:keynote-c93-pembrolizumab-dmmr-endometrial-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 158,
+      "order": 165,
       "title": "KEYNOTE-C93 first-line pembrolizumab monotherapy in dMMR endometrial cancer",
       "subtitle": "Investigational biomarker-selected immunotherapy · Mismatch repair-deficient advanced or recurrent endometrial cancer without prior systemic chemotherapy for advanced disease · Global multicenter trial; ESMO Congress 2026 presentation in Madrid",
       "organization": "Merck; ENGOT; GOG Foundation; KEYNOTE-C93 investigators",
@@ -15513,7 +16185,7 @@
       "id": "watchlist:trofuse005-sac-tmt-endometrial-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 159,
+      "order": 166,
       "title": "TroFuse-005 sacituzumab tirumotecan after platinum and immunotherapy",
       "subtitle": "Investigational antibody-drug conjugate / regulatory review · Advanced or recurrent endometrial cancer after platinum-based chemotherapy and anti-PD-1 or PD-L1 immunotherapy · Global multicenter trial; ESMO Congress 2026 presentation in Madrid; US BLA under priority review",
       "organization": "Merck; Kelun-Biotech; ENGOT; GOG Foundation; TroFuse-005 investigators",
@@ -15609,7 +16281,7 @@
       "id": "watchlist:pe-pe-pembrolizumab-mdt-oligometastatic-rcc-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 160,
+      "order": 167,
       "title": "PE-PE perioperative pembrolizumab with metastasis-directed therapy",
       "subtitle": "Investigational perioperative immunotherapy / local therapy · Oligometastatic clear-cell renal cell carcinoma eligible for definitive metastasis-directed therapy · Multicenter trial; ESMO Congress 2026 presentation in Madrid",
       "organization": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS; PE-PE investigators",
@@ -15705,7 +16377,7 @@
       "id": "watchlist:krascendo1-divarasib-kras-g12c-nsclc-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 161,
+      "order": 168,
       "title": "KRASCENDO 1 divarasib versus approved KRAS G12C inhibitors",
       "subtitle": "Investigational targeted therapy / KRAS G12C · Previously treated KRAS G12C-mutated advanced or metastatic non-small-cell lung cancer · 151 centers in 26 countries; ESMO Congress 2026 presentation in Madrid",
       "organization": "Roche and Genentech; KRASCENDO 1 investigators",
@@ -15801,7 +16473,7 @@
       "id": "watchlist:saffron-osimertinib-savolitinib-met-nsclc-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 162,
+      "order": 169,
       "title": "SAFFRON osimertinib plus savolitinib after MET-driven resistance",
       "subtitle": "Investigational biomarker-selected therapy / EGFR and MET · EGFR-mutated, MET-overexpressed or amplified advanced NSCLC after progression on first- or second-line osimertinib · Global multicenter trial; regulatory reviews in the European Union and Japan; US NDA submitted",
       "organization": "AstraZeneca; HUTCHMED; SAFFRON investigators",
@@ -15897,7 +16569,7 @@
       "id": "watchlist:clarity-gastric01-sonesitatug-vedotin-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 163,
+      "order": 170,
       "title": "CLARITY-Gastric01 sonesitatug vedotin in CLDN18.2-positive cancer",
       "subtitle": "Mixed Phase III evidence / antibody-drug conjugate · Second- or later-line CLDN18.2-positive advanced gastric, gastroesophageal-junction, or esophageal adenocarcinoma · 175 centers across 19 countries; ESMO Congress 2026 presentation in Madrid",
       "organization": "AstraZeneca; CLARITY-Gastric01 investigators",
@@ -15993,7 +16665,7 @@
       "id": "watchlist:optitrop-lung06-sac-tmt-pembrolizumab-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 164,
+      "order": 171,
       "title": "OptiTROP-Lung06 sacituzumab tirumotecan plus pembrolizumab",
       "subtitle": "Investigational first-line therapy / antibody-drug conjugate · First-line PD-L1 TPS below 1%, EGFR/ALK-negative advanced nonsquamous NSCLC · Randomized multicenter trial in China; ESMO Congress 2026 presentation in Madrid",
       "organization": "Sichuan Kelun-Biotech; Merck; OptiTROP-Lung06 investigators",
@@ -16089,7 +16761,7 @@
       "id": "watchlist:irocas-adjuvant-mfolfirinox-colon-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 165,
+      "order": 172,
       "title": "IROCAS adjuvant mFOLFIRINOX intensification in high-risk colon cancer",
       "subtitle": "Negative randomized evidence / adjuvant chemotherapy · R0-resected high-risk stage III colon cancer with T4 and/or N2 disease · French multicenter trial; ESMO Congress 2026 presentation in Madrid",
       "organization": "UNICANCER; PRODIGE cooperative groups; IROCAS investigators",
@@ -16185,7 +16857,7 @@
       "id": "watchlist:litespark012-first-line-rcc-triplets-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 166,
+      "order": 173,
       "title": "LITESPARK-012 first-line triplet intensification in clear-cell RCC",
       "subtitle": "Negative randomized evidence / first-line immunotherapy triplets · Previously untreated advanced clear-cell renal-cell carcinoma · Global multicenter trial; ESMO Congress 2026 presentation in Madrid",
       "organization": "Merck; LITESPARK-012 investigators",
@@ -16281,7 +16953,7 @@
       "id": "watchlist:dellphi305-tarlatamab-durvalumab-sclc-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 167,
+      "order": 174,
       "title": "DeLLphi-305 first-line maintenance tarlatamab plus durvalumab",
       "subtitle": "Investigational therapy / T-cell engager · Extensive-stage small-cell lung cancer without progression after durvalumab-platinum-etoposide induction · Global multicenter trial; ESMO Congress 2026 presentation in Madrid",
       "organization": "Amgen; AstraZeneca; DeLLphi-305 investigators",
@@ -16377,7 +17049,7 @@
       "id": "watchlist:volga-durvalumab-enfortumab-mibc-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 168,
+      "order": 175,
       "title": "FDA-approved VOLGA perioperative durvalumab plus neoadjuvant enfortumab vedotin",
       "subtitle": "FDA-approved perioperative therapy / antibody-drug conjugate · Muscle-invasive bladder cancer in patients ineligible for or declining cisplatin-based chemotherapy · United States approval; global multicenter Phase III trial",
       "organization": "AstraZeneca; Astellas; Pfizer; VOLGA investigators",
@@ -16473,7 +17145,7 @@
       "id": "watchlist:ema-chmp-aumseqa-zybrivo-nsclc-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 169,
+      "order": 176,
       "title": "EMA CHMP positive opinions for Aumseqa and Zybrivo in NSCLC",
       "subtitle": "Regulatory review / targeted therapy and immunotherapy · EGFR-mutated advanced NSCLC and first-line non-squamous NSCLC without EGFR or ALK aberrations · European Union regulatory review",
       "organization": "EMA CHMP; SFL Pharmaceuticals Deutschland; Fortvita Biologics (Ireland)",
@@ -16569,7 +17241,7 @@
       "id": "watchlist:keynote-b49-hr-positive-breast-cancer-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 170,
+      "order": 177,
       "title": "KEYNOTE-B49 pembrolizumab plus chemotherapy after endocrine therapy",
       "subtitle": "Mixed Phase III evidence / immunotherapy · PD-L1 CPS 1 or higher, HR-positive/HER2-negative locally recurrent inoperable or metastatic breast cancer after endocrine-based therapy · Global multicenter trial; ESMO Congress 2026 presentation in Madrid",
       "organization": "Merck/MSD; KEYNOTE-B49 investigators",
@@ -16665,7 +17337,7 @@
       "id": "watchlist:fourlight1-atirmociclib-fulvestrant-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 171,
+      "order": 178,
       "title": "FOURLIGHT-1 atirmociclib plus fulvestrant after CDK4/6 inhibition",
       "subtitle": "Investigational targeted therapy / CDK4 inhibition · HR-positive/HER2-negative advanced or metastatic breast cancer after prior CDK4/6-inhibitor-based therapy · International randomized trial; ESMO Congress 2026 presentation",
       "organization": "Pfizer; FOURLIGHT-1 investigators",
@@ -16761,7 +17433,7 @@
       "id": "watchlist:capitello281-os-update-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 172,
+      "order": 179,
       "title": "CAPItello-281 updated survival in PTEN-deficient mHSPC",
       "subtitle": "Follow-up evidence / biomarker-selected targeted therapy · PTEN-deficient de novo metastatic hormone-sensitive prostate cancer · Global randomized trial; ESMO Congress 2026 presentation",
       "organization": "AstraZeneca; CAPItello-281 investigators",
@@ -16857,7 +17529,7 @@
       "id": "watchlist:keynote866-energize-perioperative-mibc-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 173,
+      "order": 180,
       "title": "KEYNOTE-866 and ENERGIZE perioperative MIBC trials",
       "subtitle": "Negative trials / perioperative immunotherapy · Cisplatin-eligible, resectable muscle-invasive bladder cancer · Global multicenter trials; ESMO Congress 2026 presentation in Madrid",
       "organization": "Merck; Bristol Myers Squibb; KEYNOTE-866 and ENERGIZE investigators",
@@ -16953,7 +17625,7 @@
       "id": "watchlist:starboard-triplet-braf-melanoma-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 174,
+      "order": 181,
       "title": "STARBOARD first-line triplet in BRAF V600-mutant melanoma",
       "subtitle": "Investigational therapy / targeted-immunotherapy combination · Previously untreated unresectable locally advanced or metastatic BRAF V600-mutant melanoma · International multicenter trial; ESMO Congress 2026 presentation in Madrid",
       "organization": "Pfizer; Merck; STARBOARD investigators",
@@ -17049,7 +17721,7 @@
       "id": "watchlist:talent-tdxd-early-breast-cancer-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 175,
+      "order": 182,
       "title": "TALENT neoadjuvant trastuzumab deruxtecan in early breast cancer",
       "subtitle": "Negative or neutral early-phase treatment signal · Stage II-III hormone-receptor-positive, HER2-low early breast cancer · United States multicenter investigator-initiated study; ESMO Congress 2026 presentation",
       "organization": "TALENT investigators; investigator-initiated collaboration involving trastuzumab deruxtecan",
@@ -17145,7 +17817,7 @@
       "id": "watchlist:dewi-dostarlimab-gastric-watch-wait-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 176,
+      "order": 183,
       "title": "DEWI dostarlimab watch-and-wait in localized gastric or GEJ cancer",
       "subtitle": "Care delivery / organ preservation / investigational immunotherapy · Localized cT2-T4, M0 dMMR/MSI-H gastric or gastroesophageal-junction adenocarcinoma · France and Italy; GERCOR-GONO academic trial; ESMO Congress 2026 presentation",
       "organization": "GERCOR; GONO; academic investigators; dostarlimab supplied within the study",
@@ -17241,7 +17913,7 @@
       "id": "watchlist:who-cervical-screening-coverage-and-scale-up-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 177,
+      "order": 184,
       "title": "WHO global cervical-screening coverage gap and national scale-up actions",
       "subtitle": "Screening / prevention / public-health implementation · Cervical cancer prevention, HPV-based screening, precancer treatment, and elimination programmes · Global, with programme updates from Brazil, Cabo Verde, El Salvador, New Zealand, Sierra Leone, Liberia, Zambia, and other countries",
       "organization": "World Health Organization; national health ministries and public-health agencies cited by WHO",
@@ -17337,7 +18009,7 @@
       "id": "watchlist:who-ncd-inequality-cancer-screening-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 178,
+      "order": 185,
       "title": "WHO global NCD inequality assessment and cancer-screening gaps",
       "subtitle": "Equity / screening / public-health data · Cervical, breast, and colorectal cancer screening; broader cancer-care equity data gaps · Global; within-country analyses using multicountry data collected over the past decade",
       "organization": "World Health Organization, Data, Digital Health, Analytics and AI Department",
@@ -17433,7 +18105,7 @@
       "id": "watchlist:ema-october-2026-oncology-chmp-package",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 179,
+      "order": 186,
       "title": "EMA October 2026 oncology decision package",
       "subtitle": "Regulatory policy / portfolio decisions · Pancreatic cancer, breast cancer, multiple myeloma, prostate cancer, and pediatric acute myeloid leukemia · European Union",
       "organization": "European Medicines Agency Committee for Medicinal Products for Human Use; relevant marketing-authorisation holders",
@@ -17529,7 +18201,7 @@
       "id": "watchlist:neonipiga-nivolumab-ipilimumab-msi-gastric-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 180,
+      "order": 187,
       "title": "NEONIPIGA perioperative immunotherapy in localized dMMR/MSI-H gastric cancer",
       "subtitle": "Investigational therapy / organ-preservation signal · Localized cT2-T4, M0 dMMR/MSI-H gastric or gastroesophageal-junction adenocarcinoma · France; multicenter academic trial",
       "organization": "GERCOR; French academic oncology and surgery centers",
@@ -17625,7 +18297,7 @@
       "id": "watchlist:rectal-tnt-watch-and-wait-qol-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 181,
+      "order": 188,
       "title": "Rectal-cancer organ preservation after total neoadjuvant therapy",
       "subtitle": "Care delivery / organ preservation / quality of life · Locally advanced cT3-cT4 or node-positive rectal adenocarcinoma after total neoadjuvant therapy · Germany; 19-center phase II trial cohorts",
       "organization": "CAO/ARO/AIO-12 and CAO/ARO/AIO-16 investigators; German academic cancer centers",
@@ -17721,7 +18393,7 @@
       "id": "watchlist:neoadjuvant-sabr-rcc-ivc-thrombus-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 182,
+      "order": 189,
       "title": "Neoadjuvant SABR before RCC vena-cava thrombectomy",
       "subtitle": "Radiotherapy / surgery pathway · Renal cell carcinoma with Mayo level II-IV inferior vena cava tumor thrombus · United States; single-center academic trial",
       "organization": "University of Texas Southwestern Medical Center investigators",
@@ -17817,7 +18489,7 @@
       "id": "watchlist:who-asco-global-quality-partnership-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 183,
+      "order": 190,
       "title": "WHO-ASCO global cancer-care quality partnership",
       "subtitle": "Care delivery / workforce / trial access · Pan-cancer health systems and quality of care · Global, with emphasis on WHO Member States and resource-constrained settings",
       "organization": "World Health Organization and American Society of Clinical Oncology",
@@ -17913,7 +18585,7 @@
       "id": "watchlist:zz-first-talazoparib-enzalutamide-mhnpc-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 184,
+      "order": 191,
       "title": "ZZ-FIRST talazoparib plus enzalutamide in high-volume mHNPC",
       "subtitle": "Investigational therapy / neutral randomized signal · High-volume metastatic hormone-naive prostate cancer · Spain and United States; eight-center investigator-initiated trial",
       "organization": "Vall d'Hebron Institute of Oncology and collaborating Spanish and US centers; investigator-initiated study",
@@ -18009,7 +18681,7 @@
       "id": "watchlist:camrelizumab-induction-consolidation-ls-sclc-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 185,
+      "order": 192,
       "title": "Camrelizumab induction-consolidation around CRT in limited-stage SCLC",
       "subtitle": "Investigational therapy / early randomized signal · Previously untreated limited-stage small-cell lung cancer · China; Shanghai Pulmonary Hospital",
       "organization": "Shanghai Pulmonary Hospital and collaborating investigators",
@@ -18105,7 +18777,7 @@
       "id": "watchlist:ahead-merit-bnt113-hpv16-hnscc-pfs-negative-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 186,
+      "order": 193,
       "title": "AHEAD-MERIT BNT113 plus pembrolizumab PFS miss",
       "subtitle": "Investigational therapy / negative Phase III topline · First-line unresectable recurrent or metastatic HPV16-positive, PD-L1-positive head and neck squamous cell carcinoma · Global multicenter trial; BioNTech-sponsored",
       "organization": "BioNTech SE; AHEAD-MERIT investigators and Independent Data Monitoring Committee",
@@ -18201,7 +18873,7 @@
       "id": "watchlist:cancer-cachexia-multimodal-atlas-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 187,
+      "order": 194,
       "title": "Multimodal cancer-cachexia risk atlas",
       "subtitle": "Supportive care / data infrastructure · Pan-cancer supportive care; risk models reported for lung, prostate, and colorectal cancer · United States; MSK discovery cohort and Dana-Farber external replication cohort",
       "organization": "Memorial Sloan Kettering Cancer Center; Dana-Farber Cancer Institute; Rutgers Cancer Institute; Weill Cornell Medicine; Ludwig Institute for Cancer Research",
@@ -18297,7 +18969,7 @@
       "id": "watchlist:ifinatamab-deruxtecan-sclc-bla-withdrawal-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 188,
+      "order": 195,
       "title": "Ifinatamab deruxtecan SCLC accelerated-approval BLA withdrawal",
       "subtitle": "Regulatory withdrawal / negative filing outcome · Previously treated extensive-stage small cell lung cancer · United States filing; global Phase II and Phase III development",
       "organization": "Daiichi Sankyo and Merck / MSD; US Food and Drug Administration",
@@ -18393,7 +19065,7 @@
       "id": "watchlist:nrg-br002-oligometastatic-breast-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 189,
+      "order": 196,
       "title": "NRG-BR002 metastasis-directed ablation in oligometastatic breast cancer",
       "subtitle": "Negative randomized local-therapy evidence · Oligometastatic breast cancer with four or fewer extracranial metastases · United States and Canada; NRG Oncology multicenter trial",
       "organization": "NRG Oncology; National Cancer Institute; US and Canadian investigators",
@@ -18489,7 +19161,7 @@
       "id": "watchlist:olaparib-tremelimumab-brca-ovarian-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 190,
+      "order": 197,
       "title": "Olaparib plus tremelimumab in recurrent germline BRCA ovarian cancer",
       "subtitle": "Investigational therapy / negative trial · Recurrent epithelial ovarian, fallopian-tube, or primary-peritoneal cancer with a germline BRCA1 or BRCA2 mutation · United States; multisite single-arm study",
       "organization": "University of New Mexico-led investigators; National Cancer Institute; AstraZeneca",
@@ -18585,7 +19257,7 @@
       "id": "watchlist:disitamab-tislelizumab-nmibc-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 191,
+      "order": 198,
       "title": "Disitamab vedotin plus tislelizumab in unresectable ERBB2-positive NMIBC",
       "subtitle": "Investigational therapy / bladder preservation · Transurethrally unresectable ERBB2-positive very high-risk non-muscle-invasive bladder cancer · China; single academic hospital",
       "organization": "Tianjin Medical University investigators",
@@ -18681,7 +19353,7 @@
       "id": "watchlist:epcore-dlbcl-2-epcoritamab-rchop-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 192,
+      "order": 199,
       "title": "EPCORE DLBCL-2 epcoritamab plus R-CHOP frontline topline",
       "subtitle": "Investigational therapy / bispecific antibody · Newly diagnosed diffuse large B-cell lymphoma and related large B-cell lymphomas; IPI score 2-5 · Global open-label multicenter trial",
       "organization": "AbbVie; Genmab; EPCORE DLBCL-2 investigators",
@@ -18777,7 +19449,7 @@
       "id": "watchlist:rainfol-01-rina-s-ovarian-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 193,
+      "order": 200,
       "title": "RAINFOL-01 rinatabart sesutecan in platinum-resistant ovarian cancer",
       "subtitle": "Investigational therapy / antibody-drug conjugate · Platinum-resistant high-grade serous ovarian, primary peritoneal, or fallopian-tube cancer · Multicenter study; results presented at IGCS 2026 in Montreal, Canada",
       "organization": "Genmab; RAINFOL-01 investigators; International Gynecologic Cancer Society",
@@ -18873,7 +19545,7 @@
       "id": "watchlist:urare-seq-bladder-cancer-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 194,
+      "order": 201,
       "title": "uRARE-seq urine cell-free RNA for bladder cancer",
       "subtitle": "Diagnostics / treatment-response prediction · Localized bladder cancer; exploratory genitourinary-cancer cohorts · United States; Stanford Medicine and VA Palo Alto-led study",
       "organization": "Stanford Medicine; VA Palo Alto Health Care System; Resero Bio; Nature Medicine",
@@ -18969,7 +19641,7 @@
       "id": "watchlist:virage-vcn01-pancreatic-cancer-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 195,
+      "order": 202,
       "title": "VIRAGE VCN-01 plus chemotherapy in metastatic pancreatic cancer",
       "subtitle": "Investigational therapy / oncolytic virus · Newly diagnosed metastatic pancreatic ductal adenocarcinoma · United States and Spain; 14-center trial",
       "organization": "Theriva Biologics; United States and Spanish investigators; Nature Medicine",
@@ -19065,7 +19737,7 @@
       "id": "watchlist:aztound-astx030-mds-cmml-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 196,
+      "order": 203,
       "title": "AZTOUND oral azacitidine-cedazuridine Phase III topline",
       "subtitle": "Care delivery / oral therapy · Myelodysplastic syndromes and chronic myelomonocytic leukemia · Multinational Phase III; planned United States filing",
       "organization": "Taiho Oncology; Taiho Pharmaceutical",
@@ -19161,7 +19833,7 @@
       "id": "watchlist:roads-gammatile-brain-metastases-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 197,
+      "order": 204,
       "title": "ROADS intraoperative GammaTile for resected brain metastases",
       "subtitle": "Surgery / intraoperative radiotherapy · Newly diagnosed operable brain metastases from solid tumors · United States; 32-center multicenter trial",
       "organization": "UT MD Anderson Cancer Center-led investigators; GT Medical Technologies; Journal of Clinical Oncology",
@@ -19257,7 +19929,7 @@
       "id": "watchlist:saffron-savolitinib-osimertinib-us-nda",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 198,
+      "order": 205,
       "title": "SAFFRON savolitinib-osimertinib regulatory reviews",
       "subtitle": "Regulatory filing / targeted therapy · EGFR-mutated, MET-overexpressed or MET-amplified locally advanced or metastatic non-small cell lung cancer after progression on an EGFR TKI · European Union and Japan reviews; United States submission; global Phase III trial",
       "organization": "AstraZeneca; HUTCHMED; European Medicines Agency; Japan Ministry of Health, Labour and Welfare; US Food and Drug Administration",
@@ -19353,7 +20025,7 @@
       "id": "watchlist:alliance-a071801-fractionated-postop-srs",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 199,
+      "order": 206,
       "title": "Alliance A071801 fractionated postoperative radiosurgery",
       "subtitle": "Radiotherapy / brain metastases · Resected brain metastases from non-CNS solid tumors · United States; NCI-sponsored Alliance multicenter trial",
       "organization": "Alliance for Clinical Trials in Oncology; National Cancer Institute; Mayo Clinic; Mass General Brigham/Dana-Farber investigators; American Society for Radiation Oncology",
@@ -19449,7 +20121,7 @@
       "id": "watchlist:nrg-cc009-srs-sclc-brain-metastases",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 200,
+      "order": 207,
       "title": "NRG-CC009 focused radiosurgery for SCLC brain metastases",
       "subtitle": "Radiotherapy / brain metastases · Small-cell lung cancer with brain metastases · United States and Canada; NRG Oncology multicenter trial",
       "organization": "NRG Oncology; participating North American centers; American Society for Radiation Oncology",
@@ -19545,7 +20217,7 @@
       "id": "watchlist:pace-a-sbrt-versus-prostatectomy-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 201,
+      "order": 208,
       "title": "PACE-A five-fraction SBRT versus prostatectomy",
       "subtitle": "Radiotherapy / surgery comparison · Predominantly low- or favorable intermediate-risk localized prostate cancer · United Kingdom; eight-center trial",
       "organization": "The Royal Marsden; Institute of Cancer Research Clinical Trials and Statistics Unit; PACE investigators; American Society for Radiation Oncology",
@@ -19641,7 +20313,7 @@
       "id": "watchlist:soft-preop-pancreatic-sbrt-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 202,
+      "order": 209,
       "title": "SOFT Preop pancreatic SBRT versus chemoradiotherapy",
       "subtitle": "Radiotherapy / surgery pathway · Resectable, borderline-resectable, or selected locally advanced pancreatic adenocarcinoma · United States; multicenter trial",
       "organization": "Medical College of Wisconsin-led investigators; participating centers; American Society for Radiation Oncology",
@@ -19737,7 +20409,7 @@
       "id": "watchlist:iarc-lung-cancer-screening-volume21",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 203,
+      "order": 210,
       "title": "IARC lung-cancer screening evaluation",
       "subtitle": "Screening guideline / public health · Lung cancer · Global evidence evaluation",
       "organization": "International Agency for Research on Cancer / World Health Organization; IARC Handbooks of Cancer Prevention Working Group",
@@ -19833,7 +20505,7 @@
       "id": "watchlist:advance-aumolertinib-radiotherapy-stage3-nsclc",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 204,
+      "order": 211,
       "title": "ADVANCE aumolertinib plus radiotherapy",
       "subtitle": "Radiotherapy / targeted therapy strategy · Unresectable stage III non-squamous NSCLC with centrally confirmed EGFR exon 19 deletion or L858R mutation · China; randomized trial at 11 enrolling sites with supportive multicenter real-world cohort",
       "organization": "Cancer Hospital, Chinese Academy of Medical Sciences-led investigators; Jiangsu Hansoh Pharmaceutical Group supplied aumolertinib and chemotherapy agents",
@@ -19929,7 +20601,7 @@
       "id": "watchlist:ema-september-2026-oncology-chmp-package",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 205,
+      "order": 212,
       "title": "EMA September 2026 oncology CHMP package",
       "subtitle": "Regulatory policy / market authorization · ALK-positive advanced NSCLC; platinum-resistant and advanced high-grade ovarian cancers; HER2-positive breast cancer; chemotherapy-associated myelosuppression in extensive-stage SCLC · European Union; European Commission decisions pending",
       "organization": "European Medicines Agency CHMP; SFL Pharmaceuticals Deutschland; Corcept Therapeutics Netherlands; Biosimilar Collaborations Ireland; Pharmacosmos",
@@ -20025,7 +20697,7 @@
       "id": "watchlist:who-childhood-cancer-market-strategy-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 206,
+      "order": 213,
       "title": "WHO childhood-cancer medicines market-shaping strategy",
       "subtitle": "Access / manufacturing / procurement · Childhood cancers · Global, focused on low- and middle-income countries",
       "organization": "World Health Organization; St. Jude Children's Research Hospital; UNICEF; PAHO Strategic Fund; Global Platform for Access to Childhood Cancer Medicines",
@@ -20121,7 +20793,7 @@
       "id": "watchlist:gfh375-kras-g12d-phase1-phase2",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 207,
+      "order": 214,
       "title": "GFH375 oral KRAS G12D inhibitor",
       "subtitle": "Peer-reviewed early-phase targeted therapy · Previously treated KRAS G12D-mutant advanced solid tumors, including pancreatic ductal adenocarcinoma and NSCLC · China; multicenter Phase I/II program",
       "organization": "GenFleet Therapeutics; Shanghai Chest Hospital and participating China centers; Verastem Oncology holds development and commercialization rights outside China",
@@ -20217,7 +20889,7 @@
       "id": "watchlist:wclc2026-preserve003-gotistobart-os",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 208,
+      "order": 215,
       "title": "PRESERVE-003 gotistobart survival update",
       "subtitle": "Conference-only Phase III development signal · Metastatic squamous NSCLC after PD-(L)1 inhibitor and platinum chemotherapy · Global randomized trial; presented at IASLC WCLC 2026 in Seoul",
       "organization": "BioNTech; OncoC4; PRESERVE-003 investigators; IASLC WCLC 2026",
@@ -20313,7 +20985,7 @@
       "id": "watchlist:wclc2026-braf-class23-ici-outcomes",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 209,
+      "order": 216,
       "title": "Class II and III BRAF NSCLC immunotherapy outcomes",
       "subtitle": "Biomarker / retrospective outcomes · Metastatic NSCLC with class II or class III BRAF alterations · Multicenter Europe and United States cohorts; presented in Seoul",
       "organization": "Memorial Sloan Kettering Cancer Center; Dana-Farber Cancer Institute; 15 academic centers; IASLC WCLC 2026 investigators",
@@ -20409,7 +21081,7 @@
       "id": "watchlist:wclc2026-sqcc-tumor-budding-grade",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 210,
+      "order": 217,
       "title": "IASLC tumor-budding grade validation in lung SqCC",
       "subtitle": "Pathology / prognostic biomarker · Resected lung squamous cell carcinoma · Republic of Korea single-center cohort; presented in Seoul",
       "organization": "Yonsei University Medical Center investigators; International Association for the Study of Lung Cancer",
@@ -20505,7 +21177,7 @@
       "id": "watchlist:wclc2026-brelt3-mobile-ldct",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 211,
+      "order": 218,
       "title": "BRELT3 mobile lung-cancer screening in Brazil",
       "subtitle": "Screening / care delivery / equity · Lung cancer screening · Four cities in Northeast Brazil",
       "organization": "ProPulmao Institute and BRELT3 investigators; IASLC WCLC 2026",
@@ -20601,7 +21273,7 @@
       "id": "watchlist:wclc2026-destiny-lung04",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 212,
+      "order": 219,
       "title": "DESTINY-Lung04 first-line trastuzumab deruxtecan",
       "subtitle": "Conference-only Phase III treatment strategy · Unresectable locally advanced or metastatic HER2-mutant non-squamous NSCLC · Global randomized trial; presented in Seoul, Republic of Korea",
       "organization": "AstraZeneca and Daiichi Sankyo; DESTINY-Lung04 investigators; IASLC WCLC 2026",
@@ -20697,7 +21369,7 @@
       "id": "watchlist:wclc2026-rezilient3-zipalertinib",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 213,
+      "order": 220,
       "title": "REZILIENT3 zipalertinib plus chemotherapy",
       "subtitle": "Regulatory filing / Phase III treatment strategy · Previously untreated advanced EGFR exon 20 insertion-positive non-squamous NSCLC · Global randomized trial; United States rolling submission",
       "organization": "Taiho Pharmaceutical, Taiho Oncology, Cullinan Therapeutics, and REZILIENT3 investigators",
@@ -20793,7 +21465,7 @@
       "id": "watchlist:wclc2026-harmoni2-os",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 214,
+      "order": 221,
       "title": "HARMONi-2 ivonescimab overall-survival update",
       "subtitle": "Conference-only Phase III survival update · Treatment-naive PD-L1-positive advanced NSCLC without EGFR or ALK alterations · China; presented in Seoul, Republic of Korea",
       "organization": "Akeso Biopharma; HARMONi-2 investigators; IASLC WCLC 2026",
@@ -20889,7 +21561,7 @@
       "id": "watchlist:wclc2026-maverick-pci",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 215,
+      "order": 222,
       "title": "MAVERICK MRI surveillance versus prophylactic cranial irradiation",
       "subtitle": "Radiotherapy de-escalation / supportive care · Limited-stage or extensive-stage small-cell lung cancer after initial therapy · International SWOG/NCTN trial; presented in Seoul, Republic of Korea",
       "organization": "SWOG Cancer Research Network, US National Clinical Trials Network, and MAVERICK investigators",
@@ -20985,7 +21657,7 @@
       "id": "watchlist:wclc2026-taishan302-tampeli",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 216,
+      "order": 223,
       "title": "TAISHAN-302 tambotatug pelitecan versus topotecan",
       "subtitle": "Conference-only Phase III ADC evidence · Relapsed small-cell lung cancer after first-line therapy · Randomized trial; presented in Seoul, Republic of Korea",
       "organization": "MediLink Therapeutics and TAISHAN-302 investigators",
@@ -21081,7 +21753,7 @@
       "id": "watchlist:wclc2026-artemis008-risrez",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 217,
+      "order": 224,
       "title": "ARTEMIS-008 risvutatug rezetecan versus topotecan",
       "subtitle": "Conference-only Phase III ADC evidence · Relapsed small-cell lung cancer after platinum-based chemotherapy · China; presented in Seoul, Republic of Korea",
       "organization": "Hansoh Pharma, GSK, and ARTEMIS-008 investigators",
@@ -21177,7 +21849,7 @@
       "id": "watchlist:wclc2026-evoke03-negative",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 218,
+      "order": 225,
       "title": "EVOKE-03 sacituzumab govitecan plus pembrolizumab",
       "subtitle": "Negative Phase III evidence · Previously untreated PD-L1-high metastatic NSCLC without EGFR, ALK, or ROS1 alterations · Global randomized trial; presented in Seoul, Republic of Korea",
       "organization": "Gilead Sciences, Merck & Co., and EVOKE-03 investigators",
@@ -21273,7 +21945,7 @@
       "id": "watchlist:wclc2026-lonestar-negative",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 219,
+      "order": 226,
       "title": "LONESTAR local consolidative therapy after dual immunotherapy",
       "subtitle": "Negative Phase III multimodality evidence · Immunotherapy-naive metastatic NSCLC, including oligometastatic disease · United States; single-center randomized trial presented in Seoul",
       "organization": "MD Anderson Cancer Center and LONESTAR investigators",
@@ -21369,7 +22041,7 @@
       "id": "watchlist:wclc2026-impower030-neutral",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 220,
+      "order": 227,
       "title": "IMpower030 perioperative atezolizumab final analysis",
       "subtitle": "Neutral Phase III perioperative evidence · Resectable stage IIB-IIIB non-small-cell lung cancer · Global randomized trial; presented in Seoul, Republic of Korea",
       "organization": "Roche/Genentech and IMpower030 investigators",
@@ -21465,7 +22137,7 @@
       "id": "watchlist:tacti004-efti-manufacturing-followup",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 221,
+      "order": 228,
       "title": "TACTI-004 efti manufacturing and futility follow-up",
       "subtitle": "Manufacturing / negative trial follow-up · First-line advanced or metastatic non-small cell lung cancer · Global Phase III trial; India participation authorized",
       "organization": "Immutep Limited; Merck & Co. supplied pembrolizumab; TACTI-004 investigators",
@@ -21561,7 +22233,7 @@
       "id": "watchlist:who-childhood-cancer-prequalification-eoi",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 222,
+      "order": 229,
       "title": "WHO childhood-cancer medicine prequalification invitation",
       "subtitle": "Access / manufacturing / procurement · Childhood cancers · Global, with focus on low- and middle-income countries",
       "organization": "World Health Organization; Global Platform for Access to Childhood Cancer Medicines; GAP-f; St. Jude Children's Research Hospital; UNICEF; PAHO Strategic Fund",
@@ -21657,7 +22329,7 @@
       "id": "watchlist:neoadjuvant-nivolumab-ipilimumab-gbm",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 223,
+      "order": 230,
       "title": "Neoadjuvant nivolumab plus ipilimumab in recurrent glioblastoma",
       "subtitle": "Early randomized surgical-window evidence · Surgically resectable recurrent glioblastoma · United States; four-center trial",
       "organization": "Dana-Farber Cancer Institute-led investigators; UCLA, Stanford, Memorial Sloan Kettering; Bristol Myers Squibb supplied study drugs",
@@ -21753,7 +22425,7 @@
       "id": "watchlist:cervino-etentamig",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 224,
+      "order": 231,
       "title": "CERVINO etentamig Phase III results",
       "subtitle": "Randomized Phase III conference results · Relapsed/refractory multiple myeloma · Global trial; presented in Glasgow, United Kingdom",
       "organization": "AbbVie; CERVINO investigators; International Myeloma Society",
@@ -21849,7 +22521,7 @@
       "id": "watchlist:sanovo-savolitinib-osimertinib",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 225,
+      "order": 232,
       "title": "SANOVO first-line savolitinib plus osimertinib in EGFR/MET lung cancer",
       "subtitle": "Regulatory review / investigational first-line EGFR and MET therapy · Treatment-naive EGFR-mutated, MET-overexpressing locally advanced or metastatic NSCLC · China regulatory review; prior ESMO data presented in Madrid",
       "organization": "HUTCHMED; AstraZeneca; SANOVO investigators",
@@ -21945,7 +22617,7 @@
       "id": "watchlist:prostate-cardio-referral",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 226,
+      "order": 233,
       "title": "Routine cardiovascular referral in prostate cancer",
       "subtitle": "Supportive care / care delivery · Prostate cancer · Eight-country trial across 55 sites",
       "organization": "International randomized trial investigators; JAMA Internal Medicine",
@@ -22041,7 +22713,7 @@
       "id": "watchlist:mpower-asia-cancer-model",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 227,
+      "order": 234,
       "title": "MPOWER tobacco control and preventable cancers in Asia",
       "subtitle": "Prevention / public health policy · Thirteen tobacco-related cancers · East and South-East Asia",
       "organization": "Independent investigators using WHO Global Health Observatory and IARC Global Cancer Observatory data; The Lancet Regional Health - Western Pacific",
@@ -22137,7 +22809,7 @@
       "id": "watchlist:bemotrizinol-sunscreen",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 228,
+      "order": 235,
       "title": "Bemotrizinol sunscreen order takes effect",
       "subtitle": "Prevention / regulatory policy · Skin cancer prevention · United States; ingredient already used in multiple other markets",
       "organization": "U.S. Food and Drug Administration; DSM Nutritional Products LLC",
@@ -22233,7 +22905,7 @@
       "id": "watchlist:fda-cgt-potency-assurance-2026",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 229,
+      "order": 236,
       "title": "FDA final cell and gene therapy potency-assurance guidance",
       "subtitle": "Manufacturing quality / regulatory policy · Cellular and gene therapies across cancers and other serious diseases · United States; global developer and manufacturing relevance",
       "organization": "U.S. Food and Drug Administration Center for Biologics Evaluation and Research, Office of Therapeutic Products",
@@ -22329,7 +23001,7 @@
       "id": "watchlist:fda-trialblazer",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 230,
+      "order": 237,
       "title": "FDA Operation TrialBlazer trial-policy package",
       "subtitle": "Trial methodology / regulatory policy · All cancers · United States; global sponsor relevance",
       "organization": "U.S. Food and Drug Administration; U.S. Department of Health and Human Services Operation TrialBlazer",
@@ -22425,7 +23097,7 @@
       "id": "watchlist:rp1-adcom",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 231,
+      "order": 238,
       "title": "RP1 + nivolumab accelerated approval after advisory split",
       "subtitle": "Regulatory evidence · Advanced cutaneous melanoma · United States",
       "organization": "Replimune + Bristol Myers Squibb; FDA Cellular, Tissue, and Gene Therapies Advisory Committee",
@@ -22521,7 +23193,7 @@
       "id": "watchlist:optima",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 232,
+      "order": 239,
       "title": "OPTIMA genomic de-escalation",
       "subtitle": "De-escalation · Breast cancer · UK-led international",
       "organization": "UCL + University of Glasgow + Veracyte",
@@ -22614,106 +23286,10 @@
       ]
     },
     {
-      "id": "watchlist:galleri",
-      "lane": "watchlist",
-      "laneLabel": "Watchlist & systems",
-      "order": 233,
-      "title": "NHS-Galleri randomized MCED screening",
-      "subtitle": "Screening / diagnostics · Multiple cancers · United Kingdom",
-      "organization": "NHS England + GRAIL + FDA Molecular and Clinical Genetics Devices Panel",
-      "snapshot": "FDA panel favorable; primary endpoint negative · 23 September 2026",
-      "summary": "This is the largest randomized population test of blood-based multi-cancer screening and now a live US regulatory decision. The favorable panel recommendation does not erase the negative primary clinical-utility endpoint, and strong test performance still does not establish improved patient outcomes.",
-      "headline": "The peer-reviewed randomized primary endpoint was not met: 706 versus 688 stage III-IV cancers across 12 prespecified types, IRR 1.03 (95% CI 0.92-1.14; p=0.63). Stage IV diagnoses were lower in a key secondary analysis, IRR 0.86 (95% CI 0.74-1.00). Less than 1% of participants had trial-related adverse events and none were serious. On 23 September, an FDA advisory panel voted 10-0 that Galleri is safe, 6-4 that it is effective, and 7-2 with one abstention that benefits outweigh risks; the vote is nonbinding and Galleri is not FDA approved. The separate peer-reviewed intervention-arm analysis reported 937 MCED-detected primary cancers, aggregate PPV 52.0%, specificity 99.50%-99.60%, and declining episode sensitivity across rounds.",
-      "statusLabel": "FDA panel favorable; primary endpoint negative",
-      "badges": [
-        "FDA panel favorable; primary endpoint negative",
-        "Screening / diagnostics",
-        "United Kingdom"
-      ],
-      "searchText": "nhs-galleri randomized mced screening galleri-nhs screening / diagnostics multiple cancers united kingdom nhs england + grail + fda molecular and clinical genetics devices panel three annual galleri multi-cancer early-detection blood tests added to usual-care screening the peer-reviewed randomized primary endpoint was not met: 706 versus 688 stage iii-iv cancers across 12 prespecified types, irr 1.03 (95% ci 0.92-1.14; p=0.63). stage iv diagnoses were lower in a key secondary analysis, irr 0.86 (95% ci 0.74-1.00). less than 1% of participants had trial-related adverse events and none were serious. on 23 september, an fda advisory panel voted 10-0 that galleri is safe, 6-4 that it is effective, and 7-2 with one abstention that benefits outweigh risks; the vote is nonbinding and galleri is not fda approved. the separate peer-reviewed intervention-arm analysis reported 937 mced-detected primary cancers, aggregate ppv 52.0%, specificity 99.50%-99.60%, and declining episode sensitivity across rounds. fda must make the final pma decision and define any label or postapproval requirements; the advisory vote is not an approval. routine population rollout should still await patient-outcome, mortality, overdiagnosis, utilization, and cost-effectiveness evidence. the secondary stage iv result is not a substitute for the failed combined stage iii-iv endpoint. this is the largest randomized population test of blood-based multi-cancer screening and now a live us regulatory decision. the favorable panel recommendation does not erase the negative primary clinical-utility endpoint, and strong test performance still does not establish improved patient outcomes. nhs-galleri galleri mced nct05611632 pathfinder 2 nct05155605 pma fda advisory panel",
-      "route": {
-        "view": "watchlist",
-        "kind": "watchlist",
-        "id": "galleri",
-        "label": "Open watchlist dossier"
-      },
-      "sourceLinks": [
-        {
-          "label": "Source",
-          "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2505723"
-        },
-        {
-          "label": "Secondary check",
-          "url": "https://investors.grail.com/news-releases/news-release-details/fda-advisory-committee-votes-favor-approval-grails-gallerir"
-        }
-      ],
-      "sections": [
-        [
-          "Issue",
-          "Three annual Galleri multi-cancer early-detection blood tests added to usual-care screening"
-        ],
-        [
-          "Population / sample",
-          "142,250 asymptomatic adults aged 50-78 randomized after baseline blood collection; 71,122 to intervention and 71,128 to control"
-        ],
-        [
-          "Comparator",
-          "Standard screening alone vs standard screening plus annual MCED testing"
-        ],
-        [
-          "Observed effect",
-          "The peer-reviewed randomized primary endpoint was not met: 706 versus 688 stage III-IV cancers across 12 prespecified types, IRR 1.03 (95% CI 0.92-1.14; p=0.63). Stage IV diagnoses were lower in a key secondary analysis, IRR 0.86 (95% CI 0.74-1.00). Less than 1% of participants had trial-related adverse events and none were serious. On 23 September, an FDA advisory panel voted 10-0 that Galleri is safe, 6-4 that it is effective, and 7-2 with one abstention that benefits outweigh risks; the vote is nonbinding and Galleri is not FDA approved. The separate peer-reviewed intervention-arm analysis reported 937 MCED-detected primary cancers, aggregate PPV 52.0%, specificity 99.50%-99.60%, and declining episode sensitivity across rounds.",
-          "wide"
-        ],
-        [
-          "Why it matters to care",
-          "This is the largest randomized population test of blood-based multi-cancer screening and now a live US regulatory decision. The favorable panel recommendation does not erase the negative primary clinical-utility endpoint, and strong test performance still does not establish improved patient outcomes.",
-          "wide"
-        ],
-        [
-          "Who and where it affects",
-          "Asymptomatic adults considering direct-pay testing, screening policymakers, and systems evaluating MCED procurement.",
-          "wide"
-        ],
-        [
-          "What decision could change",
-          "FDA must make the final PMA decision and define any label or postapproval requirements; the advisory vote is not an approval. Routine population rollout should still await patient-outcome, mortality, overdiagnosis, utilization, and cost-effectiveness evidence. The secondary stage IV result is not a substitute for the failed combined stage III-IV endpoint.",
-          "wide"
-        ],
-        [
-          "Evidence strength",
-          "Very large peer-reviewed blinded randomized clinical-utility trial, a peer-reviewed prespecified descriptive performance analysis, and a formal FDA advisory-panel review. The randomized primary endpoint was negative and the panel's efficacy vote was split 6-4."
-        ],
-        [
-          "India relevance",
-          "No India cohort, CDSCO authorization, ICMR program adoption, official India price, reimbursement, procurement pathway, or announced India launch was verified. The negative primary endpoint argues against routine Indian population rollout before local clinical-utility and implementation evidence exists.",
-          "wide"
-        ],
-        [
-          "Cost / procurement",
-          "No official India price, reimbursement, government procurement cost, or India-specific cost-effectiveness analysis was verified."
-        ],
-        [
-          "Current limitation",
-          "The primary stage III-IV endpoint was negative and the stage IV confidence interval reached 1.00. Mortality, overdiagnosis, healthcare utilization, psychological outcomes, and cost-effectiveness remain unresolved. The advisory vote is nonbinding. GRAIL funded the trial and participated in design, data curation, interpretation, and drafting, although Queen Mary University of London independently conducted the analysis.",
-          "wide"
-        ],
-        [
-          "Next verification milestone",
-          "FDA's final PMA decision, exact labeling and any postapproval requirements; cancer-specific mortality, overdiagnosis, resource-use and cost results; and India validation or access milestones. No official FDA decision date has been announced."
-        ],
-        [
-          "Verification note",
-          "The NEJM publication reports the randomized primary analysis; Nature Medicine reports the separate prespecified performance analysis. FDA meeting materials confirm the proposed indication and voting questions. The vote tally is from GRAIL's official release and was cross-checked against contemporaneous independent reporting.",
-          "full"
-        ]
-      ]
-    },
-    {
       "id": "watchlist:eagle-ai-esophageal-ct-screening",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 234,
+      "order": 240,
       "title": "EAGLE AI esophageal-cancer detection on noncontrast CT",
       "subtitle": "Diagnostics / AI screening · Esophageal cancer and high-grade intraepithelial neoplasia · China-led validation across China, the Czech Republic, and Australia",
       "organization": "Sun Yat-sen University Cancer Center-led EAGLE investigators",
@@ -22805,7 +23381,7 @@
       "id": "watchlist:bladder-preservation",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 235,
+      "order": 241,
       "title": "Durvalumab bladder-preservation signal",
       "subtitle": "Surgery / RT · Bladder cancer · United Kingdom",
       "organization": "Institute of Cancer Research + Royal Marsden + University of Birmingham + AstraZeneca",
@@ -22901,7 +23477,7 @@
       "id": "watchlist:who-cancer-report",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 236,
+      "order": 242,
       "title": "WHO/IARC cancer inequity report",
       "subtitle": "Public health / equity · All cancers · Global",
       "organization": "World Health Organization + International Agency for Research on Cancer",
@@ -22997,7 +23573,7 @@
       "id": "watchlist:workforce",
       "lane": "watchlist",
       "laneLabel": "Watchlist & systems",
-      "order": 237,
+      "order": 243,
       "title": "Global oncology workforce warning",
       "subtitle": "Workforce · All cancers · Global",
       "organization": "Global oncology authorship led from MSK and Queen's University Belfast; Lancet-linked report",
@@ -23091,7 +23667,7 @@
     }
   ],
   "sourceSummary": {
-    "sourcesChecked": 487,
+    "sourcesChecked": 498,
     "healthySources": null,
     "failedSources": null,
     "checkedAt": null,
