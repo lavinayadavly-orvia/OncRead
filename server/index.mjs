@@ -1,10 +1,11 @@
 import { createReadStream } from "node:fs";
-import { stat } from "node:fs/promises";
+import { readFile, stat } from "node:fs/promises";
 import http from "node:http";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { loadDashboardSeeds } from "./lib/dashboard-data.mjs";
+import { renderHeadlineShare } from "./lib/headline-share.mjs";
 import { normalizePortfolio } from "./lib/portfolio-normalize.mjs";
 import { refreshSourceHealth } from "./lib/source-health.mjs";
 
@@ -19,6 +20,7 @@ const mimeTypes = {
   ".js": "text/javascript; charset=utf-8",
   ".json": "application/json; charset=utf-8",
   ".md": "text/markdown; charset=utf-8",
+  ".png": "image/png",
   ".svg": "image/svg+xml"
 };
 
@@ -102,6 +104,20 @@ async function serveFile(res, pathname) {
 
 const server = http.createServer(async (req, res) => {
   const requestUrl = new URL(req.url || "/", `http://${req.headers.host || "127.0.0.1"}`);
+
+  if (requestUrl.pathname.startsWith("/share/headline/")) {
+    const response = await renderHeadlineShare(requestUrl, async date => {
+      try {
+        return JSON.parse(await readFile(path.join(rootDir, "data", "editions", `${date}.json`), "utf8"));
+      } catch (error) {
+        if (error.code === "ENOENT") return null;
+        throw error;
+      }
+    });
+    res.writeHead(response.status, Object.fromEntries(response.headers));
+    res.end(req.method === "HEAD" ? undefined : await response.text());
+    return;
+  }
 
   if (requestUrl.pathname === "/ASCO_2026_Advances_Impact_Assessment.docx") {
     res.writeHead(302, { location: "/" });

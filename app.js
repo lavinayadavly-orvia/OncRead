@@ -8020,8 +8020,13 @@ function headlineRoute(editionId, title) {
   return `#headline/${editionId}/${slug}`;
 }
 
+function shareUrl(route) {
+  const path = route.startsWith("#headline/") ? `/share/${route.slice(1)}` : route;
+  return new URL(path, window.location.origin).href;
+}
+
 function shareActions(route, title) {
-  const url = new URL(route, window.location.origin).href;
+  const url = shareUrl(route);
   const message = encodeURIComponent(`${title} | OncRead\n${url}`);
   return `<div class="share-actions">
     <a class="button secondary" href="https://wa.me/?text=${message}" target="_blank" rel="noopener noreferrer">Share on WhatsApp</a>
@@ -8035,7 +8040,7 @@ async function copyShareLink(button) {
   const actions = button.closest(".share-actions");
   const status = actions.querySelector(".share-status");
   const field = actions.querySelector(".share-url");
-  const url = new URL(button.dataset.copyLink, window.location.origin).href;
+  const url = shareUrl(button.dataset.copyLink);
   status.textContent = "";
   try {
     await navigator.clipboard.writeText(url);
