@@ -9168,7 +9168,25 @@ function bindEvents() {
   });
 }
 
+function bindContentRestrictions() {
+  const protectClipboard = event => {
+    const target = event.target;
+    if (target instanceof HTMLElement
+      && (target.matches("input, textarea") || target.isContentEditable)) return;
+    event.preventDefault();
+  };
+
+  document.addEventListener("copy", protectClipboard);
+  document.addEventListener("cut", protectClipboard);
+  document.addEventListener("keydown", event => {
+    if ((event.metaKey || event.ctrlKey) && !event.altKey && event.key.toLowerCase() === "s") {
+      event.preventDefault();
+    }
+  });
+}
+
 function init() {
+  bindContentRestrictions();
   renderInsights();
   renderMetrics();
   renderPortfolio();

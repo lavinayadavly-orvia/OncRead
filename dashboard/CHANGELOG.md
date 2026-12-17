@@ -2,6 +2,8 @@
 
 ## 2026-12-17 - India Inpatient Capacity, Pathology Standards and Cancer Care Follow-up
 
+- Blocked standard clipboard copy and cut outside editable fields and intercepted the keyboard Save Page shortcut. Redirected the direct Word-report URL to the dashboard without changing the report. These controls do not prevent extraction of publicly served content.
+
 - Added the opening of the AIIMS Kalyani 30-bed oncology and haematology ward and CAP's December pathology protocol revisions. Separated documented service capacity and standards from unmeasured patient outcomes and unverified wider implementation.
 - Added the REaCT-Hold BMA pragmatic randomized report, which met its physical-function and pain-interference noninferiority margins without establishing equivalence for skeletal harms; retained its original bibliographic date. Logged the Ekitna guideline report as sponsor-reported pending direct NCCN verification and the CIRM MDS award as conditional funding, not efficacy.
 - Updated the existing Talzenna + Xtandi dossier with the 9 December EU authorization announced on 16 December. The US approval date, TALAPRO-3 efficacy estimates and India verification status remain unchanged.

@@ -15,7 +15,6 @@ const host = process.env.HOST || "127.0.0.1";
 
 const mimeTypes = {
   ".css": "text/css; charset=utf-8",
-  ".docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
   ".html": "text/html; charset=utf-8",
   ".js": "text/javascript; charset=utf-8",
   ".json": "application/json; charset=utf-8",
@@ -103,6 +102,12 @@ async function serveFile(res, pathname) {
 
 const server = http.createServer(async (req, res) => {
   const requestUrl = new URL(req.url || "/", `http://${req.headers.host || "127.0.0.1"}`);
+
+  if (requestUrl.pathname === "/ASCO_2026_Advances_Impact_Assessment.docx") {
+    res.writeHead(302, { location: "/" });
+    res.end();
+    return;
+  }
 
   if (requestUrl.pathname === "/api/health") {
     const health = await ensureSourceHealth();
