@@ -347,6 +347,17 @@ main { min-width: 0; padding: 0 34px 70px; }
 .archive-headline-item span { display: block; color: var(--muted); font-size: 8px; font-weight: 850; letter-spacing: .08em; text-transform: uppercase; }
 .archive-headline-item strong { display: block; margin: 8px 0 6px; font-size: 14px; line-height: 1.35; }
 .archive-headline-item p { margin: 0; color: #526577; font-size: 11px; line-height: 1.6; }
+.headline-preview-item, .archive-month-item, .archive-headline-item, .current-edition-headline {
+  display: block; color: inherit; text-decoration: none; overflow-wrap: anywhere;
+}
+#briefing-headline { color: inherit; text-decoration: none; }
+#briefing-headline:hover, .archive-headline-item:hover strong, .current-edition-headline:hover strong {
+  text-decoration: underline; text-underline-offset: .15em;
+}
+.headline-next, .share-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-block: 12px; }
+.headline-next a, .share-actions a, #briefing-primary-action { text-decoration: none; }
+.share-status { color: var(--muted); font-size: 12px; }
+.share-url { flex: 1 0 100%; min-width: 0; padding: 8px; border: 1px solid var(--line); border-radius: 6px; }
 .archive-spotlight-item { padding: 16px 18px; }
 .archive-spotlight-item strong { display: block; margin-bottom: 5px; font-size: 13px; }
 .archive-spotlight-item p { margin: 0; color: #526577; font-size: 10px; line-height: 1.55; }

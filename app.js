@@ -7568,6 +7568,7 @@ function renderPortfolioResult(entry, active) {
 }
 
 function renderPortfolioDetail(entry) {
+  const shareKind = { detail: "treatment", followup: "followup", watchlist: "watchlist" }[entry.route.kind];
   return `
     <div class="portfolio-detail-hero">
       <div>
@@ -7580,6 +7581,7 @@ function renderPortfolioDetail(entry) {
       </div>
     </div>
     <div class="portfolio-detail-body">
+      ${shareKind ? shareActions(`#${shareKind}/${entry.route.id}`, entry.title) : ""}
       <div class="detail-kpis">
         <div class="detail-kpi"><span>Verified signal</span><strong>${entry.headline}</strong></div>
         <div class="detail-kpi"><span>Organization</span><strong>${entry.organization}</strong></div>
@@ -7755,12 +7757,12 @@ function renderMonthlyHeadlinesPreview() {
       <button class="text-button" type="button" data-view="archive">Open archive</button>
     </div>
     ${month.highlights.slice(0, 4).map(item => `
-      <button class="headline-preview-item" data-edition-select="${item.editionId}" data-view="archive">
+      <a class="headline-preview-item" href="${headlineRoute(item.editionId, item.title)}">
         <span>${item.tag}</span>
         <strong>${item.title}</strong>
         <p>${item.summary}</p>
         <em>${item.editionLabel}</em>
-      </button>
+      </a>
     `).join("")}
   `;
 }
@@ -7797,10 +7799,10 @@ function renderCurrentEditionPreview() {
       </div>
       <div class="current-edition-headlines">
         ${(detail?.headlines || []).slice(0, 3).map(item => `
-          <div class="current-edition-headline">
+          <a class="current-edition-headline" href="${headlineRoute(edition.id, item.title)}">
             <span>${item.tag}</span>
             <strong>${item.title}</strong>
-          </div>
+          </a>
         `).join("") || `<div class="current-edition-headline"><span>Archive</span><strong>Edition detail is still loading.</strong></div>`}
       </div>
       <div class="current-edition-actions">
@@ -7850,11 +7852,11 @@ function renderArchive() {
       </div>
       <div class="archive-month-list">
         ${month.highlights.slice(0, 4).map(item => `
-          <button class="archive-month-item" data-edition-select="${item.editionId}">
+          <a class="archive-month-item" href="${headlineRoute(item.editionId, item.title)}">
             <span>${item.tag}</span>
             <strong>${item.title}</strong>
             <p>${item.editionLabel}</p>
-          </button>
+          </a>
         `).join("")}
       </div>
     </div>
@@ -7895,6 +7897,7 @@ function renderArchive() {
         <small>${selected.provenance}</small>
       </div>
     </div>
+    ${shareActions(`#edition/${selected.id}`, selected.preparedLabel)}
     <div class="archive-metric-grid">
       ${metricLine("Verified records", selected.metrics.verifiedRecords)}
       ${metricLine("Treatment dossiers", selected.metrics.treatments)}
@@ -7911,11 +7914,11 @@ function renderArchive() {
         </div>
         <div class="archive-headline-list">
           ${selected.headlines.map(item => `
-            <div class="archive-headline-item">
+            <a class="archive-headline-item" href="${headlineRoute(selected.id, item.title)}">
               <span>${item.tag}</span>
               <strong>${item.title}</strong>
               <p>${item.summary}</p>
-            </div>
+            </a>
           `).join("")}
         </div>
       </article>
@@ -7939,10 +7942,12 @@ function renderArchive() {
   `;
 }
 
-async function openEdition(id) {
+async function openEdition(id, { select = true } = {}) {
   if (!id) return;
-  state.activeEditionId = id;
-  renderArchive();
+  if (select) {
+    state.activeEditionId = id;
+    renderArchive();
+  }
   if (state.editionDetails[id]) return;
   try {
     const response = await fetch(`/data/editions/${id}.json`, { cache: "no-store" });
@@ -7970,7 +7975,7 @@ async function hydrateEditionArchive() {
     if (!response.ok) throw new Error("Edition archive unavailable");
     state.editionArchive = await response.json();
     renderMonthlyHeadlinesPreview();
-    await openEdition(state.editionArchive.currentEditionId || state.editionArchive.editions[0]?.id || "");
+    await openEdition(state.editionArchive.currentEditionId || state.editionArchive.editions[0]?.id || "", { select: false });
     renderInsights();
   } catch (error) {
     renderMonthlyHeadlinesPreview();
@@ -8007,6 +8012,110 @@ function enableAutomaticReleaseRefresh() {
   document.addEventListener("visibilitychange", () => {
     if (document.visibilityState === "visible") checkForDashboardRelease();
   });
+}
+
+function headlineRoute(editionId, title) {
+  const slug = title.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  return `#headline/${editionId}/${slug}`;
+}
+
+function shareActions(route, title) {
+  const url = new URL(route, window.location.origin).href;
+  const message = encodeURIComponent(`${title} | OncRead\n${url}`);
+  return `<div class="share-actions">
+    <a class="button secondary" href="https://wa.me/?text=${message}" target="_blank" rel="noopener noreferrer">Share on WhatsApp</a>
+    <button class="button secondary" type="button" data-copy-link="${route}">Copy link</button>
+    <span class="share-status" role="status"></span>
+    <input class="share-url" type="url" aria-label="Link to share" readonly hidden>
+  </div>`;
+}
+
+async function copyShareLink(button) {
+  const actions = button.closest(".share-actions");
+  const status = actions.querySelector(".share-status");
+  const field = actions.querySelector(".share-url");
+  const url = new URL(button.dataset.copyLink, window.location.origin).href;
+  status.textContent = "";
+  try {
+    await navigator.clipboard.writeText(url);
+    field.hidden = true;
+    status.textContent = "Link copied.";
+  } catch {
+    field.value = url;
+    field.hidden = false;
+    field.focus();
+    field.select();
+    status.textContent = "Link selected. Copy it to share.";
+  }
+}
+
+function headlineDossier(headline) {
+  const treatment = treatments.find(item => item.name === headline.title);
+  const watchlist = watchlistSignals.find(item => item.title === headline.title);
+  const followup = asco2025Followup.find(item => item.program === headline.title);
+  return treatment ? `#treatment/${treatment.id}`
+    : watchlist ? `#watchlist/${watchlist.id}`
+    : followup ? `#followup/${followup.id}` : "";
+}
+
+let routedDialog;
+
+async function openSharedRoute() {
+  const hash = window.location.hash;
+  if (routedDialog?.open) routedDialog.close();
+  routedDialog = null;
+  const [kind, id, slug] = hash.slice(1).split("/");
+  if (kind === "headline" || kind === "edition") {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(id) || !archiveIndex().editions.some(item => item.id === id)) return;
+    showView("archive");
+    await openEdition(id);
+    if (window.location.hash !== hash || kind === "edition") return;
+    const edition = state.editionDetails[id];
+    const headline = edition?.headlines.find(item => headlineRoute(id, item.title) === hash)
+      || archiveIndex().monthlyHeadlines.flatMap(month => month.highlights)
+        .find(item => item.editionId === id && headlineRoute(id, item.title) === hash);
+    const dossier = headline && headlineDossier(headline);
+    $("#headline-content").innerHTML = headline ? `
+      <div class="dossier-summary">
+        <p class="eyebrow">${headline.tag} · ${edition.editionLabel}</p>
+        <h2 id="headline-dialog-title">${headline.title}</h2>
+      </div>
+      <div class="modal-body">
+        <p>${headline.summary}</p>
+        <div class="headline-next">
+          ${dossier ? `<a class="button primary" href="${dossier}">Open current evidence dossier</a>` : ""}
+          <a class="button secondary" href="#edition/${id}">Open full edition</a>
+        </div>
+        ${shareActions(hash, headline.title)}
+      </div>` : `
+      <div class="modal-body"><h2 id="headline-dialog-title">Headline unavailable</h2>
+        <a class="button secondary" href="#edition/${id}">Open full edition</a></div>`;
+    routedDialog = $("#headline-dialog");
+    routedDialog.showModal();
+  } else if (kind === "asco2026" && asco2026Programs.some(item => item.id === id)) {
+    ["#asco26-query", "#asco26-cancer", "#asco26-session", "#asco26-status"].forEach(selector => $(selector).value = "");
+    showView("asco2026");
+    const program = [...$("#asco26-register").querySelectorAll("details")].find(item => item.dataset.program === id);
+    program.open = true;
+    window.requestAnimationFrame(() => {
+      program.querySelector("summary").focus({ preventScroll: true });
+      program.scrollIntoView({ block: "start" });
+    });
+  } else {
+    const route = {
+      treatment: ["treatments", treatments, openDetail, "#detail-dialog"],
+      followup: ["followup", asco2025Followup, openFollowupDetail, "#followup-dialog"],
+      watchlist: ["watchlist", watchlistSignals, openWatchlistDetail, "#watchlist-dialog"]
+    };
+    if (!Object.hasOwn(route, kind)) return;
+    const [view, records, open, selector] = route[kind];
+    if (!records.some(item => item.id === id)) return;
+    showView(view);
+    open(id);
+    routedDialog = $(selector);
+  }
+  if (routedDialog) routedDialog.dataset.routedHash = hash;
 }
 
 function renderMetrics() {
@@ -8255,8 +8364,9 @@ function renderInsights() {
   ];
 
   if (hasCurrentBriefing) {
-    $("#briefing-headline").textContent = featuredHeadline?.title
-      || `${featuredLabel} leads this morning's oncology briefing`;
+    const headline = $("#briefing-headline");
+    headline.textContent = featuredHeadline?.title || `${featuredLabel} leads this morning's oncology briefing`;
+    headline.href = featuredHeadline ? headlineRoute(currentEdition.id, featuredHeadline.title) : `#edition/${currentEdition.id}`;
     $("#briefing-summary").textContent = currentEdition.summary
       || "Start with the move most likely to change care today, the decision still under review, and the signal that still needs restraint.";
     $("#briefing-date-label").textContent = currentEdition.preparedLabel || "Current briefing";
@@ -8280,11 +8390,8 @@ function renderInsights() {
   }
 
   const primaryAction = $("#briefing-primary-action");
-  if (primaryAction) {
-    primaryAction.dataset.insightView = featuredRoute.view;
-    primaryAction.dataset.insightKind = featuredRoute.kind;
-    primaryAction.dataset.insightId = featuredRoute.targetId || "";
-    primaryAction.textContent = "Read Dossier";
+  if (primaryAction && hasCurrentBriefing) {
+    primaryAction.href = $("#briefing-headline").href;
   }
 
   if (!hasCurrentBriefing) {
@@ -8635,6 +8742,7 @@ function openFollowupDetail(id) {
       <div class="dossier-status-row"><span>${item.statusLabel}</span><span>${item.presentation}</span><span>Verified to ${item.verifiedThrough || "9 June 2026"}</span></div>
     </div>
     <div class="modal-body">
+      ${shareActions(`#followup/${id}`, item.program)}
       <div class="dossier-grid">
         ${dossierField("Trial design", item.design)}
         ${dossierField("Population / sample", item.population)}
@@ -8767,6 +8875,7 @@ function openWatchlistDetail(id) {
       <div class="dossier-status-row"><span>${item.statusLabel}</span><span>${item.cancer}</span><span>${item.geography}</span></div>
     </div>
     <div class="modal-body">
+      ${shareActions(`#watchlist/${id}`, item.title)}
       <div class="dossier-grid">
         ${dossierField("Issue", item.issue)}
         ${dossierField("Population / sample", item.population)}
@@ -8926,6 +9035,7 @@ function renderAsco2026() {
               <a class="source-link" href="${abstract}" target="_blank" rel="noreferrer">ASCO abstract · ${item.abstract}</a>
               ${id ? `<button type="button" class="button secondary" data-${actions[kind]}="${id}">Open linked dossier</button>` : ""}
             </div>
+            ${shareActions(`#asco2026/${item.id}`, `${item.trial}: ${item.molecule}`)}
           </div>
           <div>
             <h3>Verified follow-up</h3>
@@ -8977,6 +9087,7 @@ function openDetail(id) {
   $("#detail-content").innerHTML = `
     <div class="detail-hero"><p class="eyebrow">${t.cancer} · ${t.phase}</p><h2>${t.name}</h2><p>${t.company}</p></div>
     <div class="modal-body">
+      ${shareActions(`#treatment/${id}`, t.name)}
       <div class="detail-kpis">
         <div class="detail-kpi"><span>Headline result</span><strong>${t.headline}</strong></div>
         <div class="detail-kpi"><span>Impact assessment</span><strong>${t.impact}</strong></div>
@@ -9047,7 +9158,23 @@ function handlePortfolioSearchChange(value) {
 }
 
 function bindEvents() {
+  window.addEventListener("hashchange", openSharedRoute);
+  document.addEventListener("close", event => {
+    const hash = event.target.dataset.routedHash;
+    if (!hash || event.target.open) return;
+    delete event.target.dataset.routedHash;
+    if (window.location.hash === hash) {
+      const url = new URL(window.location.href);
+      url.hash = hash.startsWith("#headline/") ? `edition/${hash.split("/")[1]}` : "";
+      window.history.replaceState(null, "", url);
+    }
+  }, true);
   document.addEventListener("click", event => {
+    const shareButton = event.target.closest("[data-copy-link]");
+    if (shareButton) {
+      copyShareLink(shareButton);
+      return;
+    }
     const metricButton = event.target.closest("[data-metric-action]");
     const viewButton = event.target.closest("[data-view]");
     const goButton = event.target.closest("[data-go-view]");
@@ -9207,6 +9334,7 @@ function init() {
   $("#rating-guide").innerHTML = ratings.map(([title, text]) => `<div class="rating-item"><h3>${title}</h3><p>${text}</p></div>`).join("");
   bindEvents();
   bindAsco2026();
+  openSharedRoute();
   enableAutomaticReleaseRefresh();
 }
 

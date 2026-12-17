@@ -7,7 +7,7 @@
   <link rel="icon" href="oncread_favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="oncread_favicon.svg">
   <title>OncRead - Onco updates made easy</title>
-  <link rel="stylesheet" href="styles.css?v=20261217-4e1b14f">
+  <link rel="stylesheet" href="styles.css?v=20261217-headline-links">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -81,11 +81,11 @@
         <div class="briefing-hero">
           <div class="briefing-hero-copy">
             <p class="eyebrow light">Morning briefing</p>
-            <h3 id="briefing-headline">AIIMS Kalyani opens 30-bed medical oncology and haematology ward</h3>
+            <h3><a id="briefing-headline" href="#edition/2026-12-17">AIIMS Kalyani opens 30-bed medical oncology and haematology ward</a></h3>
             <p id="briefing-summary">Adds a public inpatient referral option in West Bengal. It does not by itself establish shorter waits or access to individual medicines.</p>
             <div id="briefing-tag-row" class="briefing-tag-row"><span class="briefing-tag"><strong>Live edition</strong>20 July 2026</span><span class="briefing-tag"><strong>Lead headline</strong>Gedatolisib + Fulvestrant</span><span class="briefing-tag"><strong>Decision line</strong>Camizestrant + CDK4/6 inhibitor</span><span class="briefing-tag"><strong>Caution line</strong>Galleri screening signal</span></div>
             <div class="briefing-cta-row">
-              <button id="briefing-primary-action" class="button primary" type="button">Read Dossier</button>
+              <a id="briefing-primary-action" class="button primary" href="#edition/2026-12-17">Read headline</a>
               <button class="button secondary" type="button" data-view="archive">Open latest newsletter</button>
             </div>
           </div>
@@ -564,6 +564,11 @@
       <button id="open-compare" class="button primary" disabled>Compare selected</button>
     </div>
   </div>
+
+  <dialog id="headline-dialog" class="modal" aria-labelledby="headline-dialog-title">
+    <button class="modal-close" data-close-dialog aria-label="Close">×</button>
+    <div id="headline-content"></div>
+  </dialog>
 
   <dialog id="detail-dialog" class="modal" aria-label="Treatment evidence dossier">
     <button class="modal-close" data-close-dialog aria-label="Close">×</button>
@@ -3136,6 +3141,6 @@
   }
 }
 </script>
-  <script src="app.js?v=20261217-copy-controls"></script>
+  <script src="app.js?v=20261217-headline-links"></script>
 </body>
 </html>

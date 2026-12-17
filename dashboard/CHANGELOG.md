@@ -2,6 +2,8 @@
 
 ## 2026-12-17 - India Inpatient Capacity, Pathology Standards and Cancer Care Follow-up
 
+- Made briefing and archive headlines open dated, linkable summaries with a current dossier link where available. Added WhatsApp and copy-link actions to headlines, editions, evidence dossiers, and ASCO 2026 presentations without re-enabling page-text copying.
+
 - Blocked standard clipboard copy and cut outside editable fields and intercepted the keyboard Save Page shortcut. Redirected the direct Word-report URL to the dashboard without changing the report. These controls do not prevent extraction of publicly served content.
 
 - Added the opening of the AIIMS Kalyani 30-bed oncology and haematology ward and CAP's December pathology protocol revisions. Separated documented service capacity and standards from unmeasured patient outcomes and unverified wider implementation.

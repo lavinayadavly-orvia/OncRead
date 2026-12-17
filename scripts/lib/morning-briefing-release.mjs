@@ -120,8 +120,8 @@ export async function syncPreparedDateLabels(rootDir, editionId) {
       preparedLabel
     )
     .replace(
-      /(<button id="briefing-primary-action"[^>]*>)([^<]*)(<\/button>)/,
-      `$1Read Dossier$3`
+      /(<a id="briefing-(?:headline|primary-action)"[^>]*href=")#edition\/[^"]+/g,
+      `$1#edition/${editionId}`
     )
     .replace(/styles\.css\?v=[^"]+/g, `styles.css?v=${assetVersion}`)
     .replace(/app\.js\?v=[^"]+/g, `app.js?v=${assetVersion}`);
