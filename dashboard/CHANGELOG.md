@@ -1,6 +1,18 @@
 # Dashboard Changelog
 
+## 2026-12-17 - India Inpatient Capacity, Pathology Standards and Cancer Care Follow-up
+
+- Added the opening of the AIIMS Kalyani 30-bed oncology and haematology ward and CAP's December pathology protocol revisions. Separated documented service capacity and standards from unmeasured patient outcomes and unverified wider implementation.
+- Added the REaCT-Hold BMA pragmatic randomized report, which met its physical-function and pain-interference noninferiority margins without establishing equivalence for skeletal harms; retained its original bibliographic date. Logged the Ekitna guideline report as sponsor-reported pending direct NCCN verification and the CIRM MDS award as conditional funding, not efficacy.
+- Updated the existing Talzenna + Xtandi dossier with the 9 December EU authorization announced on 16 December. The US approval date, TALAPRO-3 efficacy estimates and India verification status remain unchanged.
+- Extended ASCO 2026 follow-up with PEAK and linked the existing treatment dossier and current guideline signal. The live view now tracks 15 selected presentations, including all five plenaries and the separately labeled ASCO GU study.
+- Recorded timing, source checks and exclusions in the ledger. No new schema, layout or evidence-scoring changes for this edition; the previously prepared ASCO 2026 navigation is included in this release. The detailed Word report is unchanged.
+
 ## 2026-12-16 - Galleri FDA Approval, Hematology Readouts and Care Delivery
+
+- Added a separate ASCO 2026 view with all five Annual Meeting plenary presentations, eight other Annual Meeting presentations and one labeled ASCO GU study. The view is searchable by trial, generic name or brand and filterable by cancer, session and status. Expandable rows distinguish presentation evidence, dated milestones, separate indications and India access. Linked existing dossiers where applicable; preserved ASCO 2025 and the scoring model.
+- Corrected the existing Rasonque dossier for later EU authorization and the separate post-EGFR-TKI ivonescimab dossier for the FDA refusal. The official complete meeting library is linked rather than implying exhaustive manual coverage. No change to the detailed Word report.
+- ASCO 2026 rows also surface related dashboard records matched on reviewed molecule, brand and trial names. These are kept separate from the dated, indication-specific follow-up.
 
 - Updated the existing Galleri record from advisory review to FDA-approved adjunct screening. Kept the negative UK primary endpoint, limited sensitivity, postmarket study and the distinction between US self-pay conversion and Indian pricing.
 - Added the peer-reviewed CELESTIMO trial and updated the MagnetisMM-32 record from topline to detailed ASH results, including severe infections and prophylaxis. Added Chugai's Japanese filing without implying an approval or new trial data.

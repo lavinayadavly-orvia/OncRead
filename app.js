@@ -38,11 +38,11 @@ const treatments = [
     benefit: "FDA approved talazoparib plus enzalutamide for adults with HRR gene-mutated metastatic androgen pathway modulation-naive or -sensitive prostate cancer, also called metastatic hormone-sensitive or castration-sensitive prostate cancer. The indication requires an FDA-authorized HRR test and moves the PARP-androgen-receptor combination into an earlier metastatic setting.",
     safety: "In TALAPRO-3, the most common treatment-emergent events with the combination were anemia, fatigue, decreased neutrophil count, and asthenia. Grade 3 or higher anemia occurred in 51% versus 3%, and 5% discontinued talazoparib because of anemia. The label warns about MDS/AML, myelosuppression, and embryo-fetal toxicity; blood-count monitoring and dose modification are required.",
     cost: "Two branded oral therapies plus continuous androgen-deprivation therapy, companion-diagnostic testing, and hematologic monitoring; no official indication-specific US course price was reported in the approval notice", indiaPrice: "No official India regimen price, reimbursement decision, procurement figure, patient-assistance terms, or cost-effectiveness result for this indication was reported or verified.",
-    indiaStatus: "not-launched", indiaLabel: "US approved; exact India indication unverified", launch: "FDA approval 26 October 2026",
+    indiaStatus: "not-launched", indiaLabel: "US and EU authorized; exact India indication unverified", launch: "FDA approval 26 October 2026; EU authorization 9 December 2026",
     indiaCaveat: "No CDSCO authorization for this exact HRR-mutated mAPMN/S indication, official India launch date, companion-diagnostic pathway, regimen price, reimbursement decision, procurement action, or India-specific outcome evidence was verified. Component availability for other uses does not establish authorization for this regimen.",
     limitations: "Overall survival remains immature. The approval applies only to tumors with specified HRR gene mutations detected by an FDA-authorized test and should not be extrapolated to biomarker-unselected disease. Severe anemia and transfusion burden are clinically important, and the trial does not establish superiority over every contemporary treatment sequence or triplet strategy.",
     detailSections: [
-      ["Event date / geography", "26 October 2026 FDA approval - United States. The review used Project Orbis with Australia and Canada, where reviews were ongoing at the time of the FDA notice; an EMA application was also under review.", "wide"],
+      ["Event date / geography", "26 October 2026 FDA approval - United States. The review used Project Orbis with Australia and Canada, where reviews were ongoing at the time of the FDA notice. The European Commission extended the EU authorization to adults with HRR gene-mutated metastatic hormone-sensitive prostate cancer on 9 December 2026; the sponsor announced the decision on 16 December. This is a label change, not a new efficacy readout or confirmation of commercial launch.", "wide"],
       ["Population / sample", "TALAPRO-3 enrolled 599 adults with HRR gene-mutated mAPMN/S prostate cancer after no more than three months of ADT, with or without an approved androgen-receptor-pathway inhibitor. Sites included the United States, Canada, Europe, South America, and Asia-Pacific.", "wide"],
       ["Comparator", "Talazoparib 0.5 mg once daily plus enzalutamide 160 mg once daily versus placebo plus enzalutamide, with continuous ADT in both groups.", "wide"],
       ["Primary endpoint", "Investigator-assessed radiographic progression-free survival using RECIST 1.1 for soft tissue and PCWG3 criteria for bone; overall survival was an additional efficacy endpoint.", "wide"],
@@ -56,7 +56,9 @@ const treatments = [
     supportingSources: [
       { label: "Pfizer approval and TALAPRO-3 safety release", url: "https://www.pfizer.com/news/press-release/press-release-detail/pfizers-talzenna-plus-xtandi-fda-approved-earlier" },
       { label: "ClinicalTrials.gov TALAPRO-3 registry", url: "https://clinicaltrials.gov/study/NCT04821622" },
-      { label: "Peer-reviewed TALAPRO-3 publication", url: "https://www.nejm.org/doi/full/10.1056/NEJMoa2604126" }
+      { label: "Peer-reviewed TALAPRO-3 publication", url: "https://www.nejm.org/doi/full/10.1056/NEJMoa2604126" },
+      { label: "European Commission register (variation EMA/VR/0000350865)", url: "https://ec.europa.eu/health/documents/community-register/html/reg_last.htm" },
+      { label: "Pfizer's 16 December EU authorization announcement", url: "https://www.pfizer.com/news/press-release/press-release-detail/pfizers-talzenna-plus-xtandi-approved-european-commission" }
     ]
   },
   {
@@ -386,20 +388,21 @@ const treatments = [
     cost: "New branded oral targeted therapy; official price not verified from a primary source in this pass", indiaPrice: "No official US list price, India price, CDSCO approval, reimbursement, procurement figure, or India launch date for Rasonque was verified in this pass.",
     indiaStatus: "not-launched", indiaLabel: "US approved; India unverified", launch: "FDA approval 26 August 2026",
     indiaCaveat: "No verified CDSCO authorization, India availability, official launch date, price, reimbursement decision, or procurement pathway for daraxonrasib was identified. India relevance is currently indirect until a local regulatory or access action is official.",
-    limitations: "RASolute 302 was open-label and compared daraxonrasib with physician's choice chemotherapy after one prior systemic line; longer follow-up, sequencing data, resistance-management evidence, broader first-line data, non-US regulatory decisions, and real-world toxicity/access experience remain needed.",
+    limitations: "RASolute 302 was open-label and compared daraxonrasib with physician's choice chemotherapy after one prior systemic line. Longer follow-up, sequencing data, broader first-line evidence and real-world toxicity and access remain unresolved.",
     detailSections: [
       ["Event date / geography", "26 August 2026 FDA approval - United States; FDA collaborated with Health Canada through Project Orbis, with EMA and Japan PMDA as official observers.", "wide"],
       ["Population / sample", "500 adults with metastatic pancreatic adenocarcinoma and disease progression after one prior systemic therapy in RASolute 302 (NCT06625320); the approved indication also includes adults not candidates for multiagent systemic therapy.", "wide"],
       ["Comparator", "Daraxonrasib 300 mg orally once daily versus physician's choice standard-of-care chemotherapy in a randomized, open-label, multicenter trial.", "wide"],
       ["Primary endpoints", "Overall survival and blinded independent central review progression-free survival in patients with a RAS G12 mutation and in the overall population; objective response rate was an additional outcome measure.", "wide"],
       ["Effect size detail", "In the overall population, median OS was 13.2 months (95% CI 10.0-not estimable) versus 6.7 months (95% CI 5.8-8.0), HR 0.40 (95% CI 0.30-0.53), p<0.0001. Median PFS was 7.2 versus 3.6 months, HR 0.49 (95% CI 0.38-0.64), p<0.0001. ORR was 30% (95% CI 25-36) versus 11% (95% CI 7-15), p<0.0001.", "wide"],
-      ["Regulatory status", "FDA approved on 26 August 2026 with priority review, breakthrough therapy designation, orphan drug designation, Real-Time Oncology Review, Assessment Aid, Project Orbis, and the FDA Commissioner's National Priority Review Voucher pilot program. Outside the United States, Revolution Medicines states daraxonrasib is investigational and not approved by any regulatory authority.", "wide"],
+      ["Regulatory status", "FDA approved on 26 August 2026. The EU authorized Rasonque on 16 November 2026 for adults with metastatic pancreatic adenocarcinoma after at least one previous systemic treatment. The EU indication does not include the separate US eligibility for patients not candidates for multiagent therapy.", "wide"],
       ["Dose / administration", "Recommended dose is daraxonrasib 300 mg orally once daily until disease progression or unacceptable toxicity.", "wide"]
     ],
     source: "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma",
     sourceLabel: "FDA approval notice",
     supportingSources: [
       { label: "FDA press announcement", url: "https://www.fda.gov/news-events/press-announcements/fda-approves-first-class-targeted-therapy-metastatic-pancreatic-cancer" },
+      { label: "EMA Rasonque assessment and EU authorization", url: "https://www.ema.europa.eu/en/medicines/human/EPAR/rasonque" },
       { label: "Revolution Medicines approval release", url: "https://ir.revmed.com/news-releases/news-release-details/us-fda-approves-revolution-medicines-rasonquetm-daraxonrasib" },
       { label: "NEJM RASolute 302 publication", url: "https://doi.org/10.1056/NEJMoa2605555" },
       { label: "ClinicalTrials.gov RASolute 302 registry", url: "https://clinicaltrials.gov/study/NCT06625320" }
@@ -423,14 +426,14 @@ const treatments = [
       ["Comparator", "Ivonescimab plus chemotherapy versus placebo plus chemotherapy.", "wide"],
       ["Primary endpoint", "Blinded independent central review-assessed progression-free survival.", "wide"],
       ["Effect size detail", "Median PFS was 6.8 months (95% CI 5.6-7.9) versus 4.4 months (95% CI 4.2-5.6), HR 0.52 (95% CI 0.40-0.66), p<0.0001. Investigator-assessed PFS was 7.1 versus 4.8 months, HR 0.46 (95% CI 0.36-0.59), p<0.0001. At interim analysis, median OS was not reached versus 14.1 months, HR 0.80 (95% CI 0.59-1.08), p=0.072.", "wide"],
-      ["Regulatory status", "Summit reported FDA acceptance and priority review of the ivonescimab BLA for this setting, with a 14 November 2026 PDUFA goal date. No FDA approval, EMA authorization, CDSCO authorization, official price, or India launch was verified.", "wide"]
+      ["Regulatory status", "Following priority review, the FDA issued a Complete Response Letter for this post-EGFR-TKI application in November 2026. This is not the China HARMONi-6 first-line squamous indication. No FDA approval, CDSCO authorization, official price or India launch was verified for this use.", "wide"]
     ],
     source: "https://pubmed.ncbi.nlm.nih.gov/42636833/",
     sourceLabel: "Lancet Oncology / PubMed abstract",
     supportingSources: [
       { label: "MD Anderson publication notice", url: "https://www.mdanderson.org/newsroom/research-newsroom/targeted-antibody-improves-outcomes-for-patients-with-advanced-l.h00-159858501.html" },
       { label: "ClinicalTrials.gov HARMONi registry", url: "https://clinicaltrials.gov/study/NCT05184712" },
-      { label: "Summit FDA priority-review release", url: "https://www.smmttx.com/news/summit-therapeutics-announces-fda-acceptance-of-biologics-license-application-with-priority-review-for-ivonescimab-in-combination-with-chemotherapy-for-the-treatment-of-patients-with-egfr-mutated-locally-advanced-or-metastatic-non-squamous-non-small-cell-lung-cancer-who-have-progressed-after-egfr-tki-treatment" }
+      { label: "SEC filing: FDA Complete Response Letter disclosure", url: "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000092/ivonescimabcrlscenariopr.htm" }
     ]
   },
   {
@@ -1244,6 +1247,151 @@ const followupDetails = {
 asco2025Followup.forEach(item => Object.assign(item, followupDetails[item.id]));
 
 const watchlistSignals = [
+  {
+    id: "aiims-kalyani-oncology-ward-dec26",
+    title: "AIIMS Kalyani opens 30-bed medical oncology and haematology ward",
+    short: "AIIMS Kalyani inpatient access",
+    category: "Care delivery and India access",
+    status: "systems",
+    statusLabel: "Government-confirmed inpatient opening",
+    geography: "Kalyani, West Bengal, India; serves eastern India",
+    cancer: "Medical oncology and haematology; cancer types not specified",
+    issue: "AIIMS Kalyani opened the 30-bed 5-G ward in its inpatient block on 16 December, complementing existing radiotherapy and chemotherapy day care.",
+    organization: "AIIMS Kalyani and Ministry of Health and Family Welfare, via PIB Kolkata",
+    population: "Patients referred for tertiary medical oncology and haematology; utilization and disease mix for the new ward not reported.",
+    comparator: "Not applicable: service opening, not a comparative study.",
+    endpoint: "Operational inpatient beds, not clinical outcomes.",
+    effect: "30 new ward beds within 960 operational hospital-wide sanctioned beds; do not treat 960 as oncology capacity.",
+    safety: "Not applicable to service announcement. Ward-specific staffing, wait times, safety and outcomes not reported.",
+    whyMatters: "Adds a public inpatient referral option in West Bengal. It does not by itself establish shorter waits or access to individual medicines.",
+    whoAffected: "Patients and referring teams in West Bengal and neighbouring states.",
+    decisionImpact: "Confirm referral and admission arrangements directly with the institute; do not infer bed availability, procedure eligibility or payer coverage for an individual case.",
+    evidenceStrength: "Official government notice quoting institute leadership; local reporting repeats the notice and is not independent confirmation.",
+    limitations: "No ward utilization, staffing, outcome or ward-specific scheme utilization reported.",
+    nextMilestone: "Check operational referral information, staffed-bed utilization and ward-specific eligibility or tariffs once published.",
+    verification: "PIB Kolkata announcement at 14:54 IST on 16 December; institution-level PM-JAY enrollment is not ward-specific.",
+    source: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350299&lang=1&reg=19",
+    secondarySource: "https://www.indiahealthnews.com/news/aiims-kalyani-marks-major-milestone-with-operationalisation-of-all-960-sanctioned-hospital",
+    indiaImpact: "Ward opened in India on 16 December. Institute offers PM-JAY services, but ward-specific package eligibility and charges were not verified.",
+    cost: "Ward-specific INR tariffs not reported. No commercial product launch applies.",
+    date: "16 December 2026"
+  },
+  {
+    id: "cap-dec26-pathology-protocols",
+    title: "CAP updates 25 cancer-reporting protocols, including breast and colorectal staging",
+    short: "CAP cancer reporting",
+    category: "Pathology and data infrastructure",
+    status: "systems",
+    statusLabel: "Official professional standards update; not a trial",
+    geography: "CAP laboratory users internationally; US-based issuing organization",
+    cancer: "Breast DCIS and invasive carcinoma; colorectal, anal and other sites",
+    issue: "CAP published December templates with AJCC Version 9 updates in specified breast and colorectal protocols and consolidated anal, colon and rectal templates.",
+    organization: "College of American Pathologists; AJCC and WHO classifications as cited by CAP",
+    population: "Pathologists, cancer registrars and informatics teams using affected protocols.",
+    comparator: "Not applicable: reporting standard revision, not a clinical comparison.",
+    endpoint: "Template versions, staging fields and deprecation of older templates.",
+    effect: "Changes across 25 protocols. No clinical effect size applies; new consolidated templates replace specified separate legacy templates.",
+    safety: "Not applicable to a standards update. Patient safety outcomes not reported.",
+    whyMatters: "Version changes affect consistent staging documentation, registry comparability and electronic template implementation.",
+    whoAffected: "Pathology laboratories, cancer registry teams and oncology users interpreting synoptic reports.",
+    decisionImpact: "Check site-specific CAP documents, transition and accreditation dates, and version-map automated data feeds. Do not recode historical records blindly.",
+    evidenceStrength: "Primary CAP release list and date corroborated by CAP's same-day news transcript.",
+    limitations: "Dates and accreditation obligations vary by protocol; not a single implementation deadline or a regulator approval.",
+    nextMilestone: "Audit local template adoption deadlines, affected reporting fields and mappings across versions.",
+    verification: "CAP dated release on 16 December; September phyllodes and biomarker changes are not new in this edition.",
+    source: "https://www.cap.org/protocols-and-guidelines/cancer-protocols/current-cancer-protocols/",
+    secondarySource: "https://www.cap.org/podcast/cap-issues-cancer-protocol-updates/",
+    indiaImpact: "Relevant to Indian laboratories using CAP templates; no India-wide mandate or implementation date verified.",
+    cost: "No implementation price or INR cost reported; product launch not applicable.",
+    date: "16 December 2026"
+  },
+  {
+    id: "react-hold-bma-dec26",
+    title: "REaCT-Hold BMA meets functional noninferiority after two years of bone therapy",
+    short: "REaCT-Hold BMA",
+    category: "Supportive care and dosing burden",
+    status: "published",
+    statusLabel: "Peer-reviewed randomized Phase IV; limited prostate subgroup",
+    geography: "Canada, multicenter",
+    cancer: "Bone metastases from breast or castration-resistant prostate cancer",
+    issue: "Extending bone-modifying agent dosing to every 24 weeks after at least two years on therapy.",
+    organization: "Ottawa Hospital Research Institute and REaCT investigators",
+    population: "240 randomized: 218 breast cancer and 22 castration-resistant prostate cancer; 119 continued and 121 de-escalated.",
+    comparator: "Open-label Phase IV noninferiority trial versus continuing prior every-4- or every-12-week dosing.",
+    endpoint: "Physical function and pain interference at 48 weeks.",
+    effect: "Physical function difference 1.0 points (97.5% CI -2.7 to 4.7; margin -4.3); pain interference difference 1.9 (97.5% CI -2.2 to 6.0; margin -6.1). Both met prespecified noninferiority margins.",
+    safety: "Abstract reports broadly comparable toxicity and skeletal events; absolute counts not verified in the accessible report. Rare-harm equivalence is not established.",
+    whyMatters: "Could reduce visit burden for selected patients already on long-term treatment, without assuming equal skeletal-event protection in every population.",
+    whoAffected: "Patients with metastatic breast or castration-resistant prostate cancer and supportive-care teams.",
+    decisionImpact: "Informs individual discussion of de-escalation; not evidence to start therapy at 24-week intervals or a blanket label change.",
+    evidenceStrength: "JCO peer-reviewed randomized study; design and denominator corroborated in ClinicalTrials.gov.",
+    limitations: "Open label, limited castration-resistant prostate cancer subgroup and no proof of rare-harm equivalence or longer-term protection.",
+    nextMilestone: "Drug-specific and longer skeletal-event, safety and patient-burden follow-up; no official readout date.",
+    verification: "Journal report dated 15 December; exact posting hour not verified. Earlier ESMO results are the same trial, not replication.",
+    source: "https://doi.org/10.1200/JCO-26-00204",
+    secondarySource: "https://clinicaltrials.gov/study/NCT04549207",
+    indiaImpact: "No India-specific interval recommendation, program rollout or pricing verified; no new product launch applies.",
+    cost: "Comparative out-of-pocket or system costs in original currency and INR not reported.",
+    date: "15 December 2026"
+  },
+  {
+    id: "ekitna-nccn-dec26",
+    title: "Cogent reports preferred NCCN second-line listing for Ekitna plus sunitinib",
+    short: "Ekitna / PEAK guideline follow-up",
+    category: "Guidelines and regulatory follow-up",
+    status: "conference",
+    statusLabel: "Sponsor-reported guideline listing; NCCN text not independently verified",
+    geography: "United States",
+    cancer: "Advanced gastrointestinal stromal tumor (GIST) after imatinib",
+    issue: "Cogent said NCCN lists bezuclastinib plus sunitinib as a preferred second-line regimen. This is distinct from the 24 November FDA approval.",
+    organization: "Cogent Biosciences; NCCN is the guideline issuer",
+    population: "Earlier PEAK study randomized 413 adults with advanced GIST after imatinib.",
+    comparator: "Randomized Phase III comparison with sunitinib alone.",
+    endpoint: "Guideline placement; prior PEAK primary endpoint was independently assessed progression-free survival.",
+    effect: "No new outcomes: previous median PFS 16.5 vs 9.2 months, HR 0.50 (95% CI 0.39-0.65); OS immature.",
+    safety: "FDA label includes a boxed warning for hepatotoxicity; the new announcement did not report new safety data.",
+    whyMatters: "Preferred placement, if confirmed in the current guideline text, can affect US treatment sequencing and payer pathways.",
+    whoAffected: "US sarcoma teams and adults with eligible second-line GIST.",
+    decisionImpact: "Read the current professional guideline for exact wording and category before acting; not a new authorization or coverage decision.",
+    evidenceStrength: "Sponsor announcement verifies what the company reported. FDA notice corroborates existing authorization and pivotal results, not the NCCN placement.",
+    limitations: "No independently accessible current NCCN wording, evidence category or coverage terms verified.",
+    nextMilestone: "Confirm NCCN version, wording and eligibility; monitor mature OS and local access.",
+    verification: "Cogent release at 08:00 EST on 16 December; FDA approval and ASCO PEAK results predate this announcement.",
+    source: "https://rss.globenewswire.com/news-release/2026/12/16/3422513/0/en/cogent-biosciences-announces-ekitna-bezuclastinib-sunitinib-added-to-nccn-guidelines-as-preferred-second-line-treatment-for-patients-with-gastrointestinal-stromal-tumors-gist.html",
+    secondarySource: "https://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors",
+    indiaImpact: "Indication-specific CDSCO authorization, availability or official launch not verified; no inference from US pathway.",
+    cost: "Official course price in USD and INR not verified.",
+    date: "16 December 2026"
+  },
+  {
+    id: "cirm-certain-t-mds-dec26",
+    title: "CIRM lists conditional funding for Phase I CER-1236 in high-risk MDS",
+    short: "CER-1236 trial funding",
+    category: "Clinical research and financing",
+    status: "systems",
+    statusLabel: "CIRM grant confirmed; clinical efficacy not reported",
+    geography: "California, United States",
+    cancer: "High-risk, transfusion-dependent myelodysplastic syndromes",
+    issue: "California Institute for Regenerative Medicine posted the CLIN2-20910 grant for CER-1236; sponsor says funding depends on award agreement, co-funding and milestones.",
+    organization: "CIRM and CERo Therapeutics",
+    population: "Phase I development for high-risk, transfusion-dependent MDS; award page does not state an enrollment target.",
+    comparator: "Not applicable to grant award; no comparative outcome was reported.",
+    endpoint: "Funding milestone for early clinical development, not a response or safety endpoint.",
+    effect: "Grant ceiling USD 8 million; life-cycle payments not guaranteed. No efficacy or treatment effect reported.",
+    safety: "No new graded or quantitative clinical safety data reported in this funding announcement.",
+    whyMatters: "Funding can enable early study in a difficult-to-treat population but does not validate the product.",
+    whoAffected: "US investigators and potential trial candidates, subject to actual sites and eligibility.",
+    decisionImpact: "Track award activation and clinical enrollment; no treatment approval, funding guarantee or broadened patient access inferred.",
+    evidenceStrength: "Official CIRM pre-active grant listing corroborates the sponsor's public disclosure.",
+    limitations: "No clinical outcomes or effective enrollment capacity established by award data.",
+    nextMilestone: "Definitive award activation and cohort-level safety or efficacy disclosure.",
+    verification: "CIRM CLIN2-20910; 16 December sponsor announcement at 08:10 EST.",
+    source: "https://www.cirm.ca.gov/clinical-trial/novel-engineered-t-cell-therapy-cer-1236-for-treatment-of-high-risk-and-transfusion-dependent-myelodysplastic-syndrome/",
+    secondarySource: "https://www.globenewswire.com/news-release/2026/12/16/3422555/0/en/srx-global-subsidiary-cero-therapeutics-approved-for-up-to-8-million-california-institute-for-regenerative-medicine-award-to-advance-cer-1236-in-myelodysplastic-syndromes.html",
+    indiaImpact: "India trial access, approval and launch not verified; no official date announced.",
+    cost: "Award ceiling USD 8 million (about INR 735.9 million at 91.9857 INR/USD on 16 December, currency conversion only). Treatment price not applicable.",
+    date: "16 December 2026"
+  },
   {
     id: "galleri",
     title: "FDA approves Galleri as an add-on screening test; mortality benefit remains unproven",
@@ -6804,6 +6952,252 @@ const watchlistSignals = [
   }
 ];
 
+const asco2026Programs = [
+  {
+    id: "rasolute-302",
+    trial: "RASolute 302",
+    cancer: "Pancreatic cancer",
+    molecule: "Daraxonrasib (RMC-6236)",
+    brand: "Rasonque",
+    organization: "Revolution Medicines",
+    abstract: "LBA5",
+    supplement: 17,
+    status: "Approved for this use",
+    design: "Phase III; 500 adults with metastatic pancreatic adenocarcinoma after one prior systemic line; physician's choice chemotherapy control.",
+    result: "Overall survival 13.2 vs 6.7 months (HR 0.40, 95% CI 0.30-0.53). Grade 3+ treatment-related events 43.6% vs 57.5%.",
+    india: "India authorization, commercial availability, launch date and price not verified. US price of USD 39,800 per month was reported by AP as a company figure, not an India price.",
+    updates: [["26 Aug 2026 · United States","FDA approved use after at least one prior systemic therapy or for patients not candidates for multiagent systemic therapy.","https://www.fda.gov/drugs/cancer-approvals/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma"],["16 Nov 2026 · European Union","EU authorization covers adults after at least one prior systemic treatment. Do not assume the broader US eligibility applies.","https://www.ema.europa.eu/en/medicines/human/EPAR/rasonque"]],
+    dossier: "detail:daraxonrasib-rasonque",
+  },
+  {
+    id: "proteus",
+    trial: "PROTEUS",
+    cancer: "Prostate cancer",
+    molecule: "Apalutamide + androgen deprivation therapy (ADT)",
+    brand: "Erleada",
+    organization: "Johnson & Johnson",
+    abstract: "LBA1",
+    supplement: 17,
+    status: "Research follow-up",
+    design: "Double-blind Phase III in high-risk localized or locally advanced prostate cancer, apalutamide + ADT versus placebo + ADT around radical prostatectomy.",
+    result: "Pathological complete response or minimal residual disease 8.9% vs 1.0%; metastasis-free survival HR 0.80 (95% CI 0.67-0.96). The main trial did not compare against surgery alone.",
+    india: "Perioperative authorization, India launch and course price not verified; existing Erleada indications are separate.",
+    updates: [["31 May 2026 · Peer-reviewed publication","The primary trial confirmed the pathology and metastasis-free survival results; weigh systemic exposure and toxicity against the magnitude of benefit.","https://doi.org/10.1056/NEJMoa2603878"],["24 Oct 2026 · ESMO substudy","Separate comparison with surgery alone, 408 patients: event-free survival HR 0.38 (95% CI 0.26-0.55); not the main trial's comparator or endpoint.","https://www.investor.jnj.com/investor-news/news-details/2026/Johnson--Johnson-announces-ERLEADA-apalutamide-treatment-before-and-after-surgery-reduces-risk-of-recurrence-or-death-by-62-versus-surgery-alone-in-high-risk-prostate-cancer/default.aspx"]],
+  },
+  {
+    id: "sarc041",
+    trial: "SARC041",
+    cancer: "Sarcoma",
+    molecule: "Abemaciclib",
+    brand: "Verzenio",
+    organization: "Sarcoma Alliance for Research through Collaboration; Eli Lilly (brand)",
+    abstract: "LBA2",
+    supplement: 17,
+    status: "Research follow-up",
+    design: "Double-blind, placebo-controlled Phase III in advanced dedifferentiated liposarcoma.",
+    result: "Median progression-free survival 9.67 vs 1.52 months (HR 0.39, 95% CI 0.25-0.59). Overall survival not established; crossover complicates interpretation.",
+    india: "Sarcoma authorization, India launch and indication-specific cost not verified. Breast-cancer labeling is not a sarcoma indication.",
+    updates: [["Sep 2026 · Registry update","SARC041 design and follow-up are registered. No later confirmatory survival result or regulator approval for this indication was verified in this review.","https://clinicaltrials.gov/study/NCT04967521"],["Sep 2026 · US prescribing information","Current breast-cancer indications do not establish authorization for liposarcoma.","https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/208716s022lbl.pdf"]],
+  },
+  {
+    id: "libretto-432",
+    trial: "LIBRETTO-432",
+    cancer: "Lung cancer",
+    molecule: "Selpercatinib",
+    brand: "Retevmo (US)",
+    organization: "Eli Lilly",
+    abstract: "LBA3",
+    supplement: 17,
+    status: "Research follow-up",
+    design: "Placebo-controlled Phase III; 151 patients with treated stage IB-IIIA RET fusion-positive NSCLC. The primary analysis was in stage II-IIIA disease.",
+    result: "Event-free survival HR 0.17 (95% CI 0.06-0.51) in the primary stage II-IIIA population. Overall survival remains unproven.",
+    india: "Adjuvant authorization, India launch and indication-specific price not verified. Do not transfer advanced-disease labels to adjuvant use.",
+    updates: [["31 May 2026 · Peer-reviewed publication","The NEJM paper reports the randomized event-free survival result; longer follow-up is needed.","https://doi.org/10.1056/NEJMoa2602628"],["14 Jul 2026 · Separate US indication","Traditional FDA approval for eligible previously treated or no-alternative RET fusion-positive advanced solid tumors was based on LIBRETTO-001, not adjuvant LIBRETTO-432.","https://www.fda.gov/drugs/cancer-approvals/fda-grants-traditional-approval-selpercatinib-locally-advanced-or-metastatic-ret-fusion-positive"]],
+  },
+  {
+    id: "harmoni-6",
+    trial: "HARMONi-6",
+    cancer: "Lung cancer",
+    molecule: "Ivonescimab (AK112 / SMT112) + chemotherapy",
+    brand: "Yidafang (China)",
+    organization: "Akeso; Summit Therapeutics (licensed territories)",
+    abstract: "LBA4",
+    supplement: 17,
+    status: "Approved for this use",
+    design: "China-only, double-blind Phase III; 532 patients with untreated advanced squamous NSCLC, versus tislelizumab + chemotherapy.",
+    result: "Median overall survival 27.9 vs 23.7 months (HR 0.66, 95% CI 0.50-0.87). Grade 3+ treatment-related events 69.2% vs 58.9%.",
+    india: "India authorization, local price and official launch date not verified.",
+    updates: [["12 Aug 2026 · China","Akeso reported NMPA approval for first-line advanced squamous NSCLC with chemotherapy. China-specific authorization does not apply elsewhere.","https://akesobio.com/en/media/akeso-news/260812/"],["Nov 2026 · Separate US application","FDA issued a complete response for the post-EGFR-TKI HARMONi combination application, not the HARMONi-6 first-line population.","https://www.sec.gov/Archives/edgar/data/1599298/000159929826000092/ivonescimabcrlscenariopr.htm"],["30 Nov 2026 · Global HARMONi-3 topline","Separate squamous first-line trial against pembrolizumab + chemotherapy: progression-free survival 10.4 vs 6.4 months (HR 0.70); survival not established and no US approval follows from this release.","https://www.sec.gov/Archives/edgar/data/1599298/000159929826000097/a2026_prx1130xharmoni-3s.htm"]],
+  },
+  {
+    id: "tropion-breast02",
+    trial: "TROPION-Breast02",
+    cancer: "Breast cancer",
+    molecule: "Datopotamab deruxtecan (Dato-DXd)",
+    brand: "Datroway",
+    organization: "Daiichi Sankyo / AstraZeneca",
+    abstract: "1002",
+    supplement: 16,
+    status: "Approved for this use",
+    design: "Open-label Phase III; 644 patients with untreated inoperable recurrent or metastatic TNBC for whom immunotherapy was not an option; investigator-choice chemotherapy control.",
+    result: "ASCO secondary PFS2 15.6 vs 11.8 months (HR 0.61, 95% CI 0.50-0.74). Primary OS HR 0.79 (95% CI 0.64-0.98). Label highlights ILD/pneumonitis, ocular toxicity and stomatitis.",
+    india: "Sponsor reported CDSCO marketing approval for this indication on 8 Dec 2026. Indication-specific launch, price and reimbursement not verified.",
+    updates: [["22 May 2026 · United States (before ASCO)","FDA approved Datroway for eligible unresectable/metastatic TNBC in patients not candidates for PD-1/PD-L1 therapy.","https://www.fda.gov/drugs/cancer-approvals/fda-approves-datopotamab-deruxtecan-dlnk-unresectable-or-metastatic-triple-negative-breast-cancer"],["8 Dec 2026 · India","AstraZeneca India announced CDSCO approval of the additional metastatic TNBC indication. Authorization does not establish supply or payment.","https://www.astrazeneca.in/media/press-releases/2026/astrazeneca-pharma-india-receives-cdsco-approval-for-datopotamab-deruxtecan-a-trop2-directed-antibody-drug-conjugate.html"]],
+  },
+  {
+    id: "ascent-04",
+    trial: "ASCENT-04 / KEYNOTE-D19",
+    cancer: "Breast cancer",
+    molecule: "Sacituzumab govitecan + pembrolizumab",
+    brand: "Trodelvy + Keytruda",
+    organization: "Gilead / Merck (MSD)",
+    abstract: "LBA1000",
+    supplement: 17,
+    status: "Approved for this use",
+    design: "Open-label Phase III in first-line PD-L1-positive advanced TNBC; chemotherapy plus pembrolizumab was the control.",
+    result: "2026 exploratory PFS2 HR 0.67 (95% CI 0.48-0.95); it is not overall survival. The FDA primary PFS analysis gave 11.2 vs 7.8 months (HR 0.65, 95% CI 0.51-0.84).",
+    india: "India launch date, regimen-specific price and CDSCO authorization for this combination not verified.",
+    updates: [["24 Jun 2026 · United States","FDA approved the combination in first-line CPS ≥10 TNBC and separately approved Trodelvy monotherapy for patients ineligible for PD-1/PD-L1 therapy (ASCENT-03). The regimens and populations are not interchangeable.","https://www.fda.gov/drugs/cancer-approvals/fda-approves-sacituzumab-govitecan-hziy-monotherapy-and-combination-pembrolizumab-first-line"]],
+    dossier: "followup:ascent04",
+  },
+  {
+    id: "keynote-942",
+    trial: "KEYNOTE-942 / mRNA-4157-P201",
+    cancer: "Melanoma",
+    molecule: "Intismeran autogene (V940 / mRNA-4157) + pembrolizumab",
+    brand: "Intismeran: no verified marketed brand; Keytruda for pembrolizumab",
+    organization: "Moderna / Merck (MSD)",
+    abstract: "9500",
+    supplement: 16,
+    status: "Research follow-up",
+    design: "Randomized Phase IIb; 157 patients with completely resected high-risk stage III/IV melanoma; pembrolizumab alone control.",
+    result: "Five-year recurrence-free survival HR 0.51 (95% CI 0.29-0.89). Overall survival estimate imprecise; not evidence of an approved use.",
+    india: "Intismeran remains investigational in the reviewed sources; India authorization, launch and commercial price not verified.",
+    updates: [["2026 · Peer-reviewed five-year analysis","JCO published the KEYNOTE-942 follow-up from the same Phase IIb cohort; this was not a second trial.","https://doi.org/10.1200/JCO-26-00835"],["Oct 2026 · Separate Phase III at ESMO","INTerpath-001 reported a 42% reduction in the hazard of recurrence or death. Overall survival remains immature; this is not the ASCO phase IIb cohort.","https://www.esmo.org/insights-by-esmo/press-and-media-hub/esmo-media-releases"]],
+    dossier: "detail:intismeran",
+  },
+  {
+    id: "soho-01",
+    trial: "SOHO-01",
+    cancer: "Lung cancer",
+    molecule: "Sevabertinib (BAY 2927088)",
+    brand: "Hyrnuo",
+    organization: "Bayer",
+    abstract: "8622",
+    supplement: 16,
+    status: "Approved for this use",
+    design: "Multicohort Phase I/II in advanced HER2-mutant NSCLC; no randomized control for the response cohort.",
+    result: "ASCO: response 75.3% (95% CI 63.9-84.7) in 73 previously untreated patients and 66.7% (55.3-76.8) in 81 previously treated patients. Grade 3+ treatment-related events 24.7% and 39.5%, respectively. No randomized cross-cohort comparison.",
+    india: "India first-line approval, launch date and regimen price not verified.",
+    updates: [["24 Aug 2026 · Japan","Bayer reported MHLW approval for HER2-mutant unresectable advanced or recurrent NSCLC; consult the local label for the exact population.","https://www.bayer.com/media/en-us/bayers-sevabertinib-approved-in-japan-for-patients-with-her2-mutant-non-small-cell-lung-cancer"],["9 Sep 2026 · United States","FDA expanded accelerated approval to eligible first-line non-squamous NSCLC with activating HER2 kinase-domain mutations. The separate FDA first-line analysis included 69 patients (response 75%, 95% CI 64-85); confirmatory evidence is still required.","https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-sevabertinib-locally-advanced-or-metastatic-non-squamous-non-small"]],
+    dossier: "detail:sevabertinib-hyrnuo-first-line",
+  },
+  {
+    id: "anbenitamab",
+    trial: "Anbenitamab + HB1801",
+    cancer: "Breast cancer",
+    molecule: "Anbenitamab (KN026) + albumin-bound docetaxel (HB1801)",
+    brand: "No marketed regimen brand verified",
+    organization: "Alphamab Oncology / CSPC-JMT Bio",
+    abstract: "LBA660",
+    supplement: 17,
+    status: "Research follow-up",
+    design: "Randomized Phase III, 521 participants with stage II-III HER2-positive breast cancer in China; trastuzumab/pertuzumab/docetaxel control, with optional carboplatin in both arms.",
+    result: "Total pathological complete response 62.4% vs 51.2%; difference 11.4 points (95% CI 3.2-19.6). Grade 3/4 treatment-related events 29.3% vs 28.3%.",
+    india: "India approval, launch and regimen price not verified.",
+    updates: [["3 Sep 2026 · Peer-reviewed publication","JAMA Oncology published the trial; pathological response does not establish event-free or overall survival benefit.","https://jamanetwork.com/journals/jamaoncology/fullarticle/2853843"]],
+    dossier: "detail:anbenitamab-hb1801",
+  },
+  {
+    id: "s1602",
+    trial: "SWOG S1602",
+    cancer: "Bladder cancer",
+    molecule: "Intravesical Tokyo-172 BCG versus TICE BCG",
+    brand: "TICE BCG; Tokyo-172 trial formulation",
+    organization: "SWOG / NCI; Japan BCG Laboratories / Merck (study supply)",
+    abstract: "LBA629",
+    supplement: 0,
+    status: "Research follow-up",
+    design: "Three-arm Phase III, 984 eligible BCG-naive patients with high-grade non-muscle-invasive bladder cancer. Third arm added intradermal priming to Tokyo-172.",
+    result: "Tokyo-172 met noninferiority for high-grade recurrence or death: HR 0.82 (95.8% CI 0.63-1.08); priming added no benefit. Grade 3+ adverse events 10.8% vs 6.4% for Tokyo vs TICE.",
+    india: "India availability and product-specific pricing not verified. Do not infer interchangeability across strains or a resolved shortage.",
+    updates: [["14 Dec 2026 · Peer-reviewed publication","JAMA and SWOG reported the strain comparison and the negative priming result. The trial itself did not authorize a new product or establish available supply.","https://doi.org/10.1001/jama.2026.23329"]],
+    dossier: "watchlist:swog-s1602-bcg-jama-dec26",
+    meeting: "https://meetings.asco.org/meetings/2026-asco-genitourinary-cancers-symposium/334/16917?presentation=257313",
+  },
+  {
+    id: "aracog",
+    trial: "ARACOG / AFT-47",
+    cancer: "Prostate cancer",
+    molecule: "Darolutamide versus enzalutamide",
+    brand: "Nubeqa versus Xtandi",
+    organization: "Alliance Foundation Trials; Bayer / Astellas-Pfizer (brands)",
+    abstract: "5005",
+    supplement: 16,
+    status: "Research follow-up",
+    design: "Open-label randomized Phase II in advanced prostate cancer; 111 randomized, 95 evaluable for the primary cognitive endpoint.",
+    result: "Median change in the most affected cognitive domain at 24 weeks: -15.8% vs -36.1% (p=0.009). Not a comparison of cancer control or survival.",
+    india: "Existing product labels are distinct from this cognitive study. No India access or pricing change attributable to ARACOG verified.",
+    updates: [["Follow-up as of 16 Dec 2026","The trial group's listing confirms the conference presentation. Longer cognitive and patient-reported follow-up remains the next evidence checkpoint; no separate efficacy or label claim inferred.","https://pubs.alliancefound.org/publications/4857"]],
+  },
+  {
+    id: "beamion-lung-1",
+    trial: "Beamion LUNG-1",
+    cancer: "Lung cancer",
+    molecule: "Zongertinib",
+    brand: "Hernexeos",
+    organization: "Boehringer Ingelheim",
+    abstract: "8616",
+    supplement: 16,
+    status: "Approved for this use",
+    design: "Single-arm first-line Phase Ib cohort in advanced HER2-mutant NSCLC; patient-reported outcomes in 71 patients.",
+    result: "At cycle 5, 70% met the physical-function response definition and 47% the symptom-score definition. These included patients who maintained good baseline scores. No control for comparative quality of life.",
+    india: "India authorization and availability for the first-line use, official price and launch date not verified.",
+    updates: [
+      ["26 Feb 2026 · United States (before ASCO)", "FDA expanded accelerated approval to remove the prior-treatment requirement for eligible HER2 kinase-domain-mutated NSCLC.", "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-zongertinib-unresectable-or-metastatic-non-squamous-non-small-cell"],
+      ["2026 · ASCO living guideline", "ASCO reviewed the first-line data and the need for comparative evidence from confirmatory Phase III trials; not a comparison with other HER2 inhibitors.", "https://ascopubs.org/doi/full/10.1200/JCO-26-01479"]
+    ]
+  },
+  {
+    id: "keynote-905",
+    trial: "KEYNOTE-905 / EV-303",
+    cancer: "Bladder cancer",
+    molecule: "Enfortumab vedotin + pembrolizumab",
+    brand: "Padcev + Keytruda",
+    organization: "Astellas / Pfizer / Merck (MSD)",
+    abstract: "4613",
+    supplement: 16,
+    status: "Approved for this use",
+    design: "Phase III in muscle-invasive bladder cancer for patients ineligible for or declining cisplatin; perioperative combination plus cystectomy versus cystectomy alone.",
+    result: "ASCO assessed subgroups of the parent trial (event-free survival HR 0.40, 95% CI 0.28-0.57; overall survival HR 0.50, 95% CI 0.33-0.74). Subgroup analyses do not establish separate indications.",
+    india: "CDSCO authorization, India launch and cost for the perioperative regimen not verified.",
+    updates: [
+      ["10 Jul 2026 · United States", "The FDA expanded beyond the prior cisplatin-ineligible indication to all adult cystectomy candidates with MIBC. The expansion used the separate KEYNOTE-B15/EV-304 trial.", "https://www.fda.gov/drugs/cancer-approvals/fda-approves-pembrolizumab-or-pembrolizumab-and-berahyaluronidase-alfa-pmph-each-enfortumab-vedotin"],
+      ["21 Oct 2026 · European Union", "Merck reported EU authorization for resectable MIBC regardless of cisplatin eligibility; local coverage may differ.", "https://www.merck.com/news/european-commission-approves-keytruda-pembrolizumab-plus-padcev-enfortumab-vedotin-ejfv-as-perioperative-treatment-for-adults-with-resectable-muscle-invasive-bladder-cancer-mibc/"]
+    ],
+    dossier: "detail:pembro-enfortumab-mibc"
+  },
+  {
+    id: "peak",
+    trial: "PEAK",
+    cancer: "Gastrointestinal stromal tumor",
+    molecule: "Bezuclastinib + sunitinib",
+    brand: "Ekitna + Sutent (reference brand for sunitinib)",
+    organization: "Cogent Biosciences",
+    abstract: "11500",
+    supplement: 16,
+    status: "Approved for this use",
+    design: "30 May 2026, Chicago. Global randomized open-label Phase III; 413 adults with advanced GIST after imatinib; combination versus sunitinib alone.",
+    result: "Median progression-free survival by blinded central review was 16.5 months (95% CI 13.8-19.2) versus 9.2 months (7.2-11.0), HR 0.50 (95% CI 0.39-0.65). Overall survival was immature and crossover complicates interpretation. The U.S. label carries a boxed warning for hepatotoxicity.",
+    india: "India authorization, availability and official price not verified. No official India launch date announced.",
+    updates: [
+      ["24 Nov 2026 · United States", "FDA approved bezuclastinib with sunitinib for adults with advanced GIST after prior imatinib.", "https://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors"],
+      ["16 Dec 2026 · United States", "Cogent reported NCCN listed the combination as a preferred second-line option. The exact guideline entry was not independently verified. This is not a new FDA decision or readout.", "https://rss.globenewswire.com/news-release/2026/12/16/3422513/0/en/cogent-biosciences-announces-ekitna-bezuclastinib-sunitinib-added-to-nccn-guidelines-as-preferred-second-line-treatment-for-patients-with-gastrointestinal-stromal-tumors-gist.html"]
+    ],
+    dossier: "detail:bezuclastinib-sunitinib-gist"
+  }
+];
+
 const viewTitles = {
   insights: "Morning briefing insights",
   overview: "Global oncology portfolio",
@@ -6811,6 +7205,7 @@ const viewTitles = {
   india: "India access & cost",
   systems: "Technology & equity",
   followup: "ASCO 2025 follow-up",
+  asco2026: "ASCO 2026 follow-up",
   watchlist: "Watchlist & systems",
   archive: "Newsletters & headlines"
 };
@@ -8464,6 +8859,107 @@ function openInsightTarget(view, kind, id) {
   }
 }
 
+const asco2026RelatedTerms = {
+  "rasolute-302": ["daraxonrasib", "rasonque"],
+  proteus: ["apalutamide", "erleada", "proteus"],
+  sarc041: ["sarc041", "abemaciclib", "verzenio"],
+  "libretto-432": ["libretto", "selpercatinib", "retevmo"],
+  "harmoni-6": ["ivonescimab", "yidafang", "harmoni"],
+  "tropion-breast02": ["datopotamab", "datroway", "tropion-breast02"],
+  "ascent-04": ["sacituzumab govitecan", "trodelvy", "ascent-04"],
+  "keynote-942": ["intismeran", "mRNA-4157", "interpath", "keynote-942"],
+  "soho-01": ["sevabertinib", "hyrnuo", "soho-01"],
+  anbenitamab: ["anbenitamab", "hb1801"],
+  s1602: ["s1602", "tokyo-172"],
+  aracog: ["aracog", "darolutamide", "enzalutamide", "nubeqa", "xtandi"],
+  "beamion-lung-1": ["beamion", "zongertinib", "hernexeos"],
+  "keynote-905": ["keynote-905", "enfortumab", "padcev", "ev-303"],
+  peak: ["bezuclastinib", "ekitna"]
+};
+
+function asco2026RelatedRecords(program) {
+  const terms = asco2026RelatedTerms[program.id].map(term => term.toLowerCase());
+  const [dossierKind, dossierId] = program.dossier?.split(":") || [];
+  const records = [
+    ...treatments.map(item => ({ id: item.id, kind: "detail", title: item.name, name: item.short, date: item.eventDate, action: "detail" })),
+    ...asco2025Followup.map(item => ({ id: item.id, kind: "followup", title: item.program, name: item.trial, action: "followup-detail" })),
+    ...watchlistSignals.map(item => ({ id: item.id, kind: "watchlist", title: item.title, name: item.short, date: item.date, action: "watchlist-detail" }))
+  ];
+  return records.filter(item => !(item.id === dossierId && item.kind === dossierKind)
+    && terms.some(term => [item.title, item.name, item.id].some(text => text?.toLowerCase().includes(term))))
+    .sort((a, b) => (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0));
+}
+
+function renderAsco2026() {
+  const chars = value => value.toLowerCase().replace(/[^a-z0-9]/g, "");
+  const tokens = $("#asco26-query").value.trim().split(/\s+/).map(chars).filter(Boolean);
+  const cancer = $("#asco26-cancer").value;
+  const session = $("#asco26-session").value;
+  const status = $("#asco26-status").value;
+  const register = $("#asco26-register");
+  const expanded = new Set([...register.querySelectorAll("details[open]")].map(item => item.dataset.program));
+  const matches = asco2026Programs.filter(item => {
+    const searchText = chars([item.trial, item.molecule, item.brand, item.cancer, item.abstract, item.organization].join(" "));
+    const sessionType = !item.supplement ? "symposium" : /^LBA[1-5]$/.test(item.abstract) ? "plenary" : "other";
+    return (!cancer || cancer === item.cancer) && (!session || session === sessionType)
+      && (!status || status === item.status) && tokens.every(token => searchText.includes(token));
+  });
+  $("#asco26-count").textContent = `${matches.length} of ${asco2026Programs.length} presentations`;
+  register.innerHTML = matches.map(item => {
+    const abstract = item.meeting || `https://ascopubs.org/doi/10.1200/JCO.2026.44.${item.supplement}_suppl.${item.abstract}`;
+    const [kind, id] = item.dossier?.split(":") || [];
+    const actions = { detail: "detail", followup: "followup-detail", watchlist: "watchlist-detail" };
+    const related = asco2026RelatedRecords(item);
+    return `
+      <details class="asco26-program" data-program="${item.id}" ${expanded.has(item.id) ? "open" : ""}>
+        <summary>
+          <span class="asco26-id"><strong>${item.trial}</strong><span>${item.cancer} · ${item.supplement ? "" : "ASCO GU · "}${item.abstract}</span></span>
+          <span class="asco26-names"><strong>${item.molecule}</strong><span>${item.brand}</span></span>
+          <span class="asco26-status">${item.status}</span>
+        </summary>
+        <div class="asco26-detail">
+          <div>
+            <p class="eyebrow">${item.organization}</p>
+            ${detailSection("Presented at ASCO", item.design + " " + item.result)}
+            ${detailSection("India access and cost", item.india)}
+            <div class="asco26-links">
+              <a class="source-link" href="${abstract}" target="_blank" rel="noreferrer">ASCO abstract · ${item.abstract}</a>
+              ${id ? `<button type="button" class="button secondary" data-${actions[kind]}="${id}">Open linked dossier</button>` : ""}
+            </div>
+          </div>
+          <div>
+            <h3>Verified follow-up</h3>
+            <ol class="asco26-updates">
+              ${item.updates.map(([date, summary, source]) => `<li><strong>${date}</strong><p>${summary}</p><a href="${source}" target="_blank" rel="noreferrer">Source: ${date}</a></li>`).join("")}
+            </ol>
+            ${related.length ? `<h3>Related dashboard records</h3>
+              <ul class="asco26-related">
+                ${related.map(record => `<li><button type="button" class="dossier-button" data-${record.action}="${record.id}">${record.title}</button></li>`).join("")}
+              </ul>` : ""}
+          </div>
+        </div>
+      </details>`;
+  }).join("") || '<p class="empty-state">No presentations match these filters.</p>';
+}
+
+function bindAsco2026() {
+  const cancerFilter = $("#asco26-cancer");
+  [...new Set(asco2026Programs.map(item => item.cancer))].sort().forEach(cancer => {
+    cancerFilter.add(new Option(cancer, cancer));
+  });
+  $("#asco26-query").addEventListener("input", renderAsco2026);
+  ["#asco26-cancer", "#asco26-session", "#asco26-status"].forEach(selector => {
+    $(selector).addEventListener("change", renderAsco2026);
+  });
+  $("#asco26-reset").addEventListener("click", () => {
+    ["#asco26-query", "#asco26-cancer", "#asco26-session", "#asco26-status"].forEach(selector => {
+      $(selector).value = "";
+    });
+    renderAsco2026();
+    $("#asco26-query").focus();
+  });
+}
+
 function showView(view) {
   state.view = view;
   $$(".view").forEach(el => el.classList.toggle("active", el.id === view));
@@ -8472,6 +8968,7 @@ function showView(view) {
   syncPortfolioSearchInputs();
   if (view === "overview") renderPortfolio();
   if (view === "archive") renderArchive();
+  if (view === "asco2026") renderAsco2026();
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
@@ -8691,6 +9188,7 @@ function init() {
   renderWatchlist();
   $("#rating-guide").innerHTML = ratings.map(([title, text]) => `<div class="rating-item"><h3>${title}</h3><p>${text}</p></div>`).join("");
   bindEvents();
+  bindAsco2026();
   enableAutomaticReleaseRefresh();
 }
 

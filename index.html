@@ -7,7 +7,7 @@
   <link rel="icon" href="oncread_favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="oncread_favicon.svg">
   <title>OncRead - Onco updates made easy</title>
-  <link rel="stylesheet" href="styles.css?v=20261216-bed7aa0">
+  <link rel="stylesheet" href="styles.css?v=20261217-4e1b14f">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -40,11 +40,14 @@
         <button class="nav-item" data-view="followup">
           <span class="nav-icon">06</span><span>ASCO 2025 follow-up</span>
         </button>
+        <button class="nav-item" data-view="asco2026">
+          <span class="nav-icon">07</span><span>ASCO 2026 follow-up</span>
+        </button>
         <button class="nav-item" data-view="watchlist">
-          <span class="nav-icon">07</span><span>Watchlist & systems</span>
+          <span class="nav-icon">08</span><span>Watchlist & systems</span>
         </button>
         <button class="nav-item" data-view="archive">
-          <span class="nav-icon">08</span><span>Newsletters & headlines</span>
+          <span class="nav-icon">09</span><span>Newsletters & headlines</span>
         </button>
       </nav>
 
@@ -52,7 +55,7 @@
         <span class="status-dot"></span>
         <div>
           <strong>Research snapshot</strong>
-          <p id="sidebar-prepared-date">December 16 Morning Edition</p>
+          <p id="sidebar-prepared-date">December 17 Morning Edition</p>
         </div>
       </div>
       <a class="report-link" href="ASCO_2026_Advances_Impact_Assessment.docx">Open detailed report</a>
@@ -78,8 +81,8 @@
         <div class="briefing-hero">
           <div class="briefing-hero-copy">
             <p class="eyebrow light">Morning briefing</p>
-            <h3 id="briefing-headline">FDA approves Galleri as an add-on screening test; mortality benefit remains unproven</h3>
-            <p id="briefing-summary">The first US multi-cancer detection approval creates a prescription screening option, but detection accuracy and a favorable regulatory decision are not proof that screening saves lives.</p>
+            <h3 id="briefing-headline">AIIMS Kalyani opens 30-bed medical oncology and haematology ward</h3>
+            <p id="briefing-summary">Adds a public inpatient referral option in West Bengal. It does not by itself establish shorter waits or access to individual medicines.</p>
             <div id="briefing-tag-row" class="briefing-tag-row"><span class="briefing-tag"><strong>Live edition</strong>20 July 2026</span><span class="briefing-tag"><strong>Lead headline</strong>Gedatolisib + Fulvestrant</span><span class="briefing-tag"><strong>Decision line</strong>Camizestrant + CDK4/6 inhibitor</span><span class="briefing-tag"><strong>Caution line</strong>Galleri screening signal</span></div>
             <div class="briefing-cta-row">
               <button id="briefing-primary-action" class="button primary" type="button">Read Dossier</button>
@@ -88,7 +91,7 @@
           </div>
           <div class="briefing-pulse">
             <span class="briefing-pulse-label">Live briefing pulse</span>
-            <strong id="briefing-date-label">December 16 Morning Edition</strong>
+            <strong id="briefing-date-label">December 17 Morning Edition</strong>
             <p id="briefing-pulse-summary">Review the lead development, regulatory decision points, and evidence limitations shaping oncology care.</p>
             <div id="briefing-pulse-list" class="briefing-pulse-list"></div>
           </div>
@@ -373,6 +376,32 @@
         </div>
       </section>
 
+      <section id="asco2026" class="view" aria-labelledby="view-title">
+        <header class="asco26-header">
+          <p class="eyebrow">29 May-2 June 2026 · Chicago · Reviewed through 17 December 2026</p>
+          <h2>ASCO 2026</h2>
+          <p>All five Annual Meeting plenary studies, selected additional presentations, and ASCO GU follow-up.</p>
+          <a class="source-link" href="https://www.asco.org/annual-meeting/search?contentKey=ANNUAL%3AMEETING&amp;contentKeyYear=2026" target="_blank" rel="noreferrer">Full ASCO abstract library</a>
+        </header>
+        <div class="filter-bar asco26-filters">
+          <label>Search
+            <input id="asco26-query" type="search" placeholder="Molecule, brand, trial or abstract">
+          </label>
+          <label>Cancer type
+            <select id="asco26-cancer"><option value="">All cancer types</option></select>
+          </label>
+          <label>Session
+            <select id="asco26-session"><option value="">All sessions</option><option value="plenary">Annual Meeting plenary</option><option value="other">Other Annual Meeting</option><option value="symposium">ASCO GU Symposium</option></select>
+          </label>
+          <label>Status
+            <select id="asco26-status"><option value="">All statuses</option><option>Approved for this use</option><option>Research follow-up</option></select>
+          </label>
+          <button id="asco26-reset" class="button secondary" type="button">Reset</button>
+        </div>
+        <p id="asco26-count" class="microcopy" aria-live="polite"></p>
+        <div id="asco26-register" class="asco26-register"></div>
+      </section>
+
       <section id="followup" class="view" aria-labelledby="view-title">
         <div class="followup-hero">
           <div>
@@ -568,10 +597,27 @@
 
   <script id="initial-edition-archive" type="application/json">
 {
-  "generatedAt": "2026-12-16T01:48:46.422Z",
-  "currentEditionId": "2026-12-16",
-  "currentEditionLabel": "16 December 2026",
+  "generatedAt": "2026-12-17T03:23:26.854Z",
+  "currentEditionId": "2026-12-17",
+  "currentEditionLabel": "17 December 2026",
   "editions": [
+    {
+      "id": "2026-12-17",
+      "editionLabel": "17 December 2026",
+      "preparedLabel": "December 17 Morning Edition",
+      "monthKey": "2026-12",
+      "monthLabel": "December 2026",
+      "summary": "Adds a public inpatient referral option in West Bengal. It does not by itself establish shorter waits or access to individual medicines.",
+      "file": "/data/editions/2026-12-17.json",
+      "metrics": {
+        "insights": 4,
+        "treatments": 38,
+        "followupApprovals": 8,
+        "indiaMarketed": 4,
+        "watchlistSignals": 200,
+        "verifiedRecords": 249
+      }
+    },
     {
       "id": "2026-12-16",
       "editionLabel": "16 December 2026",
@@ -2651,28 +2697,35 @@
     {
       "monthKey": "2026-12",
       "monthLabel": "December 2026",
-      "leadEditionId": "2026-12-16",
+      "leadEditionId": "2026-12-17",
       "highlights": [
         {
-          "editionId": "2026-12-16",
-          "editionLabel": "16 December 2026",
-          "tag": "FDA-approved adjunct; UK randomized primary endpoint negative",
-          "title": "FDA approves Galleri as an add-on screening test; mortality benefit remains unproven",
-          "summary": "The first US multi-cancer detection approval creates a prescription screening option, but detection accuracy and a favorable regulatory decision are not proof that screening saves lives."
+          "editionId": "2026-12-17",
+          "editionLabel": "17 December 2026",
+          "tag": "Government-confirmed inpatient opening",
+          "title": "AIIMS Kalyani opens 30-bed medical oncology and haematology ward",
+          "summary": "Adds a public inpatient referral option in West Bengal. It does not by itself establish shorter waits or access to individual medicines."
         },
         {
-          "editionId": "2026-12-16",
-          "editionLabel": "16 December 2026",
+          "editionId": "2026-12-17",
+          "editionLabel": "17 December 2026",
           "tag": "Latest verified approval",
           "title": "Bezuclastinib + Sunitinib After Imatinib-Treated Advanced GIST",
           "summary": "FDA approval and US launch 24 November 2026"
         },
         {
-          "editionId": "2026-12-16",
-          "editionLabel": "16 December 2026",
+          "editionId": "2026-12-17",
+          "editionLabel": "17 December 2026",
           "tag": "Highest-impact treatment pool",
           "title": "Dostarlimab for dMMR/MSI-H Locally Advanced Rectal Cancer",
           "summary": "FDA granted accelerated approval to dostarlimab for adults with previously untreated Stage II/III dMMR or MSI-H locally advanced rectal cancer. Patients with a clinical complete response can enter intensive non-operative surveillance, creating an approved immunotherapy-first organ-preservation pathway while confirmatory clinical benefit remains required."
+        },
+        {
+          "editionId": "2026-12-17",
+          "editionLabel": "17 December 2026",
+          "tag": "FDA-approved adjunct; UK randomized primary endpoint negative",
+          "title": "FDA approves Galleri as an add-on screening test; mortality benefit remains unproven",
+          "summary": "The first US multi-cancer detection approval creates a prescription screening option, but detection accuracy and a favorable regulatory decision are not proof that screening saves lives."
         },
         {
           "editionId": "2026-12-16",
@@ -2682,15 +2735,8 @@
           "summary": "The first US multi-cancer detection approval creates a prescription screening option, but detection accuracy and a favorable regulatory decision are not proof that screening saves lives."
         },
         {
-          "editionId": "2026-12-15",
-          "editionLabel": "15 December 2026",
-          "tag": "Conference-only retrospective cohort; center-specific cost analysis",
-          "title": "Outpatient cilta-cel reduced early resource use at one center, but most patients were admitted",
-          "summary": "Separates outpatient initiation from avoidance of admission and puts caregiver and bed capacity into the decision."
-        },
-        {
-          "editionId": "2026-12-15",
-          "editionLabel": "15 December 2026",
+          "editionId": "2026-12-16",
+          "editionLabel": "16 December 2026",
           "tag": "Latest verified approval",
           "title": "Bezuclastinib + Sunitinib After Imatinib-Treated Advanced GIST",
           "summary": "FDA approval and US launch 24 November 2026"
@@ -2996,26 +3042,26 @@
 </script>
   <script id="initial-current-edition" type="application/json">
 {
-  "id": "2026-12-16",
-  "editionLabel": "16 December 2026",
-  "preparedLabel": "December 16 Morning Edition",
+  "id": "2026-12-17",
+  "editionLabel": "17 December 2026",
+  "preparedLabel": "December 17 Morning Edition",
   "monthKey": "2026-12",
   "monthLabel": "December 2026",
-  "summary": "The first US multi-cancer detection approval creates a prescription screening option, but detection accuracy and a favorable regulatory decision are not proof that screening saves lives.",
+  "summary": "Adds a public inpatient referral option in West Bengal. It does not by itself establish shorter waits or access to individual medicines.",
   "provenance": "Generated from the current working tree.",
   "metrics": {
     "insights": 4,
     "treatments": 38,
     "followupApprovals": 8,
     "indiaMarketed": 4,
-    "watchlistSignals": 195,
-    "verifiedRecords": 244
+    "watchlistSignals": 200,
+    "verifiedRecords": 249
   },
   "headlines": [
     {
-      "tag": "FDA-approved adjunct; UK randomized primary endpoint negative",
-      "title": "FDA approves Galleri as an add-on screening test; mortality benefit remains unproven",
-      "summary": "The first US multi-cancer detection approval creates a prescription screening option, but detection accuracy and a favorable regulatory decision are not proof that screening saves lives."
+      "tag": "Government-confirmed inpatient opening",
+      "title": "AIIMS Kalyani opens 30-bed medical oncology and haematology ward",
+      "summary": "Adds a public inpatient referral option in West Bengal. It does not by itself establish shorter waits or access to individual medicines."
     },
     {
       "tag": "Latest verified approval",
@@ -3068,14 +3114,14 @@
       "route": {
         "view": "watchlist",
         "kind": "watchlist",
-        "targetId": "vinblastine-us-supply-dec-2026"
+        "targetId": "aiims-kalyani-oncology-ward-dec26"
       },
-      "title": "U.S. vinblastine shortage persists; supplier estimates January release",
-      "subtitle": "Dated ASHP supply update; not a new shortage",
+      "title": "AIIMS Kalyani opens 30-bed medical oncology and haematology ward",
+      "subtitle": "Government-confirmed inpatient opening",
       "date": 0
     }
   ],
-  "sourceCount": 244,
+  "sourceCount": 249,
   "routeSummary": {
     "approval": {
       "route": {
@@ -3090,6 +3136,6 @@
   }
 }
 </script>
-  <script src="app.js?v=20261216-bed7aa0"></script>
+  <script src="app.js?v=20261217-4e1b14f"></script>
 </body>
 </html>
