@@ -7244,7 +7244,9 @@ const state = {
   editionArchive: initialEditionArchive,
   editionDetails: initialCurrentEdition?.id ? { [initialCurrentEdition.id]: initialCurrentEdition } : {},
   activeEditionId: initialEditionArchive?.currentEditionId || initialCurrentEdition?.id || "",
-  archiveMonth: ""
+  archiveMonth: "",
+  archiveMode: "news",
+  archiveErrorEdition: ""
 };
 
 const MONTH_NAMES = [
@@ -7705,12 +7707,6 @@ function currentEditionSummary() {
   return archive.editions.find(item => item.id === archive.currentEditionId) || archive.editions[0] || null;
 }
 
-function morningEditionLabel(editionId) {
-  const [year, month, day] = editionId.split("-").map(Number);
-  if (!year || !month || !day) return "Current morning edition";
-  return `${MONTH_NAMES[month - 1]} ${day} Morning Edition`;
-}
-
 function parseDashboardDate(dateValue) {
   const isoMatch = String(dateValue).match(/^(\d{4})-(\d{2})-(\d{2})$/);
   if (isoMatch) return new Date(Date.UTC(Number(isoMatch[1]), Number(isoMatch[2]) - 1, Number(isoMatch[3])));
@@ -7822,7 +7818,6 @@ function renderCurrentEditionPreview() {
 }
 
 function renderArchiveBrowser(archive) {
-  const monthContainer = $("#archive-months");
   const editionList = $("#archive-edition-list");
   const monthSelect = $("#archive-month-select");
   const months = new Map(archive.editions.map(item => [item.id.slice(0, 7), item.monthLabel]));
@@ -7832,27 +7827,125 @@ function renderArchiveBrowser(archive) {
   monthSelect.value = state.archiveMonth;
 
   const editions = archive.editions.filter(item => item.id.startsWith(state.archiveMonth));
-  const selectedMonth = archive.monthlyHeadlines.find(item => item.monthKey === state.archiveMonth);
   const scroll = editionList.dataset.month === state.archiveMonth ? editionList.scrollTop : 0;
   editionList.dataset.month = state.archiveMonth;
   editionList.innerHTML = editions.map(item => `
-    <a class="archive-edition-card" href="#edition/${item.id}" ${item.id === state.activeEditionId ? 'aria-current="true"' : ""}>
+    <a class="archive-edition-card" href="#edition/${item.id}" ${state.archiveMode === "edition" && item.id === state.activeEditionId ? 'aria-current="true"' : ""}>
       <time datetime="${item.id}">${item.editionLabel}</time>
       ${item.id === archive.currentEditionId ? "<span>Latest</span>" : ""}
     </a>
   `).join("");
   editionList.scrollTop = scroll;
+}
 
-  monthContainer.innerHTML = selectedMonth?.highlights.length ? `
-      <h3>Monthly highlights</h3>
-      <div class="archive-month-list">
-        ${selectedMonth.highlights.map(item => `
-          <a class="archive-month-item" href="${headlineRoute(item.editionId, item.title)}">
-            <strong>${item.title}</strong>
-            <time datetime="${item.editionId}">${formatCompactDate(item.editionId)}</time>
-          </a>
-        `).join("")}
-      </div>` : "";
+function archiveHeadline(item, i, { dated = false, featured = i === 0 } = {}) {
+  const date = item.editionId;
+  return `
+    <a class="archive-headline-item${featured ? " archive-lead" : ""}" href="${headlineRoute(date, item.title)}">
+      <span class="archive-story-number" aria-hidden="true">${String(i + 1).padStart(2, "0")}</span>
+      <div>
+        <span class="archive-story-tag">${item.tag}${dated ? ` <time datetime="${date}">${formatCompactDate(date)}</time>` : ""}</span>
+        <strong>${item.title}</strong>
+        <p>${item.summary}</p>
+      </div>
+      <span class="archive-story-arrow" aria-hidden="true">&#8594;</span>
+    </a>`;
+}
+
+function headlineIdentity(item) {
+  return JSON.stringify([item.title, item.summary].map(value => value.trim().replace(/\s+/g, " ")));
+}
+
+let archiveNewsKey;
+
+function renderArchiveNews(archive) {
+  const key = `${archive.currentEditionId}|${archive.generatedAt || ""}`;
+  if (archiveNewsKey === key) return;
+  archiveNewsKey = key;
+  const news = $("#archive-recent");
+  const dossiers = $("#archive-dossiers");
+  const months = new Map();
+  for (const edition of archive.editions) {
+    const month = edition.id.slice(0, 7);
+    if (!months.has(month)) months.set(month, { label: edition.monthLabel, editions: [] });
+    months.get(month).editions.push(edition);
+  }
+  const recent = (async () => {
+    const headlines = [];
+    const titles = new Set();
+    for (const edition of archive.editions) {
+      let detail;
+      try {
+        detail = await loadArchiveEdition(edition.id);
+      } catch {
+        return { headlines, incomplete: true };
+      }
+      for (const item of detail.headlines) {
+        const title = item.title.trim().toLowerCase();
+        if (titles.has(title)) continue;
+        titles.add(title);
+        headlines.push({ ...item, editionId: edition.id });
+        if (headlines.length === 5) return { headlines };
+      }
+    }
+    return { headlines };
+  })();
+  news.setAttribute("aria-busy", "true");
+  news.textContent = "Loading recent headlines...";
+  recent.then(({ headlines, incomplete }) => {
+    if (archiveNewsKey !== key) return;
+    news.innerHTML = headlines.map((item, i) => archiveHeadline(item, i, { dated: true })).join("")
+      + (incomplete ? '<p class="archive-edition-note">Some recent editions could not be loaded.</p>' : "")
+      + (!headlines.length && !incomplete ? '<p class="archive-edition-note">No recent headlines available.</p>' : "");
+    news.setAttribute("aria-busy", "false");
+  });
+
+  dossiers.innerHTML = [...months].map(([month, group]) => `
+    <details class="archive-month-dossier" data-news-month="${month}">
+      <summary><span>${group.label}</span></summary>
+      <div class="archive-dossier-content archive-headline-list"></div>
+    </details>`).join("");
+  for (const dossier of dossiers.querySelectorAll("details")) {
+    dossier.addEventListener("toggle", async () => {
+      if (!dossier.open || dossier.dataset.loaded || dossier.dataset.loading) return;
+      const content = dossier.querySelector(".archive-dossier-content");
+      const { editions } = months.get(dossier.dataset.newsMonth);
+      dossier.dataset.loading = "true";
+      content.setAttribute("aria-busy", "true");
+      content.textContent = "Loading headlines...";
+      const [results, { headlines }] = await Promise.all([
+        Promise.allSettled(editions.map(item => loadArchiveEdition(item.id))),
+        recent
+      ]);
+      if (!dossier.isConnected) return;
+      const seen = new Set(headlines.map(headlineIdentity));
+      const items = [];
+      let incomplete = false;
+      results.forEach((result, i) => {
+        if (result.status === "rejected") {
+          incomplete = true;
+          return;
+        }
+        for (const item of result.value.headlines) {
+          const identity = headlineIdentity(item);
+          if (seen.has(identity)) continue;
+          seen.add(identity);
+          items.push({ ...item, editionId: editions[i].id });
+        }
+      });
+      content.innerHTML = items.map((item, i) => archiveHeadline(item, i, { dated: true, featured: false })).join("")
+        + (incomplete ? '<p class="archive-edition-note">Some editions could not be loaded. Close and reopen to retry.</p>' : "")
+        + (!items.length && !incomplete ? '<p class="archive-edition-note">No additional headlines this month.</p>' : "")
+        + (items.length > 8 ? '<button type="button" class="text-button archive-dossier-collapse">Collapse month</button>' : "");
+      content.querySelector(".archive-dossier-collapse")?.addEventListener("click", () => {
+        dossier.open = false;
+        dossier.querySelector("summary").focus();
+      });
+      if (!incomplete) dossier.dataset.loaded = "true";
+      delete dossier.dataset.loading;
+      content.setAttribute("aria-busy", "false");
+    });
+  }
 }
 
 function renderArchive() {
@@ -7860,6 +7953,11 @@ function renderArchive() {
   const detail = $("#archive-detail");
   const selectedLabel = $("#archive-selected-label");
   const latestLink = $("#archive-current-edition-label");
+  const showingEdition = state.archiveMode === "edition";
+  $("#archive-news").hidden = showingEdition;
+  $("#archive-recent-link").hidden = !showingEdition;
+  $("#archive-dossiers-jump").hidden = showingEdition;
+  detail.hidden = !showingEdition;
   $("#archive-edition-count").textContent = archive.editions.length;
   latestLink.hidden = !archive.currentEditionId;
   if (archive.currentEditionId) {
@@ -7870,11 +7968,17 @@ function renderArchive() {
     state.activeEditionId = archive.currentEditionId || archive.editions[0]?.id || "";
   }
   renderArchiveBrowser(archive);
+  if (!showingEdition) {
+    if (state.view === "archive") renderArchiveNews(archive);
+    return;
+  }
   const selected = archiveDetail();
   if (!selected) {
-    detail.setAttribute("aria-busy", String(Boolean(state.activeEditionId)));
-    detail.innerHTML = `<div class="empty-state">${state.activeEditionId ? "Loading edition..." : "No editions available."}</div>`;
-    selectedLabel.textContent = state.activeEditionId ? "Loading edition" : "";
+    const failed = state.activeEditionId && state.activeEditionId === state.archiveErrorEdition;
+    const message = failed ? "This edition could not be loaded." : state.activeEditionId ? "Loading edition..." : "No editions available.";
+    detail.setAttribute("aria-busy", String(Boolean(state.activeEditionId && !failed)));
+    detail.innerHTML = `<div class="empty-state">${message}</div>`;
+    selectedLabel.textContent = message;
     return;
   }
 
@@ -7889,16 +7993,7 @@ function renderArchive() {
       ${shareActions(`#edition/${selected.id}`, selected.preparedLabel)}
     </div>
     <div class="archive-headline-list">
-      ${selected.headlines.map((item, i) => `
-        <a class="archive-headline-item${i === 0 ? " archive-lead" : ""}" href="${headlineRoute(selected.id, item.title)}">
-          <span class="archive-story-number" aria-hidden="true">${String(i + 1).padStart(2, "0")}</span>
-          <div>
-            <span class="archive-story-tag">${item.tag}</span>
-            <strong>${item.title}</strong>
-            <p>${item.summary}</p>
-          </div>
-          <span class="archive-story-arrow" aria-hidden="true">&#8594;</span>
-        </a>`).join("")}
+      ${selected.headlines.map((item, i) => archiveHeadline({ ...item, editionId: selected.id }, i)).join("")}
     </div>
     ${selected.headlines.length ? "" : `<p class="archive-edition-note">${selected.summary}</p>`}
     <div class="archive-metric-grid">
@@ -7926,32 +8021,40 @@ function renderArchive() {
   `;
 }
 
+const archiveEditionRequests = new Map();
+
+async function loadArchiveEdition(id) {
+  if (state.editionDetails[id]) return state.editionDetails[id];
+  if (!archiveEditionRequests.has(id)) {
+    const request = fetch(`/data/editions/${id}.json`, { cache: "no-store" }).then(async response => {
+      if (!response.ok) throw new Error(`Edition ${id} not found`);
+      const detail = await response.json();
+      if (detail.id !== id || !Array.isArray(detail.headlines)) throw new Error(`Invalid edition ${id}`);
+      state.editionDetails[id] = detail;
+      return detail;
+    }).finally(() => archiveEditionRequests.delete(id));
+    archiveEditionRequests.set(id, request);
+  }
+  return archiveEditionRequests.get(id);
+}
+
 async function openEdition(id, { select = true } = {}) {
   if (!id) return;
   if (select) {
+    state.archiveMode = "edition";
     state.activeEditionId = id;
     state.archiveMonth = id.slice(0, 7);
+    state.archiveErrorEdition = "";
     renderArchive();
   }
-  if (state.editionDetails[id]) return;
+  let detail;
   try {
-    const response = await fetch(`/data/editions/${id}.json`, { cache: "no-store" });
-    if (!response.ok) throw new Error(`Edition ${id} not found`);
-    state.editionDetails[id] = await response.json();
-  } catch (error) {
-    state.editionDetails[id] = {
-      id,
-      editionLabel: id,
-      monthLabel: id.slice(0, 7),
-      preparedLabel: morningEditionLabel(id),
-      summary: "This edition could not be loaded from the static archive.",
-      provenance: "Archive fetch failed.",
-      metrics: { verifiedRecords: 0, treatments: 0, followupApprovals: 0, watchlistSignals: 0 },
-      headlines: [],
-      spotlight: []
-    };
+    detail = await loadArchiveEdition(id);
+  } catch {
+    if (select && state.activeEditionId === id) state.archiveErrorEdition = id;
   }
-  renderArchive();
+  if (select && state.activeEditionId === id && state.archiveMode === "edition") renderArchive();
+  return detail;
 }
 
 async function hydrateEditionArchive() {
@@ -7961,6 +8064,7 @@ async function hydrateEditionArchive() {
     state.editionArchive = await response.json();
     renderMonthlyHeadlinesPreview();
     await openEdition(state.editionArchive.currentEditionId || state.editionArchive.editions[0]?.id || "", { select: false });
+    renderArchive();
     renderInsights();
   } catch (error) {
     renderMonthlyHeadlinesPreview();
@@ -8056,15 +8160,15 @@ async function openSharedRoute() {
   if (routedDialog?.open) routedDialog.close();
   routedDialog = null;
   const [kind, id, slug] = hash.slice(1).split("/");
-  if (kind === "headline" || kind === "edition") {
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(id) || !archiveIndex().editions.some(item => item.id === id)) return;
+  if (kind === "news") {
+    state.archiveMode = "news";
     showView("archive");
-    await openEdition(id);
+  } else if (kind === "headline" || kind === "edition") {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(id) || !archiveIndex().editions.some(item => item.id === id)) return;
+    if (kind === "edition" || state.view !== "archive") showView("archive");
+    const edition = await openEdition(id, { select: kind === "edition" });
     if (window.location.hash !== hash || kind === "edition") return;
-    const edition = state.editionDetails[id];
-    const headline = edition?.headlines.find(item => headlineRoute(id, item.title) === hash)
-      || archiveIndex().monthlyHeadlines.flatMap(month => month.highlights)
-        .find(item => item.editionId === id && headlineRoute(id, item.title) === hash);
+    const headline = edition?.headlines.find(item => headlineRoute(id, item.title) === hash);
     const dossier = headline && headlineDossier(headline);
     $("#headline-content").innerHTML = headline ? `
       <div class="dossier-summary">
@@ -9148,6 +9252,11 @@ function handlePortfolioSearchChange(value) {
 }
 
 function bindEvents() {
+  $("#archive-dossiers-jump").addEventListener("click", () => {
+    const title = $("#archive-dossiers-title");
+    title.focus({ preventScroll: true });
+    title.scrollIntoView({ block: "start", behavior: "instant" });
+  });
   $("#archive-browse-jump").addEventListener("click", () => {
     const picker = $("#archive-month-select");
     picker.focus({ preventScroll: true });
@@ -9164,7 +9273,9 @@ function bindEvents() {
     delete event.target.dataset.routedHash;
     if (window.location.hash === hash) {
       const url = new URL(window.location.href);
-      url.hash = hash.startsWith("#headline/") ? `edition/${hash.split("/")[1]}` : "";
+      url.hash = hash.startsWith("#headline/")
+        ? state.archiveMode === "edition" ? `edition/${state.activeEditionId}` : "news"
+        : "";
       window.history.replaceState(null, "", url);
     }
   }, true);
@@ -9221,7 +9332,10 @@ function bindEvents() {
       openPortfolioRoute(portfolioOpen.dataset.portfolioOpen);
       return;
     }
-    if (viewButton) showView(viewButton.dataset.view);
+    if (viewButton?.dataset.view === "archive") {
+      if (window.location.hash === "#news") openSharedRoute();
+      else window.location.hash = "news";
+    } else if (viewButton) showView(viewButton.dataset.view);
     if (goButton) showView(goButton.dataset.goView);
     if (detailButton) openDetail(detailButton.dataset.detail);
     if (compareButton) toggleCompare(compareButton.dataset.compare);

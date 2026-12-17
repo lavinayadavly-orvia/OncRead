@@ -2,6 +2,8 @@
 
 ## 2026-12-17 - India Inpatient Capacity, Pathology Standards and Cancer Care Follow-up
 
+- Made the news index lead with five recent headlines and placed the remaining archived stories in collapsible monthly dossiers. Repeated title-and-summary pairs are shown once per month, and dated editions, evidence links and sharing remain available.
+
 - Put the selected newsletter and lead headline first, reduced archive browsing to a month picker and date list, and added responsive reading layouts and reduced-motion support. No evidence content or share routes changed.
 
 - Added public share URLs for headlines with the actual archived title and short summary in server-rendered WhatsApp preview metadata. The same URLs work with Copy link and open the exact headline; existing dashboard permalinks still work.

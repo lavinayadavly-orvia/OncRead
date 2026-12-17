@@ -7,7 +7,7 @@
   <link rel="icon" href="oncread_favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="oncread_favicon.svg">
   <title>OncRead - Onco updates made easy</title>
-  <link rel="stylesheet" href="styles.css?v=20261217-archive-layout">
+  <link rel="stylesheet" href="styles.css?v=20261217-monthly-dossiers">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -179,13 +179,23 @@
           </div>
           <div class="archive-masthead-meta">
             <span><strong id="archive-edition-count">0</strong> editions</span>
+            <a id="archive-recent-link" href="#news" hidden>Recent headlines</a>
             <a id="archive-current-edition-label" href="#edition/2026-12-17">Latest edition</a>
+            <button id="archive-dossiers-jump" class="text-button" type="button">Monthly dossiers</button>
             <button id="archive-browse-jump" class="text-button" type="button">Browse dates</button>
           </div>
         </header>
         <div class="archive-layout">
-          <article aria-label="Selected edition" class="archive-reading">
-            <div id="archive-detail" class="archive-detail" aria-busy="false"></div>
+          <article class="archive-reading">
+            <div id="archive-news">
+              <h3 class="archive-news-title">Recent headlines</h3>
+              <div id="archive-recent" class="archive-headline-list" aria-busy="true"></div>
+              <section class="archive-dossiers" aria-labelledby="archive-dossiers-title">
+                <h3 id="archive-dossiers-title" class="archive-news-title" tabindex="-1">Monthly news dossiers</h3>
+                <div id="archive-dossiers"></div>
+              </section>
+            </div>
+            <div id="archive-detail" class="archive-detail" aria-busy="false" hidden></div>
             <span id="archive-selected-label" class="sr-only" role="status"></span>
           </article>
           <aside class="archive-browser" aria-label="Browse oncology briefings">
@@ -193,7 +203,6 @@
             <label class="archive-month-label" for="archive-month-select">Month</label>
             <select id="archive-month-select"></select>
             <div id="archive-edition-list" class="archive-edition-list"></div>
-            <div id="archive-months" class="archive-months"></div>
           </aside>
         </div>
       </section>
@@ -3119,6 +3128,6 @@
   }
 }
 </script>
-  <script src="app.js?v=20261217-archive-layout"></script>
+  <script src="app.js?v=20261217-monthly-dossiers"></script>
 </body>
 </html>
