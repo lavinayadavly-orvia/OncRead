@@ -7,7 +7,7 @@
   <link rel="icon" href="oncread_favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="oncread_favicon.svg">
   <title>OncRead - Onco updates made easy</title>
-  <link rel="stylesheet" href="styles.css?v=20261217-headline-links">
+  <link rel="stylesheet" href="styles.css?v=20261217-archive-layout">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -172,51 +172,29 @@
       </section>
 
       <section id="archive" class="view" aria-labelledby="view-title">
-        <div class="archive-hero">
+        <header class="archive-masthead">
           <div>
-            <p class="eyebrow light">Edition archive</p>
-            <h3>Retain every verified weekly state as a dated newsletter, not a disappearing overwrite.</h3>
-            <p>Reopen any dated edition from 15 June 2026 onward and see the summary, headlines, and spotlight items exactly as they appeared that week.</p>
+            <p class="eyebrow">OncRead archive</p>
+            <h3>Oncology briefings</h3>
           </div>
-          <div class="followup-stamp archive-stamp">
-            <strong id="archive-edition-count">0</strong><span>newsletter editions</span>
-            <small>Monthly headlines plus dated weekly states</small>
+          <div class="archive-masthead-meta">
+            <span><strong id="archive-edition-count">0</strong> editions</span>
+            <a id="archive-current-edition-label" href="#edition/2026-12-17">Latest edition</a>
+            <button id="archive-browse-jump" class="text-button" type="button">Browse dates</button>
           </div>
-        </div>
-
-        <div class="dashboard-grid">
-          <article class="panel span-4">
-            <div class="panel-heading">
-              <div>
-                <p class="eyebrow">Monthly rollup</p>
-                <h3>Headlines of the month</h3>
-              </div>
-              <span class="microcopy">Aggregated from dated editions</span>
-            </div>
-            <div id="archive-months" class="archive-months"></div>
+        </header>
+        <div class="archive-layout">
+          <article aria-label="Selected edition" class="archive-reading">
+            <div id="archive-detail" class="archive-detail" aria-busy="false"></div>
+            <span id="archive-selected-label" class="sr-only" role="status"></span>
           </article>
-
-          <article class="panel span-8">
-            <div class="panel-heading">
-              <div>
-                <p class="eyebrow">Weekly archive</p>
-                <h3>Open a past newsletter edition</h3>
-              </div>
-              <span class="microcopy"><strong id="archive-current-edition-label">Current edition</strong></span>
-            </div>
+          <aside class="archive-browser" aria-label="Browse oncology briefings">
+            <h3>Browse editions</h3>
+            <label class="archive-month-label" for="archive-month-select">Month</label>
+            <select id="archive-month-select"></select>
             <div id="archive-edition-list" class="archive-edition-list"></div>
-          </article>
-
-          <article class="panel span-12">
-            <div class="panel-heading">
-              <div>
-                <p class="eyebrow">Selected edition</p>
-                <h3>Weekly newsletter detail</h3>
-              </div>
-              <span id="archive-selected-label" class="microcopy">Choose an edition to open its archived summary</span>
-            </div>
-            <div id="archive-detail" class="archive-detail"></div>
-          </article>
+            <div id="archive-months" class="archive-months"></div>
+          </aside>
         </div>
       </section>
 
@@ -3141,6 +3119,6 @@
   }
 }
 </script>
-  <script src="app.js?v=20261217-headline-previews"></script>
+  <script src="app.js?v=20261217-archive-layout"></script>
 </body>
 </html>

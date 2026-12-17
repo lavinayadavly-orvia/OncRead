@@ -2,6 +2,8 @@
 
 ## 2026-12-17 - India Inpatient Capacity, Pathology Standards and Cancer Care Follow-up
 
+- Put the selected newsletter and lead headline first, reduced archive browsing to a month picker and date list, and added responsive reading layouts and reduced-motion support. No evidence content or share routes changed.
+
 - Added public share URLs for headlines with the actual archived title and short summary in server-rendered WhatsApp preview metadata. The same URLs work with Copy link and open the exact headline; existing dashboard permalinks still work.
 
 - Made briefing and archive headlines open dated, linkable summaries with a current dossier link where available. Added WhatsApp and copy-link actions to headlines, editions, evidence dossiers, and ASCO 2026 presentations without re-enabling page-text copying.

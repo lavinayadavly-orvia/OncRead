@@ -7243,7 +7243,8 @@ const state = {
   backendSourceSummary: null,
   editionArchive: initialEditionArchive,
   editionDetails: initialCurrentEdition?.id ? { [initialCurrentEdition.id]: initialCurrentEdition } : {},
-  activeEditionId: initialEditionArchive?.currentEditionId || initialCurrentEdition?.id || ""
+  activeEditionId: initialEditionArchive?.currentEditionId || initialCurrentEdition?.id || "",
+  archiveMonth: ""
 };
 
 const MONTH_NAMES = [
@@ -7820,115 +7821,95 @@ function renderCurrentEditionPreview() {
   `;
 }
 
-function renderArchive() {
-  const archive = archiveIndex();
-  $("#archive-edition-count").textContent = archive.editions.length;
-  $("#archive-current-edition-label").textContent = archive.currentEditionLabel
-    ? `Current edition · ${archive.currentEditionLabel}`
-    : "Current edition";
-
+function renderArchiveBrowser(archive) {
   const monthContainer = $("#archive-months");
   const editionList = $("#archive-edition-list");
-  const detail = $("#archive-detail");
-  const selectedLabel = $("#archive-selected-label");
+  const monthSelect = $("#archive-month-select");
+  const months = new Map(archive.editions.map(item => [item.id.slice(0, 7), item.monthLabel]));
+  if (!months.has(state.archiveMonth)) state.archiveMonth = state.activeEditionId.slice(0, 7);
+  monthSelect.replaceChildren(...[...months].map(([value, label]) => new Option(label, value)));
+  monthSelect.disabled = !months.size;
+  monthSelect.value = state.archiveMonth;
 
-  if (!archive.editions.length) {
-    monthContainer.innerHTML = `<div class="empty-state"><strong>No newsletter archive available.</strong><br>Run the edition build to generate monthly headlines and weekly snapshots.</div>`;
-    editionList.innerHTML = "";
-    detail.innerHTML = `<div class="empty-state"><strong>No edition selected.</strong><br>Archive details will appear here once editions are available.</div>`;
-    selectedLabel.textContent = "Choose an edition to open its archived summary";
-    return;
-  }
+  const editions = archive.editions.filter(item => item.id.startsWith(state.archiveMonth));
+  const selectedMonth = archive.monthlyHeadlines.find(item => item.monthKey === state.archiveMonth);
+  const scroll = editionList.dataset.month === state.archiveMonth ? editionList.scrollTop : 0;
+  editionList.dataset.month = state.archiveMonth;
+  editionList.innerHTML = editions.map(item => `
+    <a class="archive-edition-card" href="#edition/${item.id}" ${item.id === state.activeEditionId ? 'aria-current="true"' : ""}>
+      <time datetime="${item.id}">${item.editionLabel}</time>
+      ${item.id === archive.currentEditionId ? "<span>Latest</span>" : ""}
+    </a>
+  `).join("");
+  editionList.scrollTop = scroll;
 
-  if (!state.activeEditionId || !archive.editions.find(item => item.id === state.activeEditionId)) {
-    state.activeEditionId = archive.currentEditionId || archive.editions[0].id;
-  }
-
-  monthContainer.innerHTML = archive.monthlyHeadlines.map(month => `
-    <div class="archive-month-card">
-      <div class="archive-month-header">
-        <strong>${month.monthLabel}</strong>
-        <span>${month.highlights.length} headlines</span>
-      </div>
+  monthContainer.innerHTML = selectedMonth?.highlights.length ? `
+      <h3>Monthly highlights</h3>
       <div class="archive-month-list">
-        ${month.highlights.slice(0, 4).map(item => `
+        ${selectedMonth.highlights.map(item => `
           <a class="archive-month-item" href="${headlineRoute(item.editionId, item.title)}">
-            <span>${item.tag}</span>
             <strong>${item.title}</strong>
-            <p>${item.editionLabel}</p>
+            <time datetime="${item.editionId}">${formatCompactDate(item.editionId)}</time>
           </a>
         `).join("")}
-      </div>
-    </div>
-  `).join("");
+      </div>` : "";
+}
 
-  editionList.innerHTML = archive.editions.map(item => `
-    <button class="archive-edition-card ${item.id === state.activeEditionId ? "active" : ""}" data-edition-select="${item.id}">
-      <div class="archive-edition-top">
-        <span>${item.editionLabel}</span>
-        <em>${item.id === archive.currentEditionId ? "Current" : "Archived"}</em>
-      </div>
-      <strong>${item.summary}</strong>
-      <div class="archive-edition-meta">
-        ${metricLine("Treatments", item.metrics.treatments)}
-        ${metricLine("Approvals", item.metrics.followupApprovals)}
-        ${metricLine("Watchlist", item.metrics.watchlistSignals)}
-      </div>
-    </button>
-  `).join("");
-
+function renderArchive() {
+  const archive = archiveIndex();
+  const detail = $("#archive-detail");
+  const selectedLabel = $("#archive-selected-label");
+  const latestLink = $("#archive-current-edition-label");
+  $("#archive-edition-count").textContent = archive.editions.length;
+  latestLink.hidden = !archive.currentEditionId;
+  if (archive.currentEditionId) {
+    latestLink.href = `#edition/${archive.currentEditionId}`;
+    latestLink.textContent = `Latest: ${formatCompactDate(archive.currentEditionId)}`;
+  }
+  if (!archive.editions.some(item => item.id === state.activeEditionId)) {
+    state.activeEditionId = archive.currentEditionId || archive.editions[0]?.id || "";
+  }
+  renderArchiveBrowser(archive);
   const selected = archiveDetail();
   if (!selected) {
-    detail.innerHTML = `<div class="empty-state"><strong>Edition detail is loading.</strong><br>The archived newsletter view will appear here once the edition file is available.</div>`;
-    selectedLabel.textContent = "Loading edition";
+    detail.setAttribute("aria-busy", String(Boolean(state.activeEditionId)));
+    detail.innerHTML = `<div class="empty-state">${state.activeEditionId ? "Loading edition..." : "No editions available."}</div>`;
+    selectedLabel.textContent = state.activeEditionId ? "Loading edition" : "";
     return;
   }
 
-  selectedLabel.textContent = `${selected.editionLabel} · archived weekly newsletter`;
+  const changed = detail.dataset.edition !== selected.id;
+  detail.dataset.edition = selected.id;
+  detail.setAttribute("aria-busy", "false");
+  selectedLabel.textContent = `${selected.editionLabel} edition`;
   detail.innerHTML = `
-    <div class="archive-detail-hero">
-      <div>
-        <p class="eyebrow">${selected.monthLabel}</p>
-        <h3>${selected.editionLabel}</h3>
-        <p>${selected.summary}</p>
-      </div>
-      <div class="archive-detail-stamp">
-        <strong>${selected.preparedLabel}</strong>
-        <small>${selected.provenance}</small>
-      </div>
+    <div class="archive-issue${changed ? " archive-issue-enter" : ""}">
+    <div class="archive-issue-header">
+      <h3 id="archive-issue-heading" tabindex="-1">${selected.preparedLabel}</h3>
+      ${shareActions(`#edition/${selected.id}`, selected.preparedLabel)}
     </div>
-    ${shareActions(`#edition/${selected.id}`, selected.preparedLabel)}
+    <div class="archive-headline-list">
+      ${selected.headlines.map((item, i) => `
+        <a class="archive-headline-item${i === 0 ? " archive-lead" : ""}" href="${headlineRoute(selected.id, item.title)}">
+          <span class="archive-story-number" aria-hidden="true">${String(i + 1).padStart(2, "0")}</span>
+          <div>
+            <span class="archive-story-tag">${item.tag}</span>
+            <strong>${item.title}</strong>
+            <p>${item.summary}</p>
+          </div>
+          <span class="archive-story-arrow" aria-hidden="true">&#8594;</span>
+        </a>`).join("")}
+    </div>
+    ${selected.headlines.length ? "" : `<p class="archive-edition-note">${selected.summary}</p>`}
     <div class="archive-metric-grid">
       ${metricLine("Verified records", selected.metrics.verifiedRecords)}
-      ${metricLine("Treatment dossiers", selected.metrics.treatments)}
-      ${metricLine("Approved follow-up programs", selected.metrics.followupApprovals)}
-      ${metricLine("Watchlist signals", selected.metrics.watchlistSignals)}
+      ${metricLine("Treatments", selected.metrics.treatments)}
+      ${metricLine("Follow-up approvals", selected.metrics.followupApprovals)}
+      ${metricLine("Watchlist", selected.metrics.watchlistSignals)}
     </div>
-    <div class="dashboard-grid archive-detail-grid">
-      <article class="panel span-6 archive-inner-panel">
-        <div class="panel-heading">
-          <div>
-            <p class="eyebrow">Edition headlines</p>
-            <h3>What defined this weekly state?</h3>
-          </div>
-        </div>
-        <div class="archive-headline-list">
-          ${selected.headlines.map(item => `
-            <a class="archive-headline-item" href="${headlineRoute(selected.id, item.title)}">
-              <span>${item.tag}</span>
-              <strong>${item.title}</strong>
-              <p>${item.summary}</p>
-            </a>
-          `).join("")}
-        </div>
-      </article>
-      <article class="panel span-6 archive-inner-panel">
-        <div class="panel-heading">
-          <div>
-            <p class="eyebrow">Spotlight items</p>
-            <h3>What stood out that week</h3>
-          </div>
-        </div>
+    ${selected.spotlight.length ? `
+      <section class="archive-spotlight">
+        <h4>Evidence spotlight</h4>
         <div class="archive-spotlight-list">
           ${selected.spotlight.map(item => `
             <button class="archive-spotlight-item" data-edition-route-view="${item.route.view}" data-edition-route-kind="${item.route.kind}" data-edition-route-id="${item.route.targetId}">
@@ -7937,7 +7918,10 @@ function renderArchive() {
             </button>
           `).join("")}
         </div>
-      </article>
+      </section>` : ""}
+    ${selected.headlines.length ? `<details class="archive-edition-note">
+      <summary>Edition notes</summary><p>${selected.summary}</p><p>${selected.provenance}</p>
+    </details>` : ""}
     </div>
   `;
 }
@@ -7946,6 +7930,7 @@ async function openEdition(id, { select = true } = {}) {
   if (!id) return;
   if (select) {
     state.activeEditionId = id;
+    state.archiveMonth = id.slice(0, 7);
     renderArchive();
   }
   if (state.editionDetails[id]) return;
@@ -9163,6 +9148,15 @@ function handlePortfolioSearchChange(value) {
 }
 
 function bindEvents() {
+  $("#archive-browse-jump").addEventListener("click", () => {
+    const picker = $("#archive-month-select");
+    picker.focus({ preventScroll: true });
+    picker.scrollIntoView({ block: "center", behavior: "instant" });
+  });
+  $("#archive-month-select").addEventListener("change", event => {
+    state.archiveMonth = event.target.value;
+    renderArchiveBrowser(archiveIndex());
+  });
   window.addEventListener("hashchange", openSharedRoute);
   document.addEventListener("close", event => {
     const hash = event.target.dataset.routedHash;
