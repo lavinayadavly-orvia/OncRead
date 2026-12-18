@@ -1,5 +1,13 @@
 # Dashboard Changelog
 
+## 2026-12-18 - Bladder Diagnostic Follow-up, Colon Cancer Trial, and Oncology Access
+
+- Added SureNet's peer-reviewed observational study and Cancer Nation's descriptive survivorship survey. Represented diagnostic workflow and mental-health referral gaps without implying causal or survival benefit.
+- Added LIBRA's global launch and PEDESTAL's sponsor-reported initiation as investigational Phase III milestones; no clinical effects established. Recorded the longer NANORAY-312 primary-completion estimate without calling it a failure or readout.
+- Recorded Canadian filing acceptance for FYB206 as company-reported, not authorization. Updated the existing Lyrfigtu dossier with US market availability; retained the original FDA approval date and unresolved India access and cost.
+- Added a separate PRT811 plus daraxonrasib development-plan note to the ASCO 2026 RASolute 302 follow-up. No change to the approved monotherapy indication. Included five current developments as edition headlines using the existing view and archive format.
+- Added a watchlist filter value for trial development milestones, keeping protocol launches and operational updates separate from trial evidence and regulatory decisions. No layout, access-control, evidence-rating or Word report changes.
+
 ## 2026-12-17 - India Inpatient Capacity, Pathology Standards and Cancer Care Follow-up
 
 - Made the news index lead with five recent headlines and placed the remaining archived stories in collapsible monthly dossiers. Repeated title-and-summary pairs are shown once per month, and dated editions, evidence links and sharing remain available.

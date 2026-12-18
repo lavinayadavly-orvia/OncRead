@@ -1,8 +1,25 @@
 {
-  "generatedAt": "2026-12-17T03:23:26.854Z",
-  "currentEditionId": "2026-12-17",
-  "currentEditionLabel": "17 December 2026",
+  "generatedAt": "2026-12-18T00:50:25.934Z",
+  "currentEditionId": "2026-12-18",
+  "currentEditionLabel": "18 December 2026",
   "editions": [
+    {
+      "id": "2026-12-18",
+      "editionLabel": "18 December 2026",
+      "preparedLabel": "December 18 Morning Edition",
+      "monthKey": "2026-12",
+      "monthLabel": "December 2026",
+      "summary": "Nurse-led tracking was associated with shorter diagnostic delays after visible blood in urine. Survival benefit and causality were not established.",
+      "file": "/data/editions/2026-12-18.json",
+      "metrics": {
+        "insights": 4,
+        "treatments": 38,
+        "followupApprovals": 8,
+        "indiaMarketed": 4,
+        "watchlistSignals": 206,
+        "verifiedRecords": 255
+      }
+    },
     {
       "id": "2026-12-17",
       "editionLabel": "17 December 2026",
@@ -2099,49 +2116,49 @@
     {
       "monthKey": "2026-12",
       "monthLabel": "December 2026",
-      "leadEditionId": "2026-12-17",
+      "leadEditionId": "2026-12-18",
       "highlights": [
+        {
+          "editionId": "2026-12-18",
+          "editionLabel": "18 December 2026",
+          "tag": "Peer-reviewed observational comparison",
+          "title": "Kaiser study links nurse-led hematuria follow-up to earlier bladder cancer diagnosis",
+          "summary": "Nurse-led tracking was associated with shorter diagnostic delays after visible blood in urine. Survival benefit and causality were not established."
+        },
+        {
+          "editionId": "2026-12-18",
+          "editionLabel": "18 December 2026",
+          "tag": "Company-reported filing acceptance; not approval",
+          "title": "Formycon and Zydus say Canada accepted a pembrolizumab biosimilar filing",
+          "summary": "A proposed biosimilar could expand purchasing options if authorized. Acceptance for review does not establish approval, substitution, price or availability."
+        },
+        {
+          "editionId": "2026-12-18",
+          "editionLabel": "18 December 2026",
+          "tag": "Phase III trial launch; no results",
+          "title": "LIBRA tests AI pathology plus ctDNA to guide chemotherapy after colon cancer surgery",
+          "summary": "A randomized trial will test whether two complementary biomarkers can spare unnecessary chemotherapy without worsening disease-free survival."
+        },
+        {
+          "editionId": "2026-12-18",
+          "editionLabel": "18 December 2026",
+          "tag": "Patient survey; not an intervention trial",
+          "title": "US survivorship survey identifies gaps in mental-health referrals",
+          "summary": "Patients who report needing mental-health support may still miss referrals. The survey does not establish national rates or intervention effects."
+        },
+        {
+          "editionId": "2026-12-18",
+          "editionLabel": "18 December 2026",
+          "tag": "US commercial availability",
+          "title": "Lirafugratinib for FGFR2-Altered Cholangiocarcinoma",
+          "summary": "Elevar announced US specialty-pharmacy availability on 17 December, following the September FDA approval. No new clinical results, official price or India launch were announced."
+        },
         {
           "editionId": "2026-12-17",
           "editionLabel": "17 December 2026",
           "tag": "Government-confirmed inpatient opening",
           "title": "AIIMS Kalyani opens 30-bed medical oncology and haematology ward",
           "summary": "Adds a public inpatient referral option in West Bengal. It does not by itself establish shorter waits or access to individual medicines."
-        },
-        {
-          "editionId": "2026-12-17",
-          "editionLabel": "17 December 2026",
-          "tag": "Latest verified approval",
-          "title": "Bezuclastinib + Sunitinib After Imatinib-Treated Advanced GIST",
-          "summary": "FDA approval and US launch 24 November 2026"
-        },
-        {
-          "editionId": "2026-12-17",
-          "editionLabel": "17 December 2026",
-          "tag": "Highest-impact treatment pool",
-          "title": "Dostarlimab for dMMR/MSI-H Locally Advanced Rectal Cancer",
-          "summary": "FDA granted accelerated approval to dostarlimab for adults with previously untreated Stage II/III dMMR or MSI-H locally advanced rectal cancer. Patients with a clinical complete response can enter intensive non-operative surveillance, creating an approved immunotherapy-first organ-preservation pathway while confirmatory clinical benefit remains required."
-        },
-        {
-          "editionId": "2026-12-17",
-          "editionLabel": "17 December 2026",
-          "tag": "FDA-approved adjunct; UK randomized primary endpoint negative",
-          "title": "FDA approves Galleri as an add-on screening test; mortality benefit remains unproven",
-          "summary": "The first US multi-cancer detection approval creates a prescription screening option, but detection accuracy and a favorable regulatory decision are not proof that screening saves lives."
-        },
-        {
-          "editionId": "2026-12-16",
-          "editionLabel": "16 December 2026",
-          "tag": "FDA-approved adjunct; UK randomized primary endpoint negative",
-          "title": "FDA approves Galleri as an add-on screening test; mortality benefit remains unproven",
-          "summary": "The first US multi-cancer detection approval creates a prescription screening option, but detection accuracy and a favorable regulatory decision are not proof that screening saves lives."
-        },
-        {
-          "editionId": "2026-12-16",
-          "editionLabel": "16 December 2026",
-          "tag": "Latest verified approval",
-          "title": "Bezuclastinib + Sunitinib After Imatinib-Treated Advanced GIST",
-          "summary": "FDA approval and US launch 24 November 2026"
         }
       ]
     },

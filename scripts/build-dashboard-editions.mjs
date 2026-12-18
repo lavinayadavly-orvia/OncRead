@@ -328,7 +328,18 @@ export async function buildDashboardEditions(rootDir) {
   const currentEditionId = changelogEntry.date;
   const currentSeeds = await loadDashboardSeeds(rootDir);
   const existingSnapshots = await loadExistingEditionSnapshots(rootDir);
-  const carryForwardHeadlines = defaultHeadlinesForEdition(currentSeeds);
+  const carryForwardHeadlines = currentEditionId === "2026-12-18" ? [
+    ...["surenet-hematuria-dec26", "fyb206-canada-dec26", "libra-colon-dec26", "cancer-nation-survivorship-dec26"]
+      .map(id => {
+        const item = currentSeeds.watchlistSignals.find(signal => signal.id === id);
+        return { tag: item.statusLabel, title: item.title, summary: item.whyMatters };
+      }),
+    {
+      tag: "US commercial availability",
+      title: "Lirafugratinib for FGFR2-Altered Cholangiocarcinoma",
+      summary: "Elevar announced US specialty-pharmacy availability on 17 December, following the September FDA approval. No new clinical results, official price or India launch were announced."
+    }
+  ] : defaultHeadlinesForEdition(currentSeeds);
   const currentBlueprint = currentEditionId === "2026-07-01"
     ? {
         id: currentEditionId,
