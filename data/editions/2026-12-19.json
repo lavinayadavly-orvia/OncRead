@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-19",
+  "editionLabel": "19 December 2026",
+  "preparedLabel": "December 19 Morning Edition",
+  "monthKey": "2026-12",
+  "monthLabel": "December 2026",
+  "summary": "Japan authorized adjuvant intravenous atezolizumab monotherapy for MRD-positive muscle-invasive bladder cancer on 18 December 2026. The companion test identifies patients with detectable ctDNA after cystectomy. This is a new Japanese indication, not a new trial readout.",
+  "provenance": "Generated from the current working tree.",
+  "metrics": {
+    "insights": 4,
+    "treatments": 39,
+    "followupApprovals": 8,
+    "indiaMarketed": 4,
+    "watchlistSignals": 210,
+    "verifiedRecords": 260
+  },
+  "headlines": [
+    {
+      "tag": "Japan approval; companion test coverage unverified beyond notice",
+      "title": "Japan authorizes ctDNA-guided adjuvant atezolizumab for bladder cancer",
+      "summary": "Japan approved atezolizumab after cystectomy for MRD-positive bladder cancer. Chugai said the required companion diagnostic was not yet covered by Japanese public insurance."
+    },
+    {
+      "tag": "Proposed rule plus pilot; not in force",
+      "title": "FDA proposes new clinical trial responsibilities and selects nine pilot teams",
+      "summary": "The proposal could change how US oncology trials assign oversight and manage data quality. It is not a final rule or a change to evidence requirements today."
+    },
+    {
+      "tag": "Peer-reviewed population-based cohort",
+      "title": "Los Angeles registry study finds persistent disparities in HPV-associated cancers",
+      "summary": "Falling overall incidence can hide gaps in prevention and diagnosis across groups. The local estimates should not be generalized to India."
+    },
+    {
+      "tag": "IARC program update; results pending",
+      "title": "IARC highlights cancer surveillance gaps among migrants in Europe",
+      "summary": "Language, cost and unfamiliar care systems can limit access to prevention, screening and diagnostic follow-up. The project has not yet quantified these gaps."
+    },
+    {
+      "tag": "Sponsor-reported first dosing; no outcomes",
+      "title": "First dosing reported in a Phase I ivonescimab combination trial in MSS colorectal cancer",
+      "summary": "The study examines a new combination for advanced MSS colorectal cancer, where benefit from checkpoint therapy is generally limited. First dosing is not evidence of benefit."
+    }
+  ],
+  "spotlight": [
+    {
+      "route": {
+        "view": "treatments",
+        "kind": "detail",
+        "targetId": "atezolizumab-imvigor011-mibc"
+      },
+      "title": "Japan authorizes ctDNA-guided adjuvant atezolizumab for bladder cancer",
+      "subtitle": "Japan indication approved 18 December 2026; test commercialization and public coverage are separate",
+      "date": 1797552000000
+    },
+    {
+      "route": {
+        "view": "treatments",
+        "kind": "detail",
+        "targetId": "dostarlimab-azur1-rectal-cancer"
+      },
+      "title": "Dostarlimab for dMMR/MSI-H Locally Advanced Rectal Cancer",
+      "subtitle": "Single-arm Phase II; FDA accelerated approval · US accelerated approval; India indication unverified",
+      "date": 0
+    },
+    {
+      "route": {
+        "view": "followup",
+        "kind": "followup",
+        "targetId": "matterhorn"
+      },
+      "title": "Durvalumab + FLOT",
+      "subtitle": "FDA approval · 25 Nov 2025",
+      "date": 0
+    },
+    {
+      "route": {
+        "view": "watchlist",
+        "kind": "watchlist",
+        "targetId": "cancer-radar-iarc-dec26"
+      },
+      "title": "IARC highlights cancer surveillance gaps among migrants in Europe",
+      "subtitle": "IARC program update; results pending",
+      "date": 0
+    }
+  ],
+  "sourceCount": 260,
+  "routeSummary": {
+    "approval": {
+      "route": {
+        "view": "treatments",
+        "kind": "detail",
+        "targetId": "atezolizumab-imvigor011-mibc"
+      },
+      "title": "Japan authorizes ctDNA-guided adjuvant atezolizumab for bladder cancer",
+      "subtitle": "Japan indication approved 18 December 2026; test commercialization and public coverage are separate",
+      "date": 1797552000000
+    }
+  }
+}

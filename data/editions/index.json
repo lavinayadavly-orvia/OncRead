@@ -1,8 +1,25 @@
 {
-  "generatedAt": "2026-12-18T00:50:25.934Z",
-  "currentEditionId": "2026-12-18",
-  "currentEditionLabel": "18 December 2026",
+  "generatedAt": "2026-12-19T00:44:15.948Z",
+  "currentEditionId": "2026-12-19",
+  "currentEditionLabel": "19 December 2026",
   "editions": [
+    {
+      "id": "2026-12-19",
+      "editionLabel": "19 December 2026",
+      "preparedLabel": "December 19 Morning Edition",
+      "monthKey": "2026-12",
+      "monthLabel": "December 2026",
+      "summary": "Japan authorized adjuvant intravenous atezolizumab monotherapy for MRD-positive muscle-invasive bladder cancer on 18 December 2026. The companion test identifies patients with detectable ctDNA after cystectomy. This is a new Japanese indication, not a new trial readout.",
+      "file": "/data/editions/2026-12-19.json",
+      "metrics": {
+        "insights": 4,
+        "treatments": 39,
+        "followupApprovals": 8,
+        "indiaMarketed": 4,
+        "watchlistSignals": 210,
+        "verifiedRecords": 260
+      }
+    },
     {
       "id": "2026-12-18",
       "editionLabel": "18 December 2026",
@@ -2116,49 +2133,49 @@
     {
       "monthKey": "2026-12",
       "monthLabel": "December 2026",
-      "leadEditionId": "2026-12-18",
+      "leadEditionId": "2026-12-19",
       "highlights": [
+        {
+          "editionId": "2026-12-19",
+          "editionLabel": "19 December 2026",
+          "tag": "Japan approval; companion test coverage unverified beyond notice",
+          "title": "Japan authorizes ctDNA-guided adjuvant atezolizumab for bladder cancer",
+          "summary": "Japan approved atezolizumab after cystectomy for MRD-positive bladder cancer. Chugai said the required companion diagnostic was not yet covered by Japanese public insurance."
+        },
+        {
+          "editionId": "2026-12-19",
+          "editionLabel": "19 December 2026",
+          "tag": "Proposed rule plus pilot; not in force",
+          "title": "FDA proposes new clinical trial responsibilities and selects nine pilot teams",
+          "summary": "The proposal could change how US oncology trials assign oversight and manage data quality. It is not a final rule or a change to evidence requirements today."
+        },
+        {
+          "editionId": "2026-12-19",
+          "editionLabel": "19 December 2026",
+          "tag": "Peer-reviewed population-based cohort",
+          "title": "Los Angeles registry study finds persistent disparities in HPV-associated cancers",
+          "summary": "Falling overall incidence can hide gaps in prevention and diagnosis across groups. The local estimates should not be generalized to India."
+        },
+        {
+          "editionId": "2026-12-19",
+          "editionLabel": "19 December 2026",
+          "tag": "IARC program update; results pending",
+          "title": "IARC highlights cancer surveillance gaps among migrants in Europe",
+          "summary": "Language, cost and unfamiliar care systems can limit access to prevention, screening and diagnostic follow-up. The project has not yet quantified these gaps."
+        },
+        {
+          "editionId": "2026-12-19",
+          "editionLabel": "19 December 2026",
+          "tag": "Sponsor-reported first dosing; no outcomes",
+          "title": "First dosing reported in a Phase I ivonescimab combination trial in MSS colorectal cancer",
+          "summary": "The study examines a new combination for advanced MSS colorectal cancer, where benefit from checkpoint therapy is generally limited. First dosing is not evidence of benefit."
+        },
         {
           "editionId": "2026-12-18",
           "editionLabel": "18 December 2026",
           "tag": "Peer-reviewed observational comparison",
           "title": "Kaiser study links nurse-led hematuria follow-up to earlier bladder cancer diagnosis",
           "summary": "Nurse-led tracking was associated with shorter diagnostic delays after visible blood in urine. Survival benefit and causality were not established."
-        },
-        {
-          "editionId": "2026-12-18",
-          "editionLabel": "18 December 2026",
-          "tag": "Company-reported filing acceptance; not approval",
-          "title": "Formycon and Zydus say Canada accepted a pembrolizumab biosimilar filing",
-          "summary": "A proposed biosimilar could expand purchasing options if authorized. Acceptance for review does not establish approval, substitution, price or availability."
-        },
-        {
-          "editionId": "2026-12-18",
-          "editionLabel": "18 December 2026",
-          "tag": "Phase III trial launch; no results",
-          "title": "LIBRA tests AI pathology plus ctDNA to guide chemotherapy after colon cancer surgery",
-          "summary": "A randomized trial will test whether two complementary biomarkers can spare unnecessary chemotherapy without worsening disease-free survival."
-        },
-        {
-          "editionId": "2026-12-18",
-          "editionLabel": "18 December 2026",
-          "tag": "Patient survey; not an intervention trial",
-          "title": "US survivorship survey identifies gaps in mental-health referrals",
-          "summary": "Patients who report needing mental-health support may still miss referrals. The survey does not establish national rates or intervention effects."
-        },
-        {
-          "editionId": "2026-12-18",
-          "editionLabel": "18 December 2026",
-          "tag": "US commercial availability",
-          "title": "Lirafugratinib for FGFR2-Altered Cholangiocarcinoma",
-          "summary": "Elevar announced US specialty-pharmacy availability on 17 December, following the September FDA approval. No new clinical results, official price or India launch were announced."
-        },
-        {
-          "editionId": "2026-12-17",
-          "editionLabel": "17 December 2026",
-          "tag": "Government-confirmed inpatient opening",
-          "title": "AIIMS Kalyani opens 30-bed medical oncology and haematology ward",
-          "summary": "Adds a public inpatient referral option in West Bengal. It does not by itself establish shorter waits or access to individual medicines."
         }
       ]
     },

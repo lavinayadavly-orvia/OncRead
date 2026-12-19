@@ -328,7 +328,17 @@ export async function buildDashboardEditions(rootDir) {
   const currentEditionId = changelogEntry.date;
   const currentSeeds = await loadDashboardSeeds(rootDir);
   const existingSnapshots = await loadExistingEditionSnapshots(rootDir);
-  const carryForwardHeadlines = currentEditionId === "2026-12-18" ? [
+  const carryForwardHeadlines = currentEditionId === "2026-12-19" ? [
+    {
+      tag: "Japan approval; companion test coverage unverified beyond notice",
+      title: currentSeeds.treatments.find(item => item.id === "atezolizumab-imvigor011-mibc").name,
+      summary: "Japan approved atezolizumab after cystectomy for MRD-positive bladder cancer. Chugai said the required companion diagnostic was not yet covered by Japanese public insurance."
+    },
+    ...["fda-trialblazer-proposal-dec26", "hpv-los-angeles-trends-dec26", "cancer-radar-iarc-dec26", "muzastotug-ivonescimab-mss-dec26"].map(id => {
+      const item = currentSeeds.watchlistSignals.find(signal => signal.id === id);
+      return { tag: item.statusLabel, title: item.title, summary: item.whyMatters };
+    })
+  ] : currentEditionId === "2026-12-18" ? [
     ...["surenet-hematuria-dec26", "fyb206-canada-dec26", "libra-colon-dec26", "cancer-nation-survivorship-dec26"]
       .map(id => {
         const item = currentSeeds.watchlistSignals.find(signal => signal.id === id);

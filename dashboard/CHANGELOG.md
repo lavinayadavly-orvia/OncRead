@@ -1,5 +1,12 @@
 # Dashboard Changelog
 
+## 2026-12-19 - Japan Bladder Cancer Label, FDA Trial Proposal and Prevention Equity
+
+- Added Japan's ctDNA-guided Tecentriq label with IMvigor011 benefit and harm estimates, distinguishing authorization, diagnostic insurance coverage and unresolved India access.
+- Added the FDA proposed trial rule and separate nine-team pilot; JAMA Network Open HPV-associated cancer disparities; and IARC Cancer RADAR reporting plans. No legal, causal or new clinical outcome inferred.
+- Recorded the sponsor-reported first dosing of muzastotug plus ivonescimab, with no efficacy or safety results, and linked it as a separate indication in the ASCO 2026 follow-up.
+- Documented older or duplicate trial and regulatory signals, and used five current developments as the edition headlines. Existing layouts, filters, scoring definitions and Word report unchanged.
+
 ## 2026-12-18 - Bladder Diagnostic Follow-up, Colon Cancer Trial, and Oncology Access
 
 - Added SureNet's peer-reviewed observational study and Cancer Nation's descriptive survivorship survey. Represented diagnostic workflow and mental-health referral gaps without implying causal or survival benefit.

@@ -1,5 +1,29 @@
 const treatments = [
   {
+    id: "atezolizumab-imvigor011-mibc", short: "Tecentriq + Signatera selection", name: "Japan authorizes ctDNA-guided adjuvant atezolizumab for bladder cancer", cancer: "Bladder cancer",
+    setting: "MRD-positive muscle-invasive bladder cancer after radical cystectomy", company: "Chugai / Roche; companion diagnostic developed by Natera", phase: "Phase III; Japan indication approved",
+    impact: "High in biomarker-selected postoperative disease", impactGroup: "high", maturity: 99, impactScore: 90, eventDate: "2026-12-18",
+    headline: "DFS HR 0.64; OS HR 0.59", headlineNote: "IMvigor011 randomized 250 ctDNA-positive patients",
+    benefit: "Japan authorized adjuvant intravenous atezolizumab monotherapy for MRD-positive muscle-invasive bladder cancer on 18 December 2026. The companion test identifies patients with detectable ctDNA after cystectomy. This is a new Japanese indication, not a new trial readout.",
+    safety: "Grade 3 or 4 adverse events: 28.5% versus 21.7%; treatment-related grade 3 or 4: 7.3% versus 3.6%. Fatal adverse events: 3.0% versus 2.4%; treatment-related deaths: 1.8% versus none. Immune-mediated toxicities require monitoring.",
+    cost: "No Japan indication-specific regimen or companion-test price verified in JPY or INR.", indiaPrice: "No verified INR price, procurement or reimbursement for the biomarker-guided pathway.",
+    indiaStatus: "not-launched", indiaLabel: "Japan approved; exact India indication unverified", launch: "Japan indication approved 18 December 2026; test commercialization and public coverage are separate",
+    indiaCaveat: "No CDSCO authorization for this exact MRD-positive adjuvant use, India availability of the combined pathway, or official India launch date verified. Availability of atezolizumab for other indications does not establish this label or access to the companion assay.",
+    limitations: "The randomized result applies to eligible patients who became ctDNA-positive; patients who remained negative were not randomized. It does not establish benefit in MRD-negative disease or superiority over another adjuvant regimen.",
+    detailSections: [
+      ["Date and geography", "18 December 2026, Japan MHLW label expansion, corroborated by PMDA prescribing information. Chugai said the approved Signatera companion diagnostic was not covered by Japanese public health insurance on that date. Natera previously projected a Japan test launch in H1 2027; timing is a company forecast, not an India date.", "wide"],
+      ["Design and population", "Global randomized double-blind Phase III IMvigor011: 761 entered surveillance; 250 eligible ctDNA-positive patients after radical cystectomy were randomized to atezolizumab (167) or placebo (83).", "wide"],
+      ["Endpoints and effect", "Primary investigator-assessed DFS: 9.86 versus 4.83 months; HR 0.64 (95% CI 0.47-0.87). Key secondary OS: 32.8 versus 21.1 months; HR 0.59 (95% CI 0.39-0.90). These are previously published outcomes.", "wide"]
+    ],
+    source: "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/450045_4291441A1024_1_26", sourceLabel: "Japan PMDA prescribing information",
+    supportingSources: [
+      { label: "Chugai approval and coverage notice", url: "https://www.chugai-pharm.co.jp/english/news/detail/20261218153000_1316.html" },
+      { label: "Peer-reviewed IMvigor011 trial", url: "https://www.nejm.org/doi/full/10.1056/NEJMoa2511885" },
+      { label: "IMvigor011 registry", url: "https://clinicaltrials.gov/study/NCT04660344" },
+      { label: "Natera Japan companion diagnostic notice", url: "https://investor.natera.com/news/news-details/2026/Signatera-Receives-Regulatory-Approval-in-Japan-as-a-Companion-Diagnostic-in-Muscle-Invasive-Bladder-Cancer/default.aspx" }
+    ]
+  },
+  {
     id: "pimicotinib-pimjetmi-tgct", short: "Pimjetmi", name: "Pimicotinib for Symptomatic TGCT", cancer: "Tenosynovial giant cell tumor",
     setting: "Adults with symptomatic TGCT for whom surgery may worsen functional limitation or cause severe morbidity", company: "EMD Serono", phase: "Randomized Phase III; FDA approved",
     impact: "High for systemic treatment of unresectable or surgery-limited disease", impactGroup: "high", maturity: 99, impactScore: 88,
@@ -1248,6 +1272,82 @@ const followupDetails = {
 asco2025Followup.forEach(item => Object.assign(item, followupDetails[item.id]));
 
 const watchlistSignals = [
+  {
+    id: "fda-trialblazer-proposal-dec26", title: "FDA proposes new clinical trial responsibilities and selects nine pilot teams",
+    short: "FDA TrialBlazer proposal", category: "Regulatory policy and trial methodology", status: "regulatory", statusLabel: "Proposed rule plus pilot; not in force",
+    geography: "United States", cancer: "Cross-cutting; applies to drug and biologic research including oncology",
+    issue: "FDA proposed updating sponsor and investigator responsibilities, risk-proportionate quality management, oversight of modern trial designs and digital data, and paperwork requirements. Nine sponsor-institution pairs were selected for a separate early-study pilot.",
+    organization: "US FDA", population: "Sponsors, investigators, research sites and participants in US drug and biologic investigations.",
+    comparator: "Existing 21 CFR Part 312 framework versus proposed amendments; not a controlled comparison.",
+    endpoint: "Regulatory proposal and pilot selection, not an efficacy or safety endpoint.",
+    effect: "Nine selected pairs. No observed reduction in trial timelines or costs reported.",
+    safety: "The proposal includes risk-based quality management and participant protections; real-world impacts are unmeasured.",
+    whyMatters: "The proposal could change how US oncology trials assign oversight and manage data quality. It is not a final rule or a change to evidence requirements today.",
+    whoAffected: "Trial participants, sponsors, investigators, monitors and site research offices.",
+    decisionImpact: "Review the docket and assess potential workflow changes without changing current compliance obligations.",
+    evidenceStrength: "FDA announcement and Federal Register public-inspection text.",
+    limitations: "Rule text and implementation may change; pilot outcomes and realized cost savings are unknown.",
+    nextMilestone: "Federal Register publication scheduled 21 December; track comments, any final rule and pilot evaluation.",
+    verification: "FDA announcement and public-inspection entry dated 18 December; docket FDA-2026-N-14105.",
+    source: "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+    secondarySource: "https://www.federalregister.gov/public-inspection/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological",
+    indiaImpact: "Does not change CDSCO requirements; potential impact for Indian teams in US-regulated multiregional trials is indirect.", cost: "No observed costs in USD or INR; any projected savings are not measured.", date: "18 December 2026"
+  },
+  {
+    id: "hpv-los-angeles-trends-dec26", title: "Los Angeles registry study finds persistent disparities in HPV-associated cancers",
+    short: "Los Angeles HPV trends", category: "Cancer prevention, epidemiology and equity", status: "published", statusLabel: "Peer-reviewed population-based cohort",
+    geography: "Los Angeles County, United States", cancer: "HPV-associated cancers, including cervix and oropharynx",
+    issue: "Registry analysis of incidence and all-cause mortality by demographic and socioeconomic characteristics.",
+    organization: "Tsui and colleagues; Los Angeles Cancer Surveillance Program", population: "22,551 cases diagnosed in 2000-2021.",
+    comparator: "Observed time trends and demographic subgroups; no intervention or randomized control.",
+    endpoint: "Age-adjusted incidence and annual trends; adjusted all-cause mortality.",
+    effect: "Overall incidence declined, with divergent subgroup patterns. Cervical cancer age-adjusted incidence was 11.24 per 100,000 (95% CI 10.92-11.57) among Hispanic females and 9.42 (6.46-13.31) among American Indian or Alaska Native females; these are subgroup estimates, not intervention effects.",
+    safety: "Not applicable to registry analysis.", whyMatters: "Falling overall incidence can hide gaps in prevention and diagnosis across groups. The local estimates should not be generalized to India.",
+    whoAffected: "Cancer prevention programs, cervical screening services and communities served by the county registry.",
+    decisionImpact: "Use local data to identify groups needing outreach; no new vaccine or screening recommendation follows directly.",
+    evidenceStrength: "Peer-reviewed population-based registry study.", limitations: "Observational historical data from one county; registry-defined HPV-associated cancers are not individual virologic confirmation.",
+    nextMilestone: "Validate patterns with more recent and locally relevant data and measure uptake of prevention and follow-up.",
+    verification: "JAMA Network Open issue dated 18 December; exact posting hour not reported.",
+    source: "https://cdn.jamanetwork.com/article-minimal/2858244",
+    indiaImpact: "No India cohort; no regulatory or commercial launch applicable.", cost: "Not applicable to an epidemiology study.", date: "18 December 2026"
+  },
+  {
+    id: "cancer-radar-iarc-dec26", title: "IARC highlights cancer surveillance gaps among migrants in Europe",
+    short: "Cancer RADAR equity", category: "Cancer prevention and registry infrastructure", status: "systems", statusLabel: "IARC program update; results pending",
+    geography: "Europe", cancer: "Multiple cancer types",
+    issue: "Cancer RADAR combines registry research and modeling to understand how cancer prevention and access differ by migration background.",
+    organization: "IARC, Amsterdam University Medical Center and participating European registries",
+    population: "People with a migration background in European registry catchments; bulletin does not specify a sample size.",
+    comparator: "Not applicable to this program update.", endpoint: "Registry and modeling results planned for 2027.",
+    effect: "No new incidence, survival or intervention estimates released.", safety: "Not applicable.",
+    whyMatters: "Language, cost and unfamiliar care systems can limit access to prevention, screening and diagnostic follow-up. The project has not yet quantified these gaps.",
+    whoAffected: "Migrant communities, cancer registries, screening programs and prevention planners.",
+    decisionImpact: "Supports evaluating access barriers and better registry coverage; does not establish prevalence or a new screening standard.",
+    evidenceStrength: "IARC official bulletin; program scope and expected reporting only.", limitations: "No study outcomes or implementation measures in the bulletin.",
+    nextMilestone: "First registry and modeling findings expected in 2027; no firm date.",
+    verification: "18 December IARC International Migrants Day release.",
+    source: "https://www.iarc.who.int/news-events/cancer-radar-understanding-cancer-among-people-with-a-migration-background-in-europe/",
+    indiaImpact: "European project; no India estimates or launch applicable.", cost: "No patient cost or procurement values reported.", date: "18 December 2026"
+  },
+  {
+    id: "muzastotug-ivonescimab-mss-dec26", title: "First dosing reported in a Phase I ivonescimab combination trial in MSS colorectal cancer",
+    short: "Muzastotug + ivonescimab", category: "Early investigational immunotherapy", status: "development", statusLabel: "Sponsor-reported first dosing; no outcomes",
+    geography: "United States", cancer: "Advanced microsatellite-stable colorectal cancer",
+    issue: "Adagene announced first dosing in a City of Hope study of muzastotug plus ivonescimab with or without chemotherapy.",
+    organization: "City of Hope investigator sponsor; Adagene reported the milestone", population: "Up to 36 planned; advanced MSS colorectal cancer, with eligibility varying by cohort.",
+    comparator: "Nonrandomized Phase I cohorts; no standard-care comparator.", endpoint: "Safety and tolerability to identify doses for further study; preliminary activity monitored.",
+    effect: "No response, survival or confidence intervals reported.", safety: "No cohort safety outcomes reported.",
+    whyMatters: "The study examines a new combination for advanced MSS colorectal cancer, where benefit from checkpoint therapy is generally limited. First dosing is not evidence of benefit.",
+    whoAffected: "Eligible trial participants and gastrointestinal oncology research teams.",
+    decisionImpact: "Track accrual and dose-finding; no routine-care recommendation or label change.",
+    evidenceStrength: "Dated company report; study separately identified in the public registry.",
+    limitations: "Small, early-phase, nonrandomized cohorts; separate from approved or studied lung-cancer uses.",
+    nextMilestone: "Safety and dose-finding results, no official reporting date verified.",
+    verification: "Company release at 08:30 EST 18 December; NCT07363408.",
+    source: "https://www.globenewswire.com/news-release/2026/12/18/3424354/0/en/adagene-announces-first-patients-dosed-with-muzastotug-in-combination-with-ivonescimab-for-the-treatment-of-mss-colorectal-cancer.html",
+    secondarySource: "https://clinicaltrials.gov/study/NCT07363408",
+    indiaImpact: "No India sites, product authorization, availability or official launch date verified for the combination.", cost: "No commercial price in USD or INR reported.", date: "18 December 2026"
+  },
   {
     id: "surenet-hematuria-dec26", title: "Kaiser study links nurse-led hematuria follow-up to earlier bladder cancer diagnosis",
     short: "SureNet hematuria follow-up", category: "Care delivery and diagnostic safety", status: "systems", statusLabel: "Peer-reviewed observational comparison",
@@ -7148,7 +7248,7 @@ const asco2026Programs = [
     design: "China-only, double-blind Phase III; 532 patients with untreated advanced squamous NSCLC, versus tislelizumab + chemotherapy.",
     result: "Median overall survival 27.9 vs 23.7 months (HR 0.66, 95% CI 0.50-0.87). Grade 3+ treatment-related events 69.2% vs 58.9%.",
     india: "India authorization, local price and official launch date not verified.",
-    updates: [["12 Aug 2026 · China","Akeso reported NMPA approval for first-line advanced squamous NSCLC with chemotherapy. China-specific authorization does not apply elsewhere.","https://akesobio.com/en/media/akeso-news/260812/"],["Nov 2026 · Separate US application","FDA issued a complete response for the post-EGFR-TKI HARMONi combination application, not the HARMONi-6 first-line population.","https://www.sec.gov/Archives/edgar/data/1599298/000159929826000092/ivonescimabcrlscenariopr.htm"],["30 Nov 2026 · Global HARMONi-3 topline","Separate squamous first-line trial against pembrolizumab + chemotherapy: progression-free survival 10.4 vs 6.4 months (HR 0.70); survival not established and no US approval follows from this release.","https://www.sec.gov/Archives/edgar/data/1599298/000159929826000097/a2026_prx1130xharmoni-3s.htm"]],
+    updates: [["12 Aug 2026 · China","Akeso reported NMPA approval for first-line advanced squamous NSCLC with chemotherapy. China-specific authorization does not apply elsewhere.","https://akesobio.com/en/media/akeso-news/260812/"],["Nov 2026 · Separate US application","FDA issued a complete response for the post-EGFR-TKI HARMONi combination application, not the HARMONi-6 first-line population.","https://www.sec.gov/Archives/edgar/data/1599298/000159929826000092/ivonescimabcrlscenariopr.htm"],["30 Nov 2026 · Global HARMONi-3 topline","Separate squamous first-line trial against pembrolizumab + chemotherapy: progression-free survival 10.4 vs 6.4 months (HR 0.70); survival not established and no US approval follows from this release.","https://www.sec.gov/Archives/edgar/data/1599298/000159929826000097/a2026_prx1130xharmoni-3s.htm"],["18 Dec 2026 · Separate colorectal combination","Adagene reported first dosing of muzastotug plus ivonescimab in an early City of Hope trial in advanced MSS colorectal cancer. No efficacy, safety or new approval established.","https://clinicaltrials.gov/study/NCT07363408"]],
   },
   {
     id: "tropion-breast02",
