@@ -1,5 +1,11 @@
 # Dashboard Changelog
 
+## 2026-12-20 - Chennai Radiotherapy and Oral Mucositis
+
+- Added a published randomized Indian radiotherapy study to the watchlist and morning briefing. Recorded the acute toxicity findings, unclear analysis denominators, and limits on inference about long-term tumor control.
+- Reviewed separate court oversight, trial registry changes, prior regulatory decisions and repeated launch coverage; documented why these did not count as new verified developments.
+- Kept the five most recent headlines and collapsible monthly news dossiers. Evidence ratings, dashboard layout, ASCO 2026 records and Word report unchanged.
+
 ## 2026-12-19 - Japan Bladder Cancer Label, FDA Trial Proposal and Prevention Equity
 
 - Added Japan's ctDNA-guided Tecentriq label with IMvigor011 benefit and harm estimates, distinguishing authorization, diagnostic insurance coverage and unresolved India access.

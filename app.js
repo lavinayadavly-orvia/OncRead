@@ -1273,6 +1273,28 @@ asco2025Followup.forEach(item => Object.assign(item, followupDetails[item.id]));
 
 const watchlistSignals = [
   {
+    id: "chennai-mucositis-rapidarc-dec26", title: "Chennai study reports less severe oral mucositis with mucosa-sparing radiotherapy",
+    short: "Chennai mucositis study", category: "Radiotherapy and supportive care", status: "published", statusLabel: "Published single-center randomized study",
+    geography: "Chennai, Tamil Nadu, India", cancer: "Lateralized oral cavity or oropharyngeal squamous cell carcinoma",
+    issue: "Investigators compared RapidArc plans that actively spared oral mucosa on the side opposite the tumor with plans without explicit mucosal sparing.",
+    organization: "Madras Medical College and Rajiv Gandhi Government General Hospital; RapidArc platform by Varian.",
+    population: "Adults receiving definitive or postoperative radiotherapy, with or without concurrent chemotherapy. 97 enrolled; 40 per arm in the reported comparison.",
+    comparator: "RapidArc without explicit contralateral oral mucosa sparing.",
+    endpoint: "Acute oral mucositis incidence and severity; secondary outcomes included treatment interruptions, hospitalizations, feeding tube use and early response.",
+    effect: "Grade 3 mucositis: 2/40 (5%) vs 16/40 (40%), p<0.001. Grade 2 or higher at week six: 32.5% vs 75%. Interruption, hospitalization or feeding tube composite: 7.5% vs 25%, p=0.038. Four-month complete response: 67.5% vs 65%, p=0.61. Confidence intervals for these contrasts were not reported.",
+    safety: "Two patients died during treatment and were excluded from the comparative analyses. Arm assignment and attribution for these deaths are not reported in the patient-flow description.",
+    whyMatters: "Sparing uninvolved oral mucosa may reduce severe mouth inflammation during head and neck radiotherapy. This small trial does not establish equivalent tumor control.",
+    whoAffected: "Patients with lateralized head and neck tumors and radiotherapy teams balancing acute toxicity and tumor coverage.",
+    decisionImpact: "Supports further comparative evaluation and review by radiotherapy teams, not a change in standard care.",
+    evidenceStrength: "Published prospective randomized comparison at one Indian public hospital. Drug-development phase not applicable.",
+    limitations: "The paper accounts for nine non-completers but does not fully reconcile 97 enrolled with 80 analyzed. Follow-up was four months; long-term control and late toxicity were not established.",
+    nextMilestone: "Look for clarification of patient flow and independent studies with longer tumor-control and late-toxicity follow-up.",
+    verification: "The full article gives 19 December 2026 as its publication date; exact posting time not reported. No independent replication verified.",
+    source: "https://www.parsvnath.in/journals/acta-medica-international/articles/contralateral-oral-mucosal-sparing-radiotherapy-using-rapidarc-in-lateralized-head-and-neck-squamous-cell-carcinoma-a-randomized-comparative-study-of-acute-mucositis-and-early-tumour-response/download-pdf",
+    indiaImpact: "Studied at one Chennai public hospital. Wider implementation not verified. No new regulatory authorization or commercial launch date announced.",
+    cost: "Incremental planning and care costs in INR not reported; no currency conversion applicable.", date: "19 December 2026"
+  },
+  {
     id: "fda-trialblazer-proposal-dec26", title: "FDA proposes new clinical trial responsibilities and selects nine pilot teams",
     short: "FDA TrialBlazer proposal", category: "Regulatory policy and trial methodology", status: "regulatory", statusLabel: "Proposed rule plus pilot; not in force",
     geography: "United States", cancer: "Cross-cutting; applies to drug and biologic research including oncology",

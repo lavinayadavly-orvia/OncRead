@@ -1,6 +1,13 @@
 # Dashboard Source Ledger
 
-Updated: 2026-12-19
+Updated: 2026-12-20
+
+## 2026-12-20 Verified Updates and Review Checks
+
+- Review window: 19 December 06:15 to 20 December 06:15 IST (00:45 UTC to 00:45 UTC). Day-only sources do not establish the exact hour of first public visibility.
+- Chennai radiotherapy: [published Acta Medica International article](https://www.parsvnath.in/journals/acta-medica-international/articles/contralateral-oral-mucosal-sparing-radiotherapy-using-rapidarc-in-lateralized-head-and-neck-squamous-cell-carcinoma-a-randomized-comparative-study-of-acute-mucositis-and-early-tumour-response/download-pdf), DOI 10.21276/amit.2026.v13.i3.1255. The full article gives 19 December as the publication date. Checked effect sizes against the results tables; no independent replication verified. Nine named exclusions do not reconcile the reported 97 enrolled and 80 analyzed.
+- Prior disclosures, not new in this window: [FDA Galleri decision](https://www.accessdata.fda.gov/cdrh_docs/pdf26/P260005B.pdf) was 15 December, [Japan Padcev plus Keytruda notice](https://newsroom.astellas.com/2026-12-18-padcev-tm-enfortumab-vedotin-in-combination-with-keytruda-r-pembrolizumab-approved-in-japan-as-the-first-and-only-perioperative-treatment-option-for-cisplatin-ineligible-adults-with-muscle-invasive-bladder-cancer) was already public on 18 December, and [ORGANOTREAT-01](https://www.nature.com/articles/s41698-026-01831-1) was published on 18 December. Later coverage does not constitute a new decision or readout. [AMPATH's SPOT-MAS launch and price](https://www.expresshealthcare.in/amp/news/ampath-labs-introduces-spot-mas/456230/) were reported on 15 December; no new Indian screening-utility evidence was verified. The [NICE prostate histopathology draft](https://wired-gov.net/wg/news.nsf/articles/AI%2Bcould%2Bhelp%2BNHS%2Bpathologists%2Bdetect%2Bmore%2Bprostate%2Bcancers%2B18122026091500?open=) was already public and is not final guidance.
+- Registry and oversight checks: the [Estonian melanoma trial authorization mirror](https://ctis.eu/trial/2026-528114-35-00) shows an 18 December decision, no recruitment start or results; the sponsor had [reported global trial initiation](https://scancell.co.uk/news/) on 14 December. The [tarlatamab registry](https://clinicaltrials.gov/study/NCT07778316) did not substantiate a new 19 December milestone. [PTI reported](https://theprint.in/india/hc-adds-3-oncologists-to-panel-on-first-in-human-cancer-vaccine-trials/3131319/) on 19 December that the Bombay High Court expanded an expert panel under a 15 December order. The primary order and its first public timestamp were not verified; this is an oversight report, not trial permission. Recheck the court record and any CDSCO notice before adding a regulatory milestone.
 
 ## 2026-12-19 Verified Updates and Review Checks
 

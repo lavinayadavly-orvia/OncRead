@@ -1,8 +1,25 @@
 {
-  "generatedAt": "2026-12-19T00:44:15.948Z",
-  "currentEditionId": "2026-12-19",
-  "currentEditionLabel": "19 December 2026",
+  "generatedAt": "2026-12-20T00:47:11.762Z",
+  "currentEditionId": "2026-12-20",
+  "currentEditionLabel": "20 December 2026",
   "editions": [
+    {
+      "id": "2026-12-20",
+      "editionLabel": "20 December 2026",
+      "preparedLabel": "December 20 Morning Edition",
+      "monthKey": "2026-12",
+      "monthLabel": "December 2026",
+      "summary": "Sparing uninvolved oral mucosa may reduce severe mouth inflammation during head and neck radiotherapy. This small trial does not establish equivalent tumor control.",
+      "file": "/data/editions/2026-12-20.json",
+      "metrics": {
+        "insights": 4,
+        "treatments": 39,
+        "followupApprovals": 8,
+        "indiaMarketed": 4,
+        "watchlistSignals": 211,
+        "verifiedRecords": 261
+      }
+    },
     {
       "id": "2026-12-19",
       "editionLabel": "19 December 2026",
@@ -2133,8 +2150,15 @@
     {
       "monthKey": "2026-12",
       "monthLabel": "December 2026",
-      "leadEditionId": "2026-12-19",
+      "leadEditionId": "2026-12-20",
       "highlights": [
+        {
+          "editionId": "2026-12-20",
+          "editionLabel": "20 December 2026",
+          "tag": "Published single-center randomized study",
+          "title": "Chennai study reports less severe oral mucositis with mucosa-sparing radiotherapy",
+          "summary": "Sparing uninvolved oral mucosa may reduce severe mouth inflammation during head and neck radiotherapy. This small trial does not establish equivalent tumor control."
+        },
         {
           "editionId": "2026-12-19",
           "editionLabel": "19 December 2026",
@@ -2169,13 +2193,6 @@
           "tag": "Sponsor-reported first dosing; no outcomes",
           "title": "First dosing reported in a Phase I ivonescimab combination trial in MSS colorectal cancer",
           "summary": "The study examines a new combination for advanced MSS colorectal cancer, where benefit from checkpoint therapy is generally limited. First dosing is not evidence of benefit."
-        },
-        {
-          "editionId": "2026-12-18",
-          "editionLabel": "18 December 2026",
-          "tag": "Peer-reviewed observational comparison",
-          "title": "Kaiser study links nurse-led hematuria follow-up to earlier bladder cancer diagnosis",
-          "summary": "Nurse-led tracking was associated with shorter diagnostic delays after visible blood in urine. Survival benefit and causality were not established."
         }
       ]
     },

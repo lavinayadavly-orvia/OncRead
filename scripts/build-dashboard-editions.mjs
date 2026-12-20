@@ -328,7 +328,11 @@ export async function buildDashboardEditions(rootDir) {
   const currentEditionId = changelogEntry.date;
   const currentSeeds = await loadDashboardSeeds(rootDir);
   const existingSnapshots = await loadExistingEditionSnapshots(rootDir);
-  const carryForwardHeadlines = currentEditionId === "2026-12-19" ? [
+  const carryForwardHeadlines = currentEditionId === "2026-12-20" ? [
+    ...currentSeeds.watchlistSignals
+      .filter(item => item.id === "chennai-mucositis-rapidarc-dec26")
+      .map(item => ({ tag: item.statusLabel, title: item.title, summary: item.whyMatters }))
+  ] : currentEditionId === "2026-12-19" ? [
     {
       tag: "Japan approval; companion test coverage unverified beyond notice",
       title: currentSeeds.treatments.find(item => item.id === "atezolizumab-imvigor011-mibc").name,
