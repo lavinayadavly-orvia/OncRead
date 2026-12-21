@@ -1273,6 +1273,29 @@ asco2025Followup.forEach(item => Object.assign(item, followupDetails[item.id]));
 
 const watchlistSignals = [
   {
+    id: "fh-renal-pathology-ai-dec26", title: "AI pathology study flags a rare, aggressive kidney cancer subtype",
+    short: "FH-deficient kidney cancer pathology", category: "Diagnostics and pathology", status: "published", statusLabel: "Published retrospective diagnostic validation",
+    geography: "China and Switzerland; external validation also used The Cancer Genome Atlas", cancer: "Fumarate hydratase-deficient renal cell carcinoma (FH-dRCC)",
+    issue: "West China Hospital's research model WCH-FHPM flags potentially FH-deficient tumors on digitized routine histology slides for confirmatory workup.",
+    organization: "West China Hospital, Sichuan University, and collaborators.",
+    population: "1,014 slides from 785 patients, including 129 patients with FH-dRCC, across development, validation and proof-of-concept cohorts.",
+    comparator: "FH-deficient versus other renal tumors in the reference cohorts; the study also assessed pathologists with and without model assistance. No randomized clinical comparator.",
+    endpoint: "Discrimination, sensitivity and specificity for FH-dRCC on archived slides. Drug trial phase not applicable.",
+    effect: "External slide-level AUROC: 0.983 (95% CI 0.965-1.000) and 0.980 (0.963-0.996). Sensitivities at the study threshold: 84.0% (73.1%-94.7%) and 85.7% (56.2%-97.5%). Biopsy subgroup AUROC: 0.824 (0.652-0.996).",
+    safety: "No patient safety outcomes assessed. False negatives and false positives occurred; the model cannot rule out disease or establish inherited FH status.",
+    whyMatters: "If prospectively validated, the model could help pathologists prioritize confirmatory testing for an uncommon aggressive kidney cancer that can resemble other subtypes.",
+    whoAffected: "Renal pathology teams and patients with suspected FH-deficient tumors; confirmation may also inform referral for genetic counseling.",
+    decisionImpact: "A research triage aid, not a substitute for pathology, immunohistochemistry or genetic testing.",
+    evidenceStrength: "Peer-reviewed article in press; retrospective multicohort model development and external validation, with a reader study.",
+    limitations: "Selected retrospective cohorts do not establish routine-care predictive values, and biopsy sensitivity remains uncertain. No prospective change in referral, treatment or patient outcomes established.",
+    nextMilestone: "Look for prospective validation in consecutive cases, including small biopsies, and evidence of appropriate confirmatory referrals.",
+    verification: "Publisher PDF dates publication to 20 December 2026; exact posting time not reported. External cohorts in the same paper are not independent replication of the study.",
+    source: "https://www.nature.com/articles/s41467-026-80959-x_reference.pdf",
+    secondarySource: "https://www.ncbi.nlm.nih.gov/books/NBK1252/",
+    indiaImpact: "No Indian validation, clinical deployment or regulatory clearance verified. No official India launch date announced.",
+    cost: "No implementation or per-slide price reported in original currency or INR.", date: "20 December 2026"
+  },
+  {
     id: "chennai-mucositis-rapidarc-dec26", title: "Chennai study reports less severe oral mucositis with mucosa-sparing radiotherapy",
     short: "Chennai mucositis study", category: "Radiotherapy and supportive care", status: "published", statusLabel: "Published single-center randomized study",
     geography: "Chennai, Tamil Nadu, India", cancer: "Lateralized oral cavity or oropharyngeal squamous cell carcinoma",

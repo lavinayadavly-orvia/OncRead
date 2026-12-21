@@ -1,5 +1,10 @@
 # Dashboard Changelog
 
+## 2026-12-21 - Rare Kidney Cancer Pathology
+
+- Added retrospective validation of a slide-based model for FH-deficient renal cell carcinoma to the watchlist and morning edition, distinguishing the diagnostic performance from clinical utility and germline diagnosis.
+- Logged registry, supportive-care and screening candidates that did not establish a new material result within the review window. No changes to evidence ratings, dashboard layout, ASCO 2026 records or the Word report.
+
 ## 2026-12-20 - Chennai Radiotherapy and Oral Mucositis
 
 - Added a published randomized Indian radiotherapy study to the watchlist and morning briefing. Recorded the acute toxicity findings, unclear analysis denominators, and limits on inference about long-term tumor control.

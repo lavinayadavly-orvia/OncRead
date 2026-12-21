@@ -1,0 +1,79 @@
+{
+  "id": "2026-12-21",
+  "editionLabel": "21 December 2026",
+  "preparedLabel": "December 21 Morning Edition",
+  "monthKey": "2026-12",
+  "monthLabel": "December 2026",
+  "summary": "If prospectively validated, the model could help pathologists prioritize confirmatory testing for an uncommon aggressive kidney cancer that can resemble other subtypes.",
+  "provenance": "Generated from the current working tree.",
+  "metrics": {
+    "insights": 4,
+    "treatments": 39,
+    "followupApprovals": 8,
+    "indiaMarketed": 4,
+    "watchlistSignals": 212,
+    "verifiedRecords": 262
+  },
+  "headlines": [
+    {
+      "tag": "Published retrospective diagnostic validation",
+      "title": "AI pathology study flags a rare, aggressive kidney cancer subtype",
+      "summary": "If prospectively validated, the model could help pathologists prioritize confirmatory testing for an uncommon aggressive kidney cancer that can resemble other subtypes."
+    }
+  ],
+  "spotlight": [
+    {
+      "route": {
+        "view": "treatments",
+        "kind": "detail",
+        "targetId": "atezolizumab-imvigor011-mibc"
+      },
+      "title": "Japan authorizes ctDNA-guided adjuvant atezolizumab for bladder cancer",
+      "subtitle": "Japan indication approved 18 December 2026; test commercialization and public coverage are separate",
+      "date": 1797552000000
+    },
+    {
+      "route": {
+        "view": "treatments",
+        "kind": "detail",
+        "targetId": "dostarlimab-azur1-rectal-cancer"
+      },
+      "title": "Dostarlimab for dMMR/MSI-H Locally Advanced Rectal Cancer",
+      "subtitle": "Single-arm Phase II; FDA accelerated approval · US accelerated approval; India indication unverified",
+      "date": 0
+    },
+    {
+      "route": {
+        "view": "followup",
+        "kind": "followup",
+        "targetId": "matterhorn"
+      },
+      "title": "Durvalumab + FLOT",
+      "subtitle": "FDA approval · 25 Nov 2025",
+      "date": 0
+    },
+    {
+      "route": {
+        "view": "watchlist",
+        "kind": "watchlist",
+        "targetId": "cancer-radar-iarc-dec26"
+      },
+      "title": "IARC highlights cancer surveillance gaps among migrants in Europe",
+      "subtitle": "IARC program update; results pending",
+      "date": 0
+    }
+  ],
+  "sourceCount": 262,
+  "routeSummary": {
+    "approval": {
+      "route": {
+        "view": "treatments",
+        "kind": "detail",
+        "targetId": "atezolizumab-imvigor011-mibc"
+      },
+      "title": "Japan authorizes ctDNA-guided adjuvant atezolizumab for bladder cancer",
+      "subtitle": "Japan indication approved 18 December 2026; test commercialization and public coverage are separate",
+      "date": 1797552000000
+    }
+  }
+}

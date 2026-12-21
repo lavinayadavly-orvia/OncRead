@@ -328,7 +328,11 @@ export async function buildDashboardEditions(rootDir) {
   const currentEditionId = changelogEntry.date;
   const currentSeeds = await loadDashboardSeeds(rootDir);
   const existingSnapshots = await loadExistingEditionSnapshots(rootDir);
-  const carryForwardHeadlines = currentEditionId === "2026-12-20" ? [
+  const carryForwardHeadlines = currentEditionId === "2026-12-21" ? [
+    ...currentSeeds.watchlistSignals
+      .filter(item => item.id === "fh-renal-pathology-ai-dec26")
+      .map(item => ({ tag: item.statusLabel, title: item.title, summary: item.whyMatters }))
+  ] : currentEditionId === "2026-12-20" ? [
     ...currentSeeds.watchlistSignals
       .filter(item => item.id === "chennai-mucositis-rapidarc-dec26")
       .map(item => ({ tag: item.statusLabel, title: item.title, summary: item.whyMatters }))

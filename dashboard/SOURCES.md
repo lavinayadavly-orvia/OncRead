@@ -1,6 +1,13 @@
 # Dashboard Source Ledger
 
-Updated: 2026-12-20
+Updated: 2026-12-21
+
+## 2026-12-21 Verified Updates and Review Checks
+
+- Review window: 20 December 06:15 to 21 December 06:15 IST (00:45 UTC to 00:45 UTC).
+- Rare kidney cancer pathology: [Nature Communications article in press](https://www.nature.com/articles/s41467-026-80959-x_reference.pdf), DOI 10.1038/s41467-026-80959-x, dated 20 December online (hour not reported). Verified externally validated diagnostic estimates against Table 1 and biopsy subgroup performance against the text. [GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1252/) supports the distinction between tumor FH deficiency and a confirmed germline predisposition, not the model's accuracy.
+- Trials: [20 December EU register change digest](https://ctis.eu/news/2026-12-20) listed new versions of oncology protocols, including Annamycin and pediatric AML venetoclax, without new readouts; the early terminations listed that day were non-oncology. [Ascendis TCTLR-101 EMA record](https://euclinicaltrials.eu/ctis-public/view/2024-517150-10-00) confirms the older trial closure; [the register mirror's trial history](https://ctis.eu/trial/2024-517150-10-00) dates the result-summary event to 18 December despite later digest coverage. [DESTINY-Endometrial01](https://clinicaltrials.gov/study/NCT06989112) and [NCI belinostat trial](https://clinicaltrials.gov/study/NCT06406465) did not substantiate new results or an actual 20 December start.
+- Other checks: A [20 December update to a pancreatic cancer nutrition summary](https://research.gram.fit/research/malnutrition-linked-to-shorter-survival-in-advanced-pancreatic-cancer/) was not a verified new primary publication or causal effect. [Australian screening expenditure](https://www.aihw.gov.au/reports/health-welfare-expenditure/health-system-spending-disease-injury-2024-25/contents/spending-on-cancer-screening) had a new access date, not a new release. Targeted regulator, society, screening, radiotherapy, and India access searches did not substantiate an additional qualifying change.
 
 ## 2026-12-20 Verified Updates and Review Checks
 
