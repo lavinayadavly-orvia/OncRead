@@ -1,5 +1,11 @@
 # Dashboard Changelog
 
+## 2026-12-22 - FDA Trial Rule Comment Deadline and NEO212 Study Design
+
+- Updated the FDA trial oversight dossier with the published proposal and comment deadline, retaining the original announcement and pilot dates.
+- Added sponsor-disclosed NEO212 randomized study details as a watchlist item, not a readout, enrollment start or marketing approval. Logged screened-out licensing, price and service capacity stories.
+- Existing navigation, monthly dossiers, evidence ratings and Word report unchanged.
+
 ## 2026-12-21 - Rare Kidney Cancer Pathology
 
 - Added retrospective validation of a slide-based model for FH-deficient renal cell carcinoma to the watchlist and morning edition, distinguishing the diagnostic performance from clinical utility and germline diagnosis.

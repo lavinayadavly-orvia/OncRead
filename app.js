@@ -1273,6 +1273,27 @@ asco2025Followup.forEach(item => Object.assign(item, followupDetails[item.id]));
 
 const watchlistSignals = [
   {
+    id: "neo212-gbm-plan-dec26", title: "NeOnc details randomized NEO212 trial plan for recurrent glioblastoma",
+    short: "NEO212 trial plan", category: "Trial development milestones", status: "regulatory", statusLabel: "Sponsor-reported FDA feedback; no approval or results",
+    geography: "United States FDA; sponsor cites planned US, UAE and Israeli participation subject to applicable approvals", cancer: "Recurrent IDH-wildtype glioblastoma",
+    issue: "NeOnc reported additional details from a 23 November FDA meeting about a planned Phase II trial of investigational oral NEO212.",
+    organization: "NeOnc Technologies Holdings", population: "Approximately 300 planned participants with recurrent IDH-wildtype glioblastoma; planned 2:1 randomization.",
+    comparator: "Lomustine, procarbazine or temozolomide rechallenge in the planned control arm.",
+    endpoint: "Response rate by blinded central review and response durability could support a future submission; overall survival is the planned confirmatory endpoint within the same study.",
+    effect: "No efficacy results or confidence intervals from this planned study.",
+    safety: "No new safety outcomes disclosed. Safety and efficacy have not been established.",
+    whyMatters: "The planned trial would compare NEO212 with existing options in recurrent glioblastoma and follow overall survival. FDA feedback as described by the sponsor is not marketing approval.",
+    whoAffected: "Patients with recurrent IDH-wildtype glioblastoma and neuro-oncology trial teams.",
+    decisionImpact: "Track registration and recruitment rather than change treatment or assume an approval timeline.",
+    evidenceStrength: "Sponsor disclosure filed with the SEC; no independently published FDA meeting minutes verified.",
+    limitations: "The design is pending finalization. Does not establish an equivalent pathway for IDH-mutant astrocytoma or brain metastases.",
+    nextMilestone: "Verify the finalized protocol, registry posting and actual recruitment start.",
+    verification: "The 18 December release broadly disclosed receipt of the minutes. The 21 December SEC exhibit added the randomized design, planned comparator and enrollment.",
+    source: "https://www.sec.gov/Archives/edgar/data/1979414/000182912626013633/neonctechnologies_ex99-2.htm",
+    secondarySource: "https://www.sec.gov/Archives/edgar/data/1979414/000182912626013633/neonctechnologies_8k.htm",
+    indiaImpact: "India availability and trial sites not verified; no official launch date announced.", cost: "No commercial price reported in USD or INR.", date: "21 December 2026"
+  },
+  {
     id: "fh-renal-pathology-ai-dec26", title: "AI pathology study flags a rare, aggressive kidney cancer subtype",
     short: "FH-deficient kidney cancer pathology", category: "Diagnostics and pathology", status: "published", statusLabel: "Published retrospective diagnostic validation",
     geography: "China and Switzerland; external validation also used The Cancer Genome Atlas", cancer: "Fumarate hydratase-deficient renal cell carcinoma (FH-dRCC)",
@@ -1330,12 +1351,12 @@ const watchlistSignals = [
     whyMatters: "The proposal could change how US oncology trials assign oversight and manage data quality. It is not a final rule or a change to evidence requirements today.",
     whoAffected: "Trial participants, sponsors, investigators, monitors and site research offices.",
     decisionImpact: "Review the docket and assess potential workflow changes without changing current compliance obligations.",
-    evidenceStrength: "FDA announcement and Federal Register public-inspection text.",
+    evidenceStrength: "FDA announcement and the published Federal Register proposed rule.",
     limitations: "Rule text and implementation may change; pilot outcomes and realized cost savings are unknown.",
-    nextMilestone: "Federal Register publication scheduled 21 December; track comments, any final rule and pilot evaluation.",
-    verification: "FDA announcement and public-inspection entry dated 18 December; docket FDA-2026-N-14105.",
+    nextMilestone: "Public comments are due 22 March 2027. Track any final rule and pilot evaluation separately.",
+    verification: "FDA announcement and public inspection on 18 December; published in the Federal Register on 21 December, 91 FR 84430, docket FDA-2026-N-14105. No new pilot selection or binding rule on 21 December.",
     source: "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
-    secondarySource: "https://www.federalregister.gov/public-inspection/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological",
+    secondarySource: "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25972.pdf",
     indiaImpact: "Does not change CDSCO requirements; potential impact for Indian teams in US-regulated multiregional trials is indirect.", cost: "No observed costs in USD or INR; any projected savings are not measured.", date: "18 December 2026"
   },
   {

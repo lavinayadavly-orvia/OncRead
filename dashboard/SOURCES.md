@@ -1,6 +1,13 @@
 # Dashboard Source Ledger
 
-Updated: 2026-12-21
+Updated: 2026-12-22
+
+## 2026-12-22 Verified Updates and Review Checks
+
+- Review window: 21 December 06:15 to 22 December 06:15 IST (00:45 UTC to 00:45 UTC); this run started after the scheduled publication deadline.
+- US trial oversight: [published Federal Register proposal, 91 FR 84430](https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25972.pdf) and [18 December public-inspection version](https://public-inspection.federalregister.gov/2026-25972.pdf). The published proposal specifies comments due 22 March 2027; it does not impose new binding rules or change the separately announced pilot.
+- NEO212: [21 December SEC exhibit](https://www.sec.gov/Archives/edgar/data/1979414/000182912626013633/neonctechnologies_ex99-2.htm), [18 December initial statement](https://www.sec.gov/Archives/edgar/data/1979414/000182912626013633/neonctechnologies_ex99-1.htm) and [21 December webcast transcript](https://www.sec.gov/Archives/edgar/data/1979414/000182912626013678/neonctechnologies_ex99-1.htm). These are sponsor sources, not independently released FDA minutes or clinical data.
+- Omitted: [Champions/Corellia SEC disclosure](https://www.sec.gov/Archives/edgar/data/771856/000162828026080560/csbr-20261218.htm) described preclinical licensing without a treatment-access or clinical milestone; the [India cost release](https://www.business-standard.com/content/press-releases-ani/what-cancer-patients-are-spending-the-real-cost-of-cancer-care-in-india-126122100744_1.html) summarized prior studies rather than announcing new official prices. [Ahmedabad capacity coverage](https://timesofgujarat.in/a-new-ray-of-hope-for-cancer-patients-in-ahmedabad-launch-of-state-of-the-art-radiation-therapy-and-pet-scan-center-at-gcs-hospital/) repeated a [previously announced service](https://www.linkedin.com/posts/gcsmch_gcshospital-radiationtherapy-nuclearmedicine-activity-7458460868419354626-z675). Targeted regulator, journal, screening, access and public health searches yielded no additional verified care-changing results for the window.
 
 ## 2026-12-21 Verified Updates and Review Checks
 

@@ -1,0 +1,84 @@
+{
+  "id": "2026-12-22",
+  "editionLabel": "22 December 2026",
+  "preparedLabel": "December 22 Morning Edition",
+  "monthKey": "2026-12",
+  "monthLabel": "December 2026",
+  "summary": "The planned trial would compare NEO212 with existing options in recurrent glioblastoma and follow overall survival. FDA feedback as described by the sponsor is not marketing approval.",
+  "provenance": "Generated from the current working tree.",
+  "metrics": {
+    "insights": 4,
+    "treatments": 39,
+    "followupApprovals": 8,
+    "indiaMarketed": 4,
+    "watchlistSignals": 213,
+    "verifiedRecords": 263
+  },
+  "headlines": [
+    {
+      "tag": "Sponsor-reported FDA feedback; no approval or results",
+      "title": "NeOnc details randomized NEO212 trial plan for recurrent glioblastoma",
+      "summary": "The planned trial would compare NEO212 with existing options in recurrent glioblastoma and follow overall survival. FDA feedback as described by the sponsor is not marketing approval."
+    },
+    {
+      "tag": "US proposed rule; public comment deadline",
+      "title": "FDA proposes new clinical trial responsibilities and selects nine pilot teams",
+      "summary": "The Federal Register published the proposed rule on 21 December and set a 22 March 2027 comment deadline. The nine pilot teams were announced on 18 December; the proposal is not in force."
+    }
+  ],
+  "spotlight": [
+    {
+      "route": {
+        "view": "treatments",
+        "kind": "detail",
+        "targetId": "atezolizumab-imvigor011-mibc"
+      },
+      "title": "Japan authorizes ctDNA-guided adjuvant atezolizumab for bladder cancer",
+      "subtitle": "Japan indication approved 18 December 2026; test commercialization and public coverage are separate",
+      "date": 1797552000000
+    },
+    {
+      "route": {
+        "view": "treatments",
+        "kind": "detail",
+        "targetId": "dostarlimab-azur1-rectal-cancer"
+      },
+      "title": "Dostarlimab for dMMR/MSI-H Locally Advanced Rectal Cancer",
+      "subtitle": "Single-arm Phase II; FDA accelerated approval · US accelerated approval; India indication unverified",
+      "date": 0
+    },
+    {
+      "route": {
+        "view": "followup",
+        "kind": "followup",
+        "targetId": "matterhorn"
+      },
+      "title": "Durvalumab + FLOT",
+      "subtitle": "FDA approval · 25 Nov 2025",
+      "date": 0
+    },
+    {
+      "route": {
+        "view": "watchlist",
+        "kind": "watchlist",
+        "targetId": "cancer-radar-iarc-dec26"
+      },
+      "title": "IARC highlights cancer surveillance gaps among migrants in Europe",
+      "subtitle": "IARC program update; results pending",
+      "date": 0
+    }
+  ],
+  "sourceCount": 263,
+  "routeSummary": {
+    "approval": {
+      "route": {
+        "view": "treatments",
+        "kind": "detail",
+        "targetId": "atezolizumab-imvigor011-mibc"
+      },
+      "title": "Japan authorizes ctDNA-guided adjuvant atezolizumab for bladder cancer",
+      "subtitle": "Japan indication approved 18 December 2026; test commercialization and public coverage are separate",
+      "date": 1797552000000
+    }
+  }
+}

@@ -328,7 +328,16 @@ export async function buildDashboardEditions(rootDir) {
   const currentEditionId = changelogEntry.date;
   const currentSeeds = await loadDashboardSeeds(rootDir);
   const existingSnapshots = await loadExistingEditionSnapshots(rootDir);
-  const carryForwardHeadlines = currentEditionId === "2026-12-21" ? [
+  const carryForwardHeadlines = currentEditionId === "2026-12-22" ? [
+    ...currentSeeds.watchlistSignals
+      .filter(item => item.id === "neo212-gbm-plan-dec26")
+      .map(item => ({ tag: item.statusLabel, title: item.title, summary: item.whyMatters })),
+    {
+      tag: "US proposed rule; public comment deadline",
+      title: "FDA proposes new clinical trial responsibilities and selects nine pilot teams",
+      summary: "The Federal Register published the proposed rule on 21 December and set a 22 March 2027 comment deadline. The nine pilot teams were announced on 18 December; the proposal is not in force."
+    }
+  ] : currentEditionId === "2026-12-21" ? [
     ...currentSeeds.watchlistSignals
       .filter(item => item.id === "fh-renal-pathology-ai-dec26")
       .map(item => ({ tag: item.statusLabel, title: item.title, summary: item.whyMatters }))

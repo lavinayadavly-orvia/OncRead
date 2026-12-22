@@ -1,8 +1,25 @@
 {
-  "generatedAt": "2026-12-21T03:38:22.527Z",
-  "currentEditionId": "2026-12-21",
-  "currentEditionLabel": "21 December 2026",
+  "generatedAt": "2026-12-22T13:42:33.713Z",
+  "currentEditionId": "2026-12-22",
+  "currentEditionLabel": "22 December 2026",
   "editions": [
+    {
+      "id": "2026-12-22",
+      "editionLabel": "22 December 2026",
+      "preparedLabel": "December 22 Morning Edition",
+      "monthKey": "2026-12",
+      "monthLabel": "December 2026",
+      "summary": "The planned trial would compare NEO212 with existing options in recurrent glioblastoma and follow overall survival. FDA feedback as described by the sponsor is not marketing approval.",
+      "file": "/data/editions/2026-12-22.json",
+      "metrics": {
+        "insights": 4,
+        "treatments": 39,
+        "followupApprovals": 8,
+        "indiaMarketed": 4,
+        "watchlistSignals": 213,
+        "verifiedRecords": 263
+      }
+    },
     {
       "id": "2026-12-21",
       "editionLabel": "21 December 2026",
@@ -2167,8 +2184,22 @@
     {
       "monthKey": "2026-12",
       "monthLabel": "December 2026",
-      "leadEditionId": "2026-12-21",
+      "leadEditionId": "2026-12-22",
       "highlights": [
+        {
+          "editionId": "2026-12-22",
+          "editionLabel": "22 December 2026",
+          "tag": "Sponsor-reported FDA feedback; no approval or results",
+          "title": "NeOnc details randomized NEO212 trial plan for recurrent glioblastoma",
+          "summary": "The planned trial would compare NEO212 with existing options in recurrent glioblastoma and follow overall survival. FDA feedback as described by the sponsor is not marketing approval."
+        },
+        {
+          "editionId": "2026-12-22",
+          "editionLabel": "22 December 2026",
+          "tag": "US proposed rule; public comment deadline",
+          "title": "FDA proposes new clinical trial responsibilities and selects nine pilot teams",
+          "summary": "The Federal Register published the proposed rule on 21 December and set a 22 March 2027 comment deadline. The nine pilot teams were announced on 18 December; the proposal is not in force."
+        },
         {
           "editionId": "2026-12-21",
           "editionLabel": "21 December 2026",
@@ -2196,20 +2227,6 @@
           "tag": "Proposed rule plus pilot; not in force",
           "title": "FDA proposes new clinical trial responsibilities and selects nine pilot teams",
           "summary": "The proposal could change how US oncology trials assign oversight and manage data quality. It is not a final rule or a change to evidence requirements today."
-        },
-        {
-          "editionId": "2026-12-19",
-          "editionLabel": "19 December 2026",
-          "tag": "Peer-reviewed population-based cohort",
-          "title": "Los Angeles registry study finds persistent disparities in HPV-associated cancers",
-          "summary": "Falling overall incidence can hide gaps in prevention and diagnosis across groups. The local estimates should not be generalized to India."
-        },
-        {
-          "editionId": "2026-12-19",
-          "editionLabel": "19 December 2026",
-          "tag": "IARC program update; results pending",
-          "title": "IARC highlights cancer surveillance gaps among migrants in Europe",
-          "summary": "Language, cost and unfamiliar care systems can limit access to prevention, screening and diagnostic follow-up. The project has not yet quantified these gaps."
         }
       ]
     },
