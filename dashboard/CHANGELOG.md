@@ -1,5 +1,11 @@
 # Dashboard Changelog
 
+## 2026-12-23 - Zenddmya Approval, LINNET Safety Hold and Oncology Evidence
+
+- Added Zenddmya's FDA accelerated approval with label cohort estimates, boxed warnings, US list price, currency conversion and unresolved India access; linked the ASCO 2026 manufacturing abstract separately from treatment outcomes.
+- Added MacroGenics' reported LINNET partial clinical hold and study wind-down, Chugai's Japanese inavolisib filing, and a prostate radiotherapy evidence synthesis with its limitations.
+- Logged non-oncology and non-practice-changing candidates in the source ledger. Existing dashboard architecture, evidence ratings and Word report unchanged.
+
 ## 2026-12-22 - FDA Trial Rule Comment Deadline and NEO212 Study Design
 
 - Updated the FDA trial oversight dossier with the published proposal and comment deadline, retaining the original announcement and pilot dates.

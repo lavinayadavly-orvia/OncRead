@@ -1,5 +1,33 @@
 const treatments = [
   {
+    id: "zenddmya-anitocabtagene", short: "Zenddmya", name: "FDA grants accelerated approval to Zenddmya for relapsed or refractory myeloma", cancer: "Multiple myeloma",
+    setting: "Adults after at least three prior lines including a proteasome inhibitor, an immunomodulatory agent and an anti-CD38 antibody",
+    company: "Kite Pharma (Gilead)", phase: "Single-arm Phase II; FDA accelerated approval",
+    impact: "High for heavily pretreated myeloma", impactGroup: "high", maturity: 99, impactScore: 88, eventDate: "2026-12-21",
+    headline: "95% overall response", headlineNote: "FDA analysis of 113 evaluable patients; median response duration 25.6 months",
+    benefit: "Zenddmya (anitocabtagene autoleucel, anito-cel) is a BCMA-directed autologous CAR-T therapy. FDA granted accelerated approval based on response and durability; continued approval may depend on verifying clinical benefit.",
+    safety: "Boxed warnings include cytokine release syndrome (CRS), ICANS, IEC-HS, prolonged cytopenia and secondary T-cell malignancies. In the 124-patient safety set, CRS occurred in 86% (1% grade 3 or higher); ICANS occurred in 14% (3% grade 3 or 4). Specialized monitoring is required.",
+    cost: "US list price USD 618,000, attributed to Gilead by Reuters. Approx. INR 5.73 crore at the 22 December FBIL rate of INR 92.6505/USD. Conversion only; excludes facility and supportive-care costs and is not an India price.",
+    indiaPrice: "No official INR price, public procurement or reimbursement verified.",
+    indiaStatus: "not-launched", indiaLabel: "US accelerated approval; India access unverified",
+    launch: "FDA approval letter 21 December 2026; publicly announced 22 December",
+    indiaCaveat: "No CDSCO authorization, commercial availability or official India launch date verified. Other CAR-T products do not establish access to this product.",
+    limitations: "No concurrent comparator; survival benefit and relative efficacy or safety versus other CAR-T products are not established.",
+    detailSections: [
+      ["Design and population", "US multicenter, open-label, single-arm Phase II iMMagine-1; 113 patients in the FDA efficacy analysis and 124 in the safety set. No concurrent comparator. The approved setting is distinct from investigational earlier-line use.", "wide"],
+      ["Endpoints and effect", "FDA-adjudicated response: 95% (95% CI 88.8-98.0); complete or stringent complete response: 61.0% (51.4-70.1); median duration of response: 25.6 months (20.3-not estimable). These are label analysis figures, not a new randomized efficacy result.", "wide"],
+      ["US list price", "USD 618,000 per treatment, as confirmed by Gilead to Reuters. Approx. INR 5.73 crore using the 22 December FBIL reference rate. This drug-only conversion is not an Indian price or a total treatment cost.", "wide"],
+      ["Access", "Kite planned distribution through its authorized US network; the announcement did not establish immediate capacity or insurance coverage at each site.", "wide"]
+    ],
+    source: "https://www.fda.gov/vaccines-blood-biologics/zenddmya", sourceLabel: "FDA label and approval letter",
+    supportingSources: [
+      { label: "FDA CBER approval assessment", url: "https://www.fda.gov/vaccines-blood-biologics/whats-new-biologics/cber-statement-fda-approval-zenddmya-relapsed-or-refractory-multiple-myeloma" },
+      { label: "iMMagine-1 peer-reviewed report", url: "https://www.nejm.org/doi/full/10.1056/NEJMoa2610130" },
+      { label: "iMMagine-1 registry", url: "https://clinicaltrials.gov/study/NCT05396885" },
+      { label: "Reuters: company-provided US list price", url: "https://kelofm.com/2026/12/22/us-fda-approves-gileads-blood-cancer-cell-therapy/" }
+    ]
+  },
+  {
     id: "atezolizumab-imvigor011-mibc", short: "Tecentriq + Signatera selection", name: "Japan authorizes ctDNA-guided adjuvant atezolizumab for bladder cancer", cancer: "Bladder cancer",
     setting: "MRD-positive muscle-invasive bladder cancer after radical cystectomy", company: "Chugai / Roche; companion diagnostic developed by Natera", phase: "Phase III; Japan indication approved",
     impact: "High in biomarker-selected postoperative disease", impactGroup: "high", maturity: 99, impactScore: 90, eventDate: "2026-12-18",
@@ -1272,6 +1300,70 @@ const followupDetails = {
 asco2025Followup.forEach(item => Object.assign(item, followupDetails[item.id]));
 
 const watchlistSignals = [
+  {
+    id: "linnet-lorigerlimab-hold-dec26", title: "MacroGenics winds down lorigerlimab development after a new LINNET safety hold",
+    short: "Lorigerlimab LINNET safety hold", category: "Safety and trial discontinuation", status: "negative", statusLabel: "Sponsor-reported partial FDA hold and wind-down",
+    geography: "United States FDA; LINNET sites and participants", cancer: "Clear cell gynecologic cancer",
+    issue: "MacroGenics ended new enrollment and said it would wind down LINNET and discontinue company-sponsored development of investigational lorigerlimab.",
+    organization: "MacroGenics; US FDA partial clinical hold as reported by sponsor.",
+    population: "Phase II monotherapy study; 17 of 20 planned patients treated in the lower-dose clear cell cohort at the time of disclosure.",
+    comparator: "No concurrent comparator in this cohort.", endpoint: "Trial response and safety; this disclosure concerns serious adverse events and study status.",
+    effect: "No new response estimate or confidence interval reported for the affected cohort.",
+    safety: "Sponsor reported serious adverse events including two grade 4 immune-mediated events. Do not interpret the event count as an adjudicated patient-level rate.",
+    whyMatters: "No new patients can enroll under the reported partial hold. Existing participants could continue under the hold while investigators coordinate the wind-down.",
+    whoAffected: "Patients with clear cell gynecologic cancer and LINNET trial teams.",
+    decisionImpact: "Do not rely on LINNET for new enrollment; confirm active participant arrangements with the study site.",
+    evidenceStrength: "Sponsor release and SEC filing; independent FDA hold letter not verified.",
+    limitations: "No complete safety table or updated benefit-risk analysis was released. This is not a market withdrawal or a class-wide safety conclusion.",
+    nextMilestone: "Verify registry wind-down, participant follow-up and any full results disclosure.",
+    verification: "Disclosed 21 December 2026 at 16:15 EST (21:15 UTC), within this edition's window.",
+    source: "https://www.sec.gov/Archives/edgar/data/1125345/000112534526000083/mgnx-20261221.htm",
+    secondarySource: "https://ir.macrogenics.com/news-releases/news-release-details/macrogenics-discontinues-lorigerlimab-development-clear-cell",
+    indiaImpact: "India availability not verified; no official India launch date announced.", cost: "No commercial price in USD or INR reported.", date: "21 December 2026"
+  },
+  {
+    id: "inavolisib-japan-filing-dec26", title: "Chugai files inavolisib for PIK3CA-mutated breast cancer in Japan",
+    short: "Inavolisib Japan filing", category: "Regulatory policy and trial methodology", status: "regulatory", statusLabel: "Sponsor-reported filing; not Japan approval",
+    geography: "Japan", cancer: "PIK3CA-mutated, HR-positive, HER2-negative unresectable or recurrent breast cancer",
+    issue: "Chugai submitted inavolisib under Japan's conditional approval system. The filing draws on global INAVO120 and selected Japanese Phase I/II JO45849 data.",
+    organization: "Chugai Pharmaceutical / Roche; Japan MHLW application.",
+    population: "INAVO120 enrolled patients progressing during or within 12 months of adjuvant endocrine therapy, untreated systemically for advanced disease.",
+    comparator: "Randomized double-blind Phase III: inavolisib versus placebo, both with palbociclib and fulvestrant.",
+    endpoint: "Investigator-assessed progression-free survival (primary) and overall survival (key secondary).",
+    effect: "Previously reported median PFS 15.0 vs 7.3 months at primary analysis, HR 0.43 (95% CI 0.32-0.59); final OS 34.0 vs 27.0 months, HR 0.67 (95% CI 0.48-0.94).",
+    safety: "At final OS analysis, hyperglycemia occurred in 63.4%, stomatitis in 55.3%, diarrhea in 52.2% and rash in 26.7% of inavolisib recipients; 6.8% discontinued inavolisib due to adverse events.",
+    whyMatters: "The filing is a step toward possible Japanese availability of a biomarker-selected treatment; it does not establish a Japanese label or launch.",
+    whoAffected: "Patients with PIK3CA-mutated breast cancer, clinicians and molecular testing services in Japan.",
+    decisionImpact: "Track the MHLW decision and approved population before assuming access.",
+    evidenceStrength: "Official sponsor filing statement with prior randomized trial evidence.",
+    limitations: "No new efficacy readout or regulator decision. Trial eligibility does not establish the eventual Japan label.",
+    nextMilestone: "Confirm MHLW decision, label and Japanese reimbursement.",
+    verification: "Chugai dated the filing and release 22 December 2026.",
+    source: "https://www.chugai-pharm.co.jp/news/cont_file_dl.php?f=261222_einavolisib_NDA.pdf&rep=130%2C1320&src=%5B%250%5D%2C%5B%251%5D",
+    secondarySource: "https://clinicaltrials.gov/study/NCT04191499",
+    indiaImpact: "October 2025 CDSCO expert committee recommended conditional import and marketing permission. Final authorization, routine access and official launch date were not verified.",
+    cost: "No Japanese price in JPY, INR conversion or official India price verified.", date: "22 December 2026"
+  },
+  {
+    id: "prostate-sbrt-review-dec26", title: "Prostate radiotherapy review finds no firm evidence of short-course survival superiority",
+    short: "Prostate SBRT evidence review", category: "Radiotherapy and supportive care", status: "published", statusLabel: "Published systematic review; no high-certainty outcome",
+    geography: "Multistudy evidence; not an India-specific analysis", cancer: "Prostate cancer",
+    issue: "Caglar and colleagues reviewed stereotactic body radiotherapy (SBRT) versus conventionally fractionated radiotherapy.",
+    organization: "Academic review authors; no specific device or manufacturer evaluated.",
+    population: "25 studies in the review, 16 in meta-analysis; populations and definitions varied. Trial phase not applicable to review.",
+    comparator: "Conventionally fractionated radiotherapy.", endpoint: "Overall survival, PSA-based control, acute and late gastrointestinal and genitourinary toxicity.",
+    effect: "Pooled overall survival association RR 1.497 (95% CI 1.110-2.018), sensitive to removal of one study. PSA control HR 1.135 (95% CI 0.945-1.364); 24-month mortality did not differ significantly.",
+    safety: "Late gastrointestinal toxicity RR 0.630 (95% CI 0.412-0.963), a fragile result. Acute gastrointestinal and acute or late genitourinary toxicity did not differ significantly.",
+    whyMatters: "Shorter treatment schedules can matter to patients and services, but this synthesis does not establish a survival advantage.",
+    whoAffected: "Patients and radiotherapy teams considering prostate cancer fractionation.",
+    decisionImpact: "Use setting-specific randomized evidence and current practice guidance for treatment selection rather than extrapolating the pooled survival association.",
+    evidenceStrength: "Peer-reviewed synthesis; certainty ranged from very low to moderate.",
+    limitations: "Predominantly observational, heterogeneous evidence. Pooled associations do not establish causal superiority.",
+    nextMilestone: "Track mature randomized outcome and standardized toxicity data.",
+    verification: "Journal published the accepted manuscript online on 22 December 2026; exact hour not reported.",
+    source: "https://link.springer.com/article/10.1007/s00432-026-06684-6",
+    indiaImpact: "No India-specific access, launch or procurement change established.", cost: "Comparative regimen cost in INR not verified; no new product pricing applies.", date: "22 December 2026"
+  },
   {
     id: "neo212-gbm-plan-dec26", title: "NeOnc details randomized NEO212 trial plan for recurrent glioblastoma",
     short: "NEO212 trial plan", category: "Trial development milestones", status: "regulatory", statusLabel: "Sponsor-reported FDA feedback; no approval or results",
@@ -7241,6 +7333,16 @@ const watchlistSignals = [
 
 const asco2026Programs = [
   {
+    id: "anito-cel-manufacturing", trial: "Anito-cel manufacturing experience", cancer: "Multiple myeloma",
+    molecule: "Anitocabtagene autoleucel (anito-cel)", brand: "Zenddmya", organization: "Kite Pharma (Gilead)",
+    abstract: "2550", supplement: 16, status: "Research follow-up",
+    design: "Conference-only pooled manufacturing analysis from clinical trials in relapsed/refractory or newly diagnosed myeloma; no treatment comparator.",
+    result: "ASCO abstract reported successful manufacturing for 104 of 104 patients with dispositioned lots; this was not a clinical response or commercial delivery measure.",
+    india: "India authorization, routine availability, launch date and price not verified.",
+    updates: [["22 Dec 2026 public announcement · United States", "FDA letter dated 21 December grants accelerated approval only for adults with relapsed or refractory myeloma after at least three specified prior lines. This does not approve newly diagnosed use.", "https://www.fda.gov/vaccines-blood-biologics/zenddmya"]],
+    dossier: "detail:zenddmya-anitocabtagene"
+  },
+  {
     id: "rasolute-302",
     trial: "RASolute 302",
     cancer: "Pancreatic cancer",
@@ -9351,6 +9453,7 @@ function openInsightTarget(view, kind, id) {
 }
 
 const asco2026RelatedTerms = {
+  "anito-cel-manufacturing": ["anitocabtagene", "anito-cel", "zenddmya"],
   "rasolute-302": ["daraxonrasib", "rasonque"],
   proteus: ["apalutamide", "erleada", "proteus"],
   sarc041: ["sarc041", "abemaciclib", "verzenio"],

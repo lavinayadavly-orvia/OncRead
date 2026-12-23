@@ -1,8 +1,25 @@
 {
-  "generatedAt": "2026-12-22T13:42:33.713Z",
-  "currentEditionId": "2026-12-22",
-  "currentEditionLabel": "22 December 2026",
+  "generatedAt": "2026-12-23T00:45:36.096Z",
+  "currentEditionId": "2026-12-23",
+  "currentEditionLabel": "23 December 2026",
   "editions": [
+    {
+      "id": "2026-12-23",
+      "editionLabel": "23 December 2026",
+      "preparedLabel": "December 23 Morning Edition",
+      "monthKey": "2026-12",
+      "monthLabel": "December 2026",
+      "summary": "Zenddmya (anitocabtagene autoleucel, anito-cel) is a BCMA-directed autologous CAR-T therapy. FDA granted accelerated approval based on response and durability; continued approval may depend on verifying clinical benefit.",
+      "file": "/data/editions/2026-12-23.json",
+      "metrics": {
+        "insights": 4,
+        "treatments": 40,
+        "followupApprovals": 8,
+        "indiaMarketed": 4,
+        "watchlistSignals": 216,
+        "verifiedRecords": 267
+      }
+    },
     {
       "id": "2026-12-22",
       "editionLabel": "22 December 2026",
@@ -2184,8 +2201,36 @@
     {
       "monthKey": "2026-12",
       "monthLabel": "December 2026",
-      "leadEditionId": "2026-12-22",
+      "leadEditionId": "2026-12-23",
       "highlights": [
+        {
+          "editionId": "2026-12-23",
+          "editionLabel": "23 December 2026",
+          "tag": "US accelerated approval",
+          "title": "FDA grants accelerated approval to Zenddmya for relapsed or refractory myeloma",
+          "summary": "The FDA approved Kite's CAR-T therapy after at least three specified prior lines. The single-arm study showed a 95% response rate; confirmation of clinical benefit is still required."
+        },
+        {
+          "editionId": "2026-12-23",
+          "editionLabel": "23 December 2026",
+          "tag": "Sponsor-reported partial FDA hold and wind-down",
+          "title": "MacroGenics winds down lorigerlimab development after a new LINNET safety hold",
+          "summary": "No new patients can enroll under the reported partial hold. Existing participants could continue under the hold while investigators coordinate the wind-down."
+        },
+        {
+          "editionId": "2026-12-23",
+          "editionLabel": "23 December 2026",
+          "tag": "Sponsor-reported filing; not Japan approval",
+          "title": "Chugai files inavolisib for PIK3CA-mutated breast cancer in Japan",
+          "summary": "The filing is a step toward possible Japanese availability of a biomarker-selected treatment; it does not establish a Japanese label or launch."
+        },
+        {
+          "editionId": "2026-12-23",
+          "editionLabel": "23 December 2026",
+          "tag": "Published systematic review; no high-certainty outcome",
+          "title": "Prostate radiotherapy review finds no firm evidence of short-course survival superiority",
+          "summary": "Shorter treatment schedules can matter to patients and services, but this synthesis does not establish a survival advantage."
+        },
         {
           "editionId": "2026-12-22",
           "editionLabel": "22 December 2026",
@@ -2199,34 +2244,6 @@
           "tag": "US proposed rule; public comment deadline",
           "title": "FDA proposes new clinical trial responsibilities and selects nine pilot teams",
           "summary": "The Federal Register published the proposed rule on 21 December and set a 22 March 2027 comment deadline. The nine pilot teams were announced on 18 December; the proposal is not in force."
-        },
-        {
-          "editionId": "2026-12-21",
-          "editionLabel": "21 December 2026",
-          "tag": "Published retrospective diagnostic validation",
-          "title": "AI pathology study flags a rare, aggressive kidney cancer subtype",
-          "summary": "If prospectively validated, the model could help pathologists prioritize confirmatory testing for an uncommon aggressive kidney cancer that can resemble other subtypes."
-        },
-        {
-          "editionId": "2026-12-20",
-          "editionLabel": "20 December 2026",
-          "tag": "Published single-center randomized study",
-          "title": "Chennai study reports less severe oral mucositis with mucosa-sparing radiotherapy",
-          "summary": "Sparing uninvolved oral mucosa may reduce severe mouth inflammation during head and neck radiotherapy. This small trial does not establish equivalent tumor control."
-        },
-        {
-          "editionId": "2026-12-19",
-          "editionLabel": "19 December 2026",
-          "tag": "Japan approval; companion test coverage unverified beyond notice",
-          "title": "Japan authorizes ctDNA-guided adjuvant atezolizumab for bladder cancer",
-          "summary": "Japan approved atezolizumab after cystectomy for MRD-positive bladder cancer. Chugai said the required companion diagnostic was not yet covered by Japanese public insurance."
-        },
-        {
-          "editionId": "2026-12-19",
-          "editionLabel": "19 December 2026",
-          "tag": "Proposed rule plus pilot; not in force",
-          "title": "FDA proposes new clinical trial responsibilities and selects nine pilot teams",
-          "summary": "The proposal could change how US oncology trials assign oversight and manage data quality. It is not a final rule or a change to evidence requirements today."
         }
       ]
     },

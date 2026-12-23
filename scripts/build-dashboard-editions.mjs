@@ -328,7 +328,17 @@ export async function buildDashboardEditions(rootDir) {
   const currentEditionId = changelogEntry.date;
   const currentSeeds = await loadDashboardSeeds(rootDir);
   const existingSnapshots = await loadExistingEditionSnapshots(rootDir);
-  const carryForwardHeadlines = currentEditionId === "2026-12-22" ? [
+  const carryForwardHeadlines = currentEditionId === "2026-12-23" ? [
+    {
+      tag: "US accelerated approval",
+      title: currentSeeds.treatments.find(item => item.id === "zenddmya-anitocabtagene").name,
+      summary: "The FDA approved Kite's CAR-T therapy after at least three specified prior lines. The single-arm study showed a 95% response rate; confirmation of clinical benefit is still required."
+    },
+    ...["linnet-lorigerlimab-hold-dec26", "inavolisib-japan-filing-dec26", "prostate-sbrt-review-dec26"].map(id => {
+      const item = currentSeeds.watchlistSignals.find(signal => signal.id === id);
+      return { tag: item.statusLabel, title: item.title, summary: item.whyMatters };
+    })
+  ] : currentEditionId === "2026-12-22" ? [
     ...currentSeeds.watchlistSignals
       .filter(item => item.id === "neo212-gbm-plan-dec26")
       .map(item => ({ tag: item.statusLabel, title: item.title, summary: item.whyMatters })),

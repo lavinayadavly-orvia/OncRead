@@ -1,0 +1,94 @@
+{
+  "id": "2026-12-23",
+  "editionLabel": "23 December 2026",
+  "preparedLabel": "December 23 Morning Edition",
+  "monthKey": "2026-12",
+  "monthLabel": "December 2026",
+  "summary": "Zenddmya (anitocabtagene autoleucel, anito-cel) is a BCMA-directed autologous CAR-T therapy. FDA granted accelerated approval based on response and durability; continued approval may depend on verifying clinical benefit.",
+  "provenance": "Generated from the current working tree.",
+  "metrics": {
+    "insights": 4,
+    "treatments": 40,
+    "followupApprovals": 8,
+    "indiaMarketed": 4,
+    "watchlistSignals": 216,
+    "verifiedRecords": 267
+  },
+  "headlines": [
+    {
+      "tag": "US accelerated approval",
+      "title": "FDA grants accelerated approval to Zenddmya for relapsed or refractory myeloma",
+      "summary": "The FDA approved Kite's CAR-T therapy after at least three specified prior lines. The single-arm study showed a 95% response rate; confirmation of clinical benefit is still required."
+    },
+    {
+      "tag": "Sponsor-reported partial FDA hold and wind-down",
+      "title": "MacroGenics winds down lorigerlimab development after a new LINNET safety hold",
+      "summary": "No new patients can enroll under the reported partial hold. Existing participants could continue under the hold while investigators coordinate the wind-down."
+    },
+    {
+      "tag": "Sponsor-reported filing; not Japan approval",
+      "title": "Chugai files inavolisib for PIK3CA-mutated breast cancer in Japan",
+      "summary": "The filing is a step toward possible Japanese availability of a biomarker-selected treatment; it does not establish a Japanese label or launch."
+    },
+    {
+      "tag": "Published systematic review; no high-certainty outcome",
+      "title": "Prostate radiotherapy review finds no firm evidence of short-course survival superiority",
+      "summary": "Shorter treatment schedules can matter to patients and services, but this synthesis does not establish a survival advantage."
+    }
+  ],
+  "spotlight": [
+    {
+      "route": {
+        "view": "treatments",
+        "kind": "detail",
+        "targetId": "zenddmya-anitocabtagene"
+      },
+      "title": "FDA grants accelerated approval to Zenddmya for relapsed or refractory myeloma",
+      "subtitle": "FDA approval letter 21 December 2026; publicly announced 22 December",
+      "date": 1797811200000
+    },
+    {
+      "route": {
+        "view": "treatments",
+        "kind": "detail",
+        "targetId": "dostarlimab-azur1-rectal-cancer"
+      },
+      "title": "Dostarlimab for dMMR/MSI-H Locally Advanced Rectal Cancer",
+      "subtitle": "Single-arm Phase II; FDA accelerated approval · US accelerated approval; India indication unverified",
+      "date": 0
+    },
+    {
+      "route": {
+        "view": "followup",
+        "kind": "followup",
+        "targetId": "matterhorn"
+      },
+      "title": "Durvalumab + FLOT",
+      "subtitle": "FDA approval · 25 Nov 2025",
+      "date": 0
+    },
+    {
+      "route": {
+        "view": "watchlist",
+        "kind": "watchlist",
+        "targetId": "cancer-radar-iarc-dec26"
+      },
+      "title": "IARC highlights cancer surveillance gaps among migrants in Europe",
+      "subtitle": "IARC program update; results pending",
+      "date": 0
+    }
+  ],
+  "sourceCount": 267,
+  "routeSummary": {
+    "approval": {
+      "route": {
+        "view": "treatments",
+        "kind": "detail",
+        "targetId": "zenddmya-anitocabtagene"
+      },
+      "title": "FDA grants accelerated approval to Zenddmya for relapsed or refractory myeloma",
+      "subtitle": "FDA approval letter 21 December 2026; publicly announced 22 December",
+      "date": 1797811200000
+    }
+  }
+}
