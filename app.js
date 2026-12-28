@@ -1301,6 +1301,28 @@ asco2025Followup.forEach(item => Object.assign(item, followupDetails[item.id]));
 
 const watchlistSignals = [
   {
+    id: "pembrolizumab-nsclc-stop-croatia-dec26", title: "Croatian cohort tracks lung cancer outcomes after stopping pembrolizumab",
+    short: "Pembrolizumab duration in lung cancer", category: "Radiotherapy and supportive care", status: "published", statusLabel: "Published retrospective cohort; no continuation comparator",
+    geography: "Zagreb region, Croatia", cancer: "Metastatic non-small cell lung cancer without targetable genomic alterations",
+    issue: "Outcomes after elective discontinuation of pembrolizumab (Keytruda, Merck/MSD) with or without chemotherapy after about two years, with exploratory reporting of focused radiotherapy.",
+    organization: "Sestre Milosrdnice University Hospital Centre and collaborators.",
+    population: "28 of 133 patients who started pembrolizumab-based therapy completed at least two years and entered the retrospective analysis; clinical trial phase not applicable.",
+    comparator: "No group that continued immunotherapy; no randomized radiotherapy comparison.",
+    endpoint: "Overall survival and modified progression-free survival from discontinuation. Limited progression recorded only as an indication for focused radiotherapy did not count toward the modified endpoint.",
+    effect: "At 36 months after stopping, estimated overall survival was 85.0% (95% CI 64.7-94.1) and modified progression-free survival was 56.1% (95% CI 35.8-72.3). Median follow-up after discontinuation was 31.7 months.",
+    safety: "Adverse events were documented in 5 of 18 focused radiotherapy recipients, including one grade 4 spinal cord compression after reirradiation at a site of recurrence. The study does not isolate the cause of that event.",
+    whyMatters: "Some selected long-term responders remained stable after stopping, but the study cannot determine whether stopping is better or worse than continuing.",
+    whoAffected: "Patients with metastatic lung cancer who reach about two years of pembrolizumab-based treatment and their thoracic oncology and radiotherapy teams.",
+    decisionImpact: "Informs discussion of treatment duration and surveillance. Does not support a routine stop rule or routine focused radiotherapy.",
+    evidenceStrength: "Published descriptive cohort; older independent observational studies provide context, not a randomized validation.",
+    limitations: "Small selected cohort, wide confidence intervals, no continuation comparator, and exploratory use of radiotherapy. The modified progression endpoint is not interchangeable with standard progression-free survival.",
+    nextMilestone: "Look for prospective comparison of stopping versus continuing and standardized progression and radiotherapy safety outcomes.",
+    verification: "Publisher lists 27 December 2026 as online publication date; exact time not reported. No new regulatory decision.",
+    source: "https://www.mdpi.com/2072-6694/19/1/71", secondarySource: "https://pubmed.ncbi.nlm.nih.gov/37270700/",
+    indiaImpact: "No change to India availability, indication, reimbursement or official launch timing verified.",
+    cost: "Treatment and follow-up costs in EUR or INR not reported.", date: "27 December 2026"
+  },
+  {
     id: "linnet-lorigerlimab-hold-dec26", title: "MacroGenics winds down lorigerlimab development after a new LINNET safety hold",
     short: "Lorigerlimab LINNET safety hold", category: "Safety and trial discontinuation", status: "negative", statusLabel: "Sponsor-reported partial FDA hold and wind-down",
     geography: "United States FDA; LINNET sites and participants", cancer: "Clear cell gynecologic cancer",

@@ -1,8 +1,25 @@
 {
-  "generatedAt": "2026-12-23T00:45:36.096Z",
-  "currentEditionId": "2026-12-23",
-  "currentEditionLabel": "23 December 2026",
+  "generatedAt": "2026-12-28T03:39:48.463Z",
+  "currentEditionId": "2026-12-28",
+  "currentEditionLabel": "28 December 2026",
   "editions": [
+    {
+      "id": "2026-12-28",
+      "editionLabel": "28 December 2026",
+      "preparedLabel": "December 28 Morning Edition",
+      "monthKey": "2026-12",
+      "monthLabel": "December 2026",
+      "summary": "Some selected long-term responders remained stable after stopping, but the study cannot determine whether stopping is better or worse than continuing.",
+      "file": "/data/editions/2026-12-28.json",
+      "metrics": {
+        "insights": 4,
+        "treatments": 40,
+        "followupApprovals": 8,
+        "indiaMarketed": 4,
+        "watchlistSignals": 217,
+        "verifiedRecords": 268
+      }
+    },
     {
       "id": "2026-12-23",
       "editionLabel": "23 December 2026",
@@ -2201,8 +2218,15 @@
     {
       "monthKey": "2026-12",
       "monthLabel": "December 2026",
-      "leadEditionId": "2026-12-23",
+      "leadEditionId": "2026-12-28",
       "highlights": [
+        {
+          "editionId": "2026-12-28",
+          "editionLabel": "28 December 2026",
+          "tag": "Published retrospective cohort; no continuation comparator",
+          "title": "Croatian cohort tracks lung cancer outcomes after stopping pembrolizumab",
+          "summary": "Some selected long-term responders remained stable after stopping, but the study cannot determine whether stopping is better or worse than continuing."
+        },
         {
           "editionId": "2026-12-23",
           "editionLabel": "23 December 2026",
@@ -2237,13 +2261,6 @@
           "tag": "Sponsor-reported FDA feedback; no approval or results",
           "title": "NeOnc details randomized NEO212 trial plan for recurrent glioblastoma",
           "summary": "The planned trial would compare NEO212 with existing options in recurrent glioblastoma and follow overall survival. FDA feedback as described by the sponsor is not marketing approval."
-        },
-        {
-          "editionId": "2026-12-22",
-          "editionLabel": "22 December 2026",
-          "tag": "US proposed rule; public comment deadline",
-          "title": "FDA proposes new clinical trial responsibilities and selects nine pilot teams",
-          "summary": "The Federal Register published the proposed rule on 21 December and set a 22 March 2027 comment deadline. The nine pilot teams were announced on 18 December; the proposal is not in force."
         }
       ]
     },

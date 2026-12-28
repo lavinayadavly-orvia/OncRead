@@ -1,5 +1,10 @@
 # Dashboard Changelog
 
+## 2026-12-28 - Lung Cancer Immunotherapy Duration
+
+- Added a Croatian retrospective cohort on elective pembrolizumab discontinuation and subsequent radiotherapy as a watchlist item. Captured selective enrollment, modified progression definition, wide intervals and the absence of a continuation comparator.
+- Logged repeated regulatory news, older primary publications and exploratory studies without validated decision thresholds. Dashboard architecture, evidence ratings, treatment records and Word report unchanged.
+
 ## 2026-12-23 - Zenddmya Approval, LINNET Safety Hold and Oncology Evidence
 
 - Added Zenddmya's FDA accelerated approval with label cohort estimates, boxed warnings, US list price, currency conversion and unresolved India access; linked the ASCO 2026 manufacturing abstract separately from treatment outcomes.

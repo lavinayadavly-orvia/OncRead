@@ -328,7 +328,11 @@ export async function buildDashboardEditions(rootDir) {
   const currentEditionId = changelogEntry.date;
   const currentSeeds = await loadDashboardSeeds(rootDir);
   const existingSnapshots = await loadExistingEditionSnapshots(rootDir);
-  const carryForwardHeadlines = currentEditionId === "2026-12-23" ? [
+  const carryForwardHeadlines = currentEditionId === "2026-12-28" ? [
+    ...currentSeeds.watchlistSignals
+      .filter(item => item.id === "pembrolizumab-nsclc-stop-croatia-dec26")
+      .map(item => ({ tag: item.statusLabel, title: item.title, summary: item.whyMatters }))
+  ] : currentEditionId === "2026-12-23" ? [
     {
       tag: "US accelerated approval",
       title: currentSeeds.treatments.find(item => item.id === "zenddmya-anitocabtagene").name,

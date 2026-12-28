@@ -1,6 +1,12 @@
 # Dashboard Source Ledger
 
-Updated: 2026-12-23
+Updated: 2026-12-28
+
+## 2026-12-28 Verified Updates and Review Checks
+
+- Review window: 27 December 06:15 to 28 December 06:15 IST (00:45 UTC to 00:45 UTC); trigger arrived after the deadline.
+- Lung cancer treatment duration: [Croatian cohort in Cancers](https://www.mdpi.com/2072-6694/19/1/71), published 27 December, hour not reported. Checked the confidence intervals against Figure 2 and the radiotherapy safety observation against the results. [Independent comparative observational study](https://pubmed.ncbi.nlm.nih.gov/37270700/) provides context; neither establishes equivalence of treatment durations or confirms benefit from radiotherapy.
+- Exclusions: [December FDA oncology roundup](https://www.targetedonc.com/view/fda-oncology-roundup-december-2026) summarized earlier decisions, not new regulatory actions. [Breast cancer cardio-oncology coverage](https://terraworldnews.com/en/news/2026/12/27/studie-herzrisiko-brustkrebs-prevent-2026-12-27) cited a 22 December study; the [colon chemotherapy synthesis](https://www.mdpi.com/2075-4426/17/1/16) was dated 26 December with no verified later first visibility. [Cemiplimab trial registry](https://clinicaltrials.gov/study/NCT06931717) did not substantiate a new result. [TMB and gene-expression analysis](https://www.mdpi.com/2072-6694/19/1/75) and [lung histology pathway analysis](https://www.mdpi.com/1422-0067/28/1/220) did not establish a prospectively validated clinical decision rule. Targeted screening, safety, regulatory, India access and pricing checks did not substantiate another material change for this window.
 
 ## 2026-12-23 Verified Updates and Review Checks
 
