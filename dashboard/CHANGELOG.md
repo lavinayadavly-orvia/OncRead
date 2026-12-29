@@ -1,5 +1,11 @@
 # Dashboard Changelog
 
+## 2026-12-29 - Pancreatic Radiotherapy Authorization and Trial Updates
+
+- Added the sponsor-reported Israeli Alpha DaRT device authorization and linked ASCO 2026 abstract 4215. Distinguished regulatory status, conference feasibility data and reimbursement.
+- Added negative final RS5614 lung trial results, VS-7375 recruitment and planned trials, revised RAMP 301 forecasts, and early-stage teverelix FDA feedback.
+- Logged retrospective news and older announcements in the source ledger. No changes to dashboard architecture, ratings or Word report.
+
 ## 2026-12-28 - Lung Cancer Immunotherapy Duration
 
 - Added a Croatian retrospective cohort on elective pembrolizumab discontinuation and subsequent radiotherapy as a watchlist item. Captured selective enrollment, modified progression definition, wide intervals and the absence of a continuation comparator.

@@ -1,8 +1,25 @@
 {
-  "generatedAt": "2026-12-28T03:39:48.463Z",
-  "currentEditionId": "2026-12-28",
-  "currentEditionLabel": "28 December 2026",
+  "generatedAt": "2026-12-29T03:30:13.296Z",
+  "currentEditionId": "2026-12-29",
+  "currentEditionLabel": "29 December 2026",
   "editions": [
+    {
+      "id": "2026-12-29",
+      "editionLabel": "29 December 2026",
+      "preparedLabel": "December 29 Morning Edition",
+      "monthKey": "2026-12",
+      "monthLabel": "December 2026",
+      "summary": "The reported Israeli authorization adds a local treatment option to consider for pancreatic cancer, but does not establish a survival benefit versus standard care or a replacement for systemic therapy.",
+      "file": "/data/editions/2026-12-29.json",
+      "metrics": {
+        "insights": 4,
+        "treatments": 40,
+        "followupApprovals": 8,
+        "indiaMarketed": 4,
+        "watchlistSignals": 222,
+        "verifiedRecords": 273
+      }
+    },
     {
       "id": "2026-12-28",
       "editionLabel": "28 December 2026",
@@ -2218,49 +2235,49 @@
     {
       "monthKey": "2026-12",
       "monthLabel": "December 2026",
-      "leadEditionId": "2026-12-28",
+      "leadEditionId": "2026-12-29",
       "highlights": [
+        {
+          "editionId": "2026-12-29",
+          "editionLabel": "29 December 2026",
+          "tag": "Sponsor-reported Israeli device authorization",
+          "title": "Alpha Tau reports Israeli marketing authorization for Alpha DaRT in pancreatic cancer",
+          "summary": "The reported Israeli authorization adds a local treatment option to consider for pancreatic cancer, but does not establish a survival benefit versus standard care or a replacement for systemic therapy."
+        },
+        {
+          "editionId": "2026-12-29",
+          "editionLabel": "29 December 2026",
+          "tag": "Sponsor-released final Phase II results; primary criterion missed",
+          "title": "Final Japanese RS5614 plus nivolumab lung trial missed its primary success criterion",
+          "summary": "The final results reinforce that this investigational combination missed its primary criterion. Historical comparisons do not establish a benefit from adding RS5614."
+        },
+        {
+          "editionId": "2026-12-29",
+          "editionLabel": "29 December 2026",
+          "tag": "Sponsor-reported recruitment and trial design updates",
+          "title": "Verastem reports first-line pancreatic Phase III recruitment and plans further KRAS G12D trials",
+          "summary": "Enrollment opens a path to randomized evidence for VS-7375 combinations in first-line KRAS G12D pancreatic cancer. It is not an approval or evidence of superiority."
+        },
+        {
+          "editionId": "2026-12-29",
+          "editionLabel": "29 December 2026",
+          "tag": "Sponsor forecast; no clinical readout or label change",
+          "title": "Verastem revises RAMP 301 ovarian cancer confirmatory trial timeline",
+          "summary": "The revised timeline changes when clinicians can expect confirmatory evidence and leaves the current US accelerated-approval indication unchanged."
+        },
+        {
+          "editionId": "2026-12-29",
+          "editionLabel": "29 December 2026",
+          "tag": "Sponsor-reported FDA feedback; pivotal design unsettled",
+          "title": "Medicus reports FDA feedback on the initial teverelix prostate trial stage",
+          "summary": "The proposal addresses an important cardiovascular question in prostate cancer hormone therapy, but the feedback does not establish safety, efficacy or a finalized pivotal program."
+        },
         {
           "editionId": "2026-12-28",
           "editionLabel": "28 December 2026",
           "tag": "Published retrospective cohort; no continuation comparator",
           "title": "Croatian cohort tracks lung cancer outcomes after stopping pembrolizumab",
           "summary": "Some selected long-term responders remained stable after stopping, but the study cannot determine whether stopping is better or worse than continuing."
-        },
-        {
-          "editionId": "2026-12-23",
-          "editionLabel": "23 December 2026",
-          "tag": "US accelerated approval",
-          "title": "FDA grants accelerated approval to Zenddmya for relapsed or refractory myeloma",
-          "summary": "The FDA approved Kite's CAR-T therapy after at least three specified prior lines. The single-arm study showed a 95% response rate; confirmation of clinical benefit is still required."
-        },
-        {
-          "editionId": "2026-12-23",
-          "editionLabel": "23 December 2026",
-          "tag": "Sponsor-reported partial FDA hold and wind-down",
-          "title": "MacroGenics winds down lorigerlimab development after a new LINNET safety hold",
-          "summary": "No new patients can enroll under the reported partial hold. Existing participants could continue under the hold while investigators coordinate the wind-down."
-        },
-        {
-          "editionId": "2026-12-23",
-          "editionLabel": "23 December 2026",
-          "tag": "Sponsor-reported filing; not Japan approval",
-          "title": "Chugai files inavolisib for PIK3CA-mutated breast cancer in Japan",
-          "summary": "The filing is a step toward possible Japanese availability of a biomarker-selected treatment; it does not establish a Japanese label or launch."
-        },
-        {
-          "editionId": "2026-12-23",
-          "editionLabel": "23 December 2026",
-          "tag": "Published systematic review; no high-certainty outcome",
-          "title": "Prostate radiotherapy review finds no firm evidence of short-course survival superiority",
-          "summary": "Shorter treatment schedules can matter to patients and services, but this synthesis does not establish a survival advantage."
-        },
-        {
-          "editionId": "2026-12-22",
-          "editionLabel": "22 December 2026",
-          "tag": "Sponsor-reported FDA feedback; no approval or results",
-          "title": "NeOnc details randomized NEO212 trial plan for recurrent glioblastoma",
-          "summary": "The planned trial would compare NEO212 with existing options in recurrent glioblastoma and follow overall survival. FDA feedback as described by the sponsor is not marketing approval."
         }
       ]
     },

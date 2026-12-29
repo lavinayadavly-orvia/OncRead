@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-29",
+  "editionLabel": "29 December 2026",
+  "preparedLabel": "December 29 Morning Edition",
+  "monthKey": "2026-12",
+  "monthLabel": "December 2026",
+  "summary": "The reported Israeli authorization adds a local treatment option to consider for pancreatic cancer, but does not establish a survival benefit versus standard care or a replacement for systemic therapy.",
+  "provenance": "Generated from the current working tree.",
+  "metrics": {
+    "insights": 4,
+    "treatments": 40,
+    "followupApprovals": 8,
+    "indiaMarketed": 4,
+    "watchlistSignals": 222,
+    "verifiedRecords": 273
+  },
+  "headlines": [
+    {
+      "tag": "Sponsor-reported Israeli device authorization",
+      "title": "Alpha Tau reports Israeli marketing authorization for Alpha DaRT in pancreatic cancer",
+      "summary": "The reported Israeli authorization adds a local treatment option to consider for pancreatic cancer, but does not establish a survival benefit versus standard care or a replacement for systemic therapy."
+    },
+    {
+      "tag": "Sponsor-released final Phase II results; primary criterion missed",
+      "title": "Final Japanese RS5614 plus nivolumab lung trial missed its primary success criterion",
+      "summary": "The final results reinforce that this investigational combination missed its primary criterion. Historical comparisons do not establish a benefit from adding RS5614."
+    },
+    {
+      "tag": "Sponsor-reported recruitment and trial design updates",
+      "title": "Verastem reports first-line pancreatic Phase III recruitment and plans further KRAS G12D trials",
+      "summary": "Enrollment opens a path to randomized evidence for VS-7375 combinations in first-line KRAS G12D pancreatic cancer. It is not an approval or evidence of superiority."
+    },
+    {
+      "tag": "Sponsor forecast; no clinical readout or label change",
+      "title": "Verastem revises RAMP 301 ovarian cancer confirmatory trial timeline",
+      "summary": "The revised timeline changes when clinicians can expect confirmatory evidence and leaves the current US accelerated-approval indication unchanged."
+    },
+    {
+      "tag": "Sponsor-reported FDA feedback; pivotal design unsettled",
+      "title": "Medicus reports FDA feedback on the initial teverelix prostate trial stage",
+      "summary": "The proposal addresses an important cardiovascular question in prostate cancer hormone therapy, but the feedback does not establish safety, efficacy or a finalized pivotal program."
+    }
+  ],
+  "spotlight": [
+    {
+      "route": {
+        "view": "treatments",
+        "kind": "detail",
+        "targetId": "zenddmya-anitocabtagene"
+      },
+      "title": "FDA grants accelerated approval to Zenddmya for relapsed or refractory myeloma",
+      "subtitle": "FDA approval letter 21 December 2026; publicly announced 22 December",
+      "date": 1797811200000
+    },
+    {
+      "route": {
+        "view": "treatments",
+        "kind": "detail",
+        "targetId": "dostarlimab-azur1-rectal-cancer"
+      },
+      "title": "Dostarlimab for dMMR/MSI-H Locally Advanced Rectal Cancer",
+      "subtitle": "Single-arm Phase II; FDA accelerated approval · US accelerated approval; India indication unverified",
+      "date": 0
+    },
+    {
+      "route": {
+        "view": "followup",
+        "kind": "followup",
+        "targetId": "matterhorn"
+      },
+      "title": "Durvalumab + FLOT",
+      "subtitle": "FDA approval · 25 Nov 2025",
+      "date": 0
+    },
+    {
+      "route": {
+        "view": "watchlist",
+        "kind": "watchlist",
+        "targetId": "cancer-radar-iarc-dec26"
+      },
+      "title": "IARC highlights cancer surveillance gaps among migrants in Europe",
+      "subtitle": "IARC program update; results pending",
+      "date": 0
+    }
+  ],
+  "sourceCount": 273,
+  "routeSummary": {
+    "approval": {
+      "route": {
+        "view": "treatments",
+        "kind": "detail",
+        "targetId": "zenddmya-anitocabtagene"
+      },
+      "title": "FDA grants accelerated approval to Zenddmya for relapsed or refractory myeloma",
+      "subtitle": "FDA approval letter 21 December 2026; publicly announced 22 December",
+      "date": 1797811200000
+    }
+  }
+}

@@ -1,6 +1,15 @@
 # Dashboard Source Ledger
 
-Updated: 2026-12-28
+Updated: 2026-12-29
+
+## 2026-12-29 Verified Updates and Review Checks
+
+- Window: 28 December 06:15 to 29 December 06:15 IST (00:45 UTC to 00:45 UTC). The trigger arrived after publication deadline. Exact posting hour is not always reported.
+- Alpha DaRT: [sponsor SEC exhibit](https://www.sec.gov/Archives/edgar/data/1871321/000121390026132831/ea031664701ex99-1.htm), [independent Ctech reporting](https://www.calcalistech.com/ctechnews/article/syniynxgxl) and [ASCO 2026 abstract 4215](https://ascopubs.org/doi/full/10.1200/JCO.2026.44.16_suppl.4215). The news coverage draws on the sponsor; public AMAR label and coverage were not independently confirmed.
+- RS5614: [Renascience final Phase II release](https://www.renascience.co.jp/wp-content/uploads/2026/12/NSCLC-Phase-II-Results.pdf). Kept the primary-endpoint miss visible and omitted historical comparisons as efficacy claims.
+- Verastem: [28 December sponsor update](https://investor.verastem.com/news-releases/news-release-details/verastem-oncology-advances-vs-7375-kras-g12d-clinical-program), [TARGET-D study listings](https://www.verastem.com/our-science/clinical-trials/) and [RAMP 301 registry](https://clinicaltrials.gov/study/NCT06072781). Study recruitment, projected readouts and proposed protocols are not outcomes or label changes.
+- Teverelix: [Medicus disclosure](https://www.globenewswire.com/news-release/2026/12/28/3427673/0/en/medicus-pharma-receives-fda-feedback-supporting-initial-stage-of-teverelix-phase-2b-3-registrational-intent-advanced-prostate-cancer-study.html); no independent FDA correspondence or finalized pivotal protocol verified.
+- Exclusions: [Relmada SPECTRUM filing coverage](https://www.urologywatch.com/news/2026-12-28) repeated a 23 December announcement. [ASCO retrospect](https://www.ajmc.com/view/icymi-highlights-from-asco-2026) and [GI year roundup](https://www.cancernetwork.com/view/the-top-gastrointestinal-cancer-stories-of-2026) were not new primary evidence. Targeted regulator, screening, journal and India access searches did not substantiate another material update.
 
 ## 2026-12-28 Verified Updates and Review Checks
 
