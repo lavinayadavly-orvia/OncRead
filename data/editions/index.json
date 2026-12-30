@@ -1,8 +1,25 @@
 {
-  "generatedAt": "2026-12-29T03:30:13.296Z",
-  "currentEditionId": "2026-12-29",
-  "currentEditionLabel": "29 December 2026",
+  "generatedAt": "2026-12-30T00:47:09.819Z",
+  "currentEditionId": "2026-12-30",
+  "currentEditionLabel": "30 December 2026",
   "editions": [
+    {
+      "id": "2026-12-30",
+      "editionLabel": "30 December 2026",
+      "preparedLabel": "December 30 Morning Edition",
+      "monthKey": "2026-12",
+      "monthLabel": "December 2026",
+      "summary": "A proposed pembrolizumab biosimilar moved into US review. That could increase competition if approved and launched, but does not establish access or savings.",
+      "file": "/data/editions/2026-12-30.json",
+      "metrics": {
+        "insights": 4,
+        "treatments": 40,
+        "followupApprovals": 8,
+        "indiaMarketed": 4,
+        "watchlistSignals": 224,
+        "verifiedRecords": 275
+      }
+    },
     {
       "id": "2026-12-29",
       "editionLabel": "29 December 2026",
@@ -2235,8 +2252,22 @@
     {
       "monthKey": "2026-12",
       "monthLabel": "December 2026",
-      "leadEditionId": "2026-12-29",
+      "leadEditionId": "2026-12-30",
       "highlights": [
+        {
+          "editionId": "2026-12-30",
+          "editionLabel": "30 December 2026",
+          "tag": "Sponsor-reported review acceptance; not approval",
+          "title": "Samsung Bioepis reports FDA review acceptance for proposed Keytruda biosimilar SB27",
+          "summary": "A proposed pembrolizumab biosimilar moved into US review. That could increase competition if approved and launched, but does not establish access or savings."
+        },
+        {
+          "editionId": "2026-12-30",
+          "editionLabel": "30 December 2026",
+          "tag": "Published two-center observational study",
+          "title": "Turkish plasma sequencing study highlights a gap in gene-fusion testing",
+          "summary": "A plasma report cannot rule out a therapeutically relevant fusion if the assay did not cover it. The study illustrates that distinction without establishing platform superiority."
+        },
         {
           "editionId": "2026-12-29",
           "editionLabel": "29 December 2026",
@@ -2264,20 +2295,6 @@
           "tag": "Sponsor forecast; no clinical readout or label change",
           "title": "Verastem revises RAMP 301 ovarian cancer confirmatory trial timeline",
           "summary": "The revised timeline changes when clinicians can expect confirmatory evidence and leaves the current US accelerated-approval indication unchanged."
-        },
-        {
-          "editionId": "2026-12-29",
-          "editionLabel": "29 December 2026",
-          "tag": "Sponsor-reported FDA feedback; pivotal design unsettled",
-          "title": "Medicus reports FDA feedback on the initial teverelix prostate trial stage",
-          "summary": "The proposal addresses an important cardiovascular question in prostate cancer hormone therapy, but the feedback does not establish safety, efficacy or a finalized pivotal program."
-        },
-        {
-          "editionId": "2026-12-28",
-          "editionLabel": "28 December 2026",
-          "tag": "Published retrospective cohort; no continuation comparator",
-          "title": "Croatian cohort tracks lung cancer outcomes after stopping pembrolizumab",
-          "summary": "Some selected long-term responders remained stable after stopping, but the study cannot determine whether stopping is better or worse than continuing."
         }
       ]
     },

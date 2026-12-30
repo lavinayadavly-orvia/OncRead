@@ -328,7 +328,12 @@ export async function buildDashboardEditions(rootDir) {
   const currentEditionId = changelogEntry.date;
   const currentSeeds = await loadDashboardSeeds(rootDir);
   const existingSnapshots = await loadExistingEditionSnapshots(rootDir);
-  const carryForwardHeadlines = currentEditionId === "2026-12-29" ? [
+  const carryForwardHeadlines = currentEditionId === "2026-12-30" ? [
+    ...["sb27-us-filing-acceptance-dec26", "turkiye-plasma-ngs-fusion-dec26"].map(id => {
+      const item = currentSeeds.watchlistSignals.find(signal => signal.id === id);
+      return { tag: item.statusLabel, title: item.title, summary: item.whyMatters };
+    })
+  ] : currentEditionId === "2026-12-29" ? [
     ...["alpha-dart-pancreas-israel-dec26", "rs5614-nivo-nsclc-final-dec26", "vs7375-target-d-dec26", "ramp301-analysis-timing-dec26", "teverelix-protect-cv-dec26"].map(id => {
       const item = currentSeeds.watchlistSignals.find(signal => signal.id === id);
       return { tag: item.statusLabel, title: item.title, summary: item.whyMatters };

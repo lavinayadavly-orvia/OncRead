@@ -1,5 +1,11 @@
 # Dashboard Changelog
 
+## 2026-12-30 - Pembrolizumab Biosimilar Review and Plasma Testing
+
+- Added Samsung Bioepis's explicit SB27 filing-acceptance announcement. Distinguished earlier trial results and Indian trial permission from product authorization or launch.
+- Added a two-center plasma sequencing watchlist item that distinguishes untested gene fusions from negative results. Logged excluded recaps, exploratory evidence and conference notices.
+- No changes to treatment records, evidence ratings, dashboard architecture or Word report.
+
 ## 2026-12-29 - Pancreatic Radiotherapy Authorization and Trial Updates
 
 - Added the sponsor-reported Israeli Alpha DaRT device authorization and linked ASCO 2026 abstract 4215. Distinguished regulatory status, conference feasibility data and reimbursement.

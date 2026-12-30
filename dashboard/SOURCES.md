@@ -1,6 +1,13 @@
 # Dashboard Source Ledger
 
-Updated: 2026-12-29
+Updated: 2026-12-30
+
+## 2026-12-30 Verified Updates and Review Checks
+
+- Window: 29 December 06:15 to 30 December 06:15 IST (00:45 UTC to 00:45 UTC); posting hour not always reported.
+- SB27: [29 December sponsor notice](https://www.samsungbioepis.com/en/newsroom/newsroomView.do?idx=619), [October filing announcement](https://www.samsungbioepis.com/kr/newsroom/newsroomView.do?currentPage=1&idx=605), [SITC trial results](https://www.samsungbioepis.com/en/newsroom/newsroomView.do?idx=608), [Phase III registry](https://clinicaltrials.gov/study/NCT06348199), [Phase I registry](https://clinicaltrials.gov/study/NCT06268613), and [CDSCO trial permission](https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadCTApprovals/Sr.%20No.%2010%20CT-119-23-Fortea.pdf). The October sponsor announcement documents submission; a secondary source conflated that date with acceptance. The later sponsor statement explicitly confirms review acceptance but not the date the FDA notified the company. No new response estimate, approval, launch or price.
+- Plasma testing: [Genes article dated 29 December](https://www.mdpi.com/2073-4425/18/1/48) and [ESMO guidance for context](https://pubmed.ncbi.nlm.nih.gov/35809752/). The workflows were not paired; seven reported fusions does not measure relative sensitivity.
+- Exclusions: [Oncolytics SEC filing](https://www.sec.gov/Archives/edgar/data/1129928/000112992826000096/oncy-20261229.htm) announces future posters; no new clinical results. [Verastem coverage](https://www.ad-hoc-news.de/boerse/news/corporate-news/verastem-stock-advances-vs-7375-trials-in-year-end-update/70708982) repeats the prior edition. [Enzomenib interim clinical results](https://news.us.sumitomo-pharma.com/press-release-details/2026/Sumitomo-Pharma-America-Presents-New-Clinical-Data-at-the-2026-American-Society-of-Hematology-Annual-Meeting-Featuring-Positive-Interim-Analysis-From-Registrational-Study-of-Enzomenib-in-Patients-With-Acute-Leukemia-With-KMT2A-Rearrangements/default.aspx) were disclosed at ASH before this window. [Free-flap series](https://www.mdpi.com/2072-6694/19/1/94) and [CT fibrosis study](https://www.mdpi.com/2077-0383/16/1/237) did not establish a new validated decision threshold. Targeted regulator, prevention, trial, India access and reimbursement searches yielded no additional verified material change.
 
 ## 2026-12-29 Verified Updates and Review Checks
 
