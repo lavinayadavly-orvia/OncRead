@@ -1,5 +1,10 @@
 # Dashboard Changelog
 
+## 2026-12-31 - Korean CAR-T Access and Malignant Effusion Diagnostics
+
+- Added first commercial Rimqarto infusion in South Korea, separating prior approval, insurance dates, reimbursement ceiling and earlier trial outcomes.
+- Added a retrospective malignant-effusion classification study to the watchlist. Logged dated exclusions; no changes to evidence ratings, layout or Word report.
+
 ## 2026-12-30 - Pembrolizumab Biosimilar Review and Plasma Testing
 
 - Added Samsung Bioepis's explicit SB27 filing-acceptance announcement. Distinguished earlier trial results and Indian trial permission from product authorization or launch.

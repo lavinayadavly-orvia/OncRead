@@ -1,8 +1,25 @@
 {
-  "generatedAt": "2026-12-30T00:47:09.819Z",
-  "currentEditionId": "2026-12-30",
-  "currentEditionLabel": "30 December 2026",
+  "generatedAt": "2026-12-31T03:13:55.760Z",
+  "currentEditionId": "2026-12-31",
+  "currentEditionLabel": "31 December 2026",
   "editions": [
+    {
+      "id": "2026-12-31",
+      "editionLabel": "31 December 2026",
+      "preparedLabel": "December 31 Morning Edition",
+      "monthKey": "2026-12",
+      "monthLabel": "December 2026",
+      "summary": "The first reported commercial infusion shows the Korean rollout has reached a patient. It does not establish broad access, wait times or real-world effectiveness.",
+      "file": "/data/editions/2026-12-31.json",
+      "metrics": {
+        "insights": 4,
+        "treatments": 40,
+        "followupApprovals": 8,
+        "indiaMarketed": 4,
+        "watchlistSignals": 226,
+        "verifiedRecords": 277
+      }
+    },
     {
       "id": "2026-12-30",
       "editionLabel": "30 December 2026",
@@ -2252,8 +2269,22 @@
     {
       "monthKey": "2026-12",
       "monthLabel": "December 2026",
-      "leadEditionId": "2026-12-30",
+      "leadEditionId": "2026-12-31",
       "highlights": [
+        {
+          "editionId": "2026-12-31",
+          "editionLabel": "31 December 2026",
+          "tag": "Commercial milestone; prior approval and coverage",
+          "title": "Curocell reports first commercial Rimqarto CAR-T infusion in South Korea",
+          "summary": "The first reported commercial infusion shows the Korean rollout has reached a patient. It does not establish broad access, wait times or real-world effectiveness."
+        },
+        {
+          "editionId": "2026-12-31",
+          "editionLabel": "31 December 2026",
+          "tag": "Published retrospective diagnostic validation",
+          "title": "Chinese pathology study tests AI to suggest tumor origin from malignant effusions",
+          "summary": "A model might help prioritize confirmatory tests when only effusion material is available, but it cannot establish the primary site or replace standard pathology."
+        },
         {
           "editionId": "2026-12-30",
           "editionLabel": "30 December 2026",
@@ -2281,20 +2312,6 @@
           "tag": "Sponsor-released final Phase II results; primary criterion missed",
           "title": "Final Japanese RS5614 plus nivolumab lung trial missed its primary success criterion",
           "summary": "The final results reinforce that this investigational combination missed its primary criterion. Historical comparisons do not establish a benefit from adding RS5614."
-        },
-        {
-          "editionId": "2026-12-29",
-          "editionLabel": "29 December 2026",
-          "tag": "Sponsor-reported recruitment and trial design updates",
-          "title": "Verastem reports first-line pancreatic Phase III recruitment and plans further KRAS G12D trials",
-          "summary": "Enrollment opens a path to randomized evidence for VS-7375 combinations in first-line KRAS G12D pancreatic cancer. It is not an approval or evidence of superiority."
-        },
-        {
-          "editionId": "2026-12-29",
-          "editionLabel": "29 December 2026",
-          "tag": "Sponsor forecast; no clinical readout or label change",
-          "title": "Verastem revises RAMP 301 ovarian cancer confirmatory trial timeline",
-          "summary": "The revised timeline changes when clinicians can expect confirmatory evidence and leaves the current US accelerated-approval indication unchanged."
         }
       ]
     },

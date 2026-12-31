@@ -1,6 +1,13 @@
 # Dashboard Source Ledger
 
-Updated: 2026-12-30
+Updated: 2026-12-31
+
+## 2026-12-31 Verified Updates and Review Checks
+
+- Window: 30 December 06:15 through 31 December 06:15 IST (00:45 to 00:45 UTC). Trigger arrived after the scheduled deadline.
+- Rimqarto: [Curocell notice dated 30 December](https://curocellbtx.com/news/media/), [Seoul Economic Daily](https://en.sedaily.com/business/2026/12/30/curocell-treats-first-patient-with-koreas-first-car-t), [CRC01-01 in Blood](https://pmc.ncbi.nlm.nih.gov/articles/PMC13793287/) and [trial registry](https://clinicaltrials.gov/study/NCT04836507). [Reported reimbursement ceiling](https://www.koreabiomed.com/news/articleView.html?idxno=33948) converted using [ECB reference rates](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261230.pdf), INR 99.2725 and KRW 1413.00 per EUR. This is not an Indian price or patient copay.
+- Malignant effusions: [Cells study](https://www.mdpi.com/2073-4409/16/1/69), dated 30 December; posting hour not reported. External sites were included in the publication, not a separate replication. No clinical utility or commercial clearance established.
+- Exclusions: [Swedish SECAR pause](https://ctis.eu/trial/2025-522798-13-00) occurred 14 December and the underlying notification was published 28 December, despite later indexing. The [randomized liver cancer manuscript](https://doi.org/10.1093/oncolo/oyag506) dates to 29 December, with no verified first visibility in this window. [Cogent's REMS discussion](https://investors.cogentbio.com/news-releases/news-release-details/cogent-biosciences-announces-fda-update-ongoing-review) predates the window; a scheduled decision date is not a decision. [Cervical cancer toxicity model](https://www.mdpi.com/2075-1729/17/1/63) was exploratory without a verified clinical decision threshold. Targeted screening, regulatory, trial and India access searches did not substantiate another material in-window change.
 
 ## 2026-12-30 Verified Updates and Review Checks
 
