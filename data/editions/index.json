@@ -1,8 +1,25 @@
 {
-  "generatedAt": "2026-12-31T03:13:55.760Z",
-  "currentEditionId": "2026-12-31",
-  "currentEditionLabel": "31 December 2026",
+  "generatedAt": "2027-01-02T03:11:11.754Z",
+  "currentEditionId": "2027-01-02",
+  "currentEditionLabel": "2 January 2027",
   "editions": [
+    {
+      "id": "2027-01-02",
+      "editionLabel": "2 January 2027",
+      "preparedLabel": "January 2 Morning Edition",
+      "monthKey": "2027-01",
+      "monthLabel": "January 2027",
+      "summary": "Basic insurance can now pay toward eligible CAR-T infusions. The payment standard is not what each patient will pay, and center capacity can still limit access.",
+      "file": "/data/editions/2027-01-02.json",
+      "metrics": {
+        "insights": 4,
+        "treatments": 40,
+        "followupApprovals": 8,
+        "indiaMarketed": 4,
+        "watchlistSignals": 228,
+        "verifiedRecords": 279
+      }
+    },
     {
       "id": "2026-12-31",
       "editionLabel": "31 December 2026",
@@ -2266,6 +2283,27 @@
     }
   ],
   "monthlyHeadlines": [
+    {
+      "monthKey": "2027-01",
+      "monthLabel": "January 2027",
+      "leadEditionId": "2027-01-02",
+      "highlights": [
+        {
+          "editionId": "2027-01-02",
+          "editionLabel": "2 January 2027",
+          "tag": "Coverage implementation; not a new approval",
+          "title": "China begins reimbursing Carteyva under basic medical insurance",
+          "summary": "Basic insurance can now pay toward eligible CAR-T infusions. The payment standard is not what each patient will pay, and center capacity can still limit access."
+        },
+        {
+          "editionId": "2027-01-02",
+          "editionLabel": "2 January 2027",
+          "tag": "Published observational cohort; not practice-changing",
+          "title": "Croatian cohort compares cetuximab maintenance with continued chemotherapy",
+          "summary": "The study raises a question about disease control during chemotherapy breaks but cannot isolate the effect of the maintenance strategy or establish the better option."
+        }
+      ]
+    },
     {
       "monthKey": "2026-12",
       "monthLabel": "December 2026",

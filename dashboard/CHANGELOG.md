@@ -1,5 +1,10 @@
 # Dashboard Changelog
 
+## 2027-01-02 - China CAR-T Reimbursement and Colorectal Maintenance Evidence
+
+- Added first-day Carteyva reimbursement implementation, separately identifying the prior policy announcement, payment standard and limits of early rollout evidence.
+- Added observational cetuximab maintenance evidence and documented excluded repeat announcements. No structure, evidence rating or Word report changes.
+
 ## 2026-12-31 - Korean CAR-T Access and Malignant Effusion Diagnostics
 
 - Added first commercial Rimqarto infusion in South Korea, separating prior approval, insurance dates, reimbursement ceiling and earlier trial outcomes.

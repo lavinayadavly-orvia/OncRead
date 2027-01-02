@@ -1,6 +1,13 @@
 # Dashboard Source Ledger
 
-Updated: 2026-12-31
+Updated: 2027-01-02
+
+## 2027-01-02 Verified Updates and Review Checks
+
+- Window: 1 January 06:15 to 2 January 06:15 IST (00:45 UTC to 00:45 UTC). The trigger arrived after the deadline.
+- Carteyva: [NHSA implementation rules](https://www.nhsa.gov.cn/art/2026/12/25/art_14_23757.html), [first-day Chinese reporting](https://finance.sina.com.cn/jjxw/2027-01-01/doc-inkhcnyk0416253.shtml), [issuer exchange filing](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1115/2026111500023.pdf#page=6), [earlier trial](https://pubmed.ncbi.nlm.nih.gov/33382529/) and [ECB cross-rates](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261231.pdf). The CNY 288,600 payment standard is not a patient bill.
+- Cetuximab: [peer-reviewed Croatian cohort](https://www.mdpi.com/2077-0383/16/1/315), dated 1 January without posting hour. No randomized causal effect or comparative toxicity established.
+- Exclusions: [Shield coverage notice](https://investors.guardanthealth.com/press-releases/press-releases/2026/Guardant-Healths-Shield-Blood-Test-Covered-by-EviCore-by-Evernorth-for-Colorectal-Cancer-Screening/default.aspx) predates the window and was re-circulated on the effective date without newly verified implementation data. [Dubai integration](https://www.wam.ae/en/article/c3zv1lq-burjeel-holdings-integrates-advanced-care-oncology) was announced 29 December; [AssureMDx](https://photocure.com/news/photocure-provides-update-on-assuremdx-and-anticipated-medicare-coverage-timeline-5458913) was a prior forecast, not verified new Medicare coverage. Targeted trial, regulatory and India access searches yielded no additional material verified change.
 
 ## 2026-12-31 Verified Updates and Review Checks
 

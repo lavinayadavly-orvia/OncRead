@@ -328,7 +328,12 @@ export async function buildDashboardEditions(rootDir) {
   const currentEditionId = changelogEntry.date;
   const currentSeeds = await loadDashboardSeeds(rootDir);
   const existingSnapshots = await loadExistingEditionSnapshots(rootDir);
-  const carryForwardHeadlines = currentEditionId === "2026-12-31" ? [
+  const carryForwardHeadlines = currentEditionId === "2027-01-02" ? [
+    ...["carteyva-china-coverage-jan27", "cetuximab-maintenance-croatia-jan27"].map(id => {
+      const item = currentSeeds.watchlistSignals.find(signal => signal.id === id);
+      return { tag: item.statusLabel, title: item.title, summary: item.whyMatters };
+    })
+  ] : currentEditionId === "2026-12-31" ? [
     ...["rimqarto-first-commercial-korea-dec26", "effusion-ai-origin-china-dec26"].map(id => {
       const item = currentSeeds.watchlistSignals.find(signal => signal.id === id);
       return { tag: item.statusLabel, title: item.title, summary: item.whyMatters };
